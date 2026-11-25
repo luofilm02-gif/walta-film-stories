@@ -1,4 +1,5 @@
 # Website import
+- [ ] Resolve the reported blank home-page view and check it at the user's desktop size.
 - [x] Import Home and Behind the Scenes; retain captured assets and styles.
 - [x] Compare desktop and phone layouts and scroll through both pages.
 - [x] Repair photo viewer and home section links.
