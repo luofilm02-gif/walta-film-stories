@@ -8,7 +8,7 @@
 
 /* The captured background container must fill wider preview windows. */
 @media (min-width: 768px) {
-  #main_MF #comp-mrxye5p9 {
+  #main_MF section > ._internalContainerRoot_1xyyz_1 {
     width: 100%;
     max-width: none;
   }
