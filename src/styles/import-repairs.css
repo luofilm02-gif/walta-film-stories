@@ -5,3 +5,15 @@
 .expand-gallery .wixui-gallery__item { width: 100%; }
 .expand-gallery .scroller { transform: none; }
 .expand-gallery[open] { visibility: visible; opacity: 1; pointer-events: auto; }
+
+/* The captured background container must fill wider preview windows. */
+@media (min-width: 768px) {
+  #main_MF section > ._internalContainerRoot_1xyyz_1 {
+    width: 100%;
+    max-width: none;
+  }
+  #main_MF #bgImg_comp-mrxye5pc1 img {
+    width: 100% !important;
+    max-width: none;
+  }
+}

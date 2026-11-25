@@ -1,4 +1,5 @@
 # Website import
+- [x] Remove fixed-width blank strips from both imported pages; verify desktop and phone rendering.
 - [x] Import Home and Behind the Scenes; retain captured assets and styles.
 - [x] Compare desktop and phone layouts and scroll through both pages.
 - [x] Repair photo viewer and home section links.
