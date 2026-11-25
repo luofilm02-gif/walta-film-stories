@@ -4,3 +4,4 @@
 .expand-gallery .wixui-gallery__container { display: block; transform: none; }
 .expand-gallery .wixui-gallery__item { width: 100%; }
 .expand-gallery .scroller { transform: none; }
+.expand-gallery[open] { visibility: visible; opacity: 1; pointer-events: auto; }
