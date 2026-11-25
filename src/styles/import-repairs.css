@@ -1,0 +1,6 @@
+/* Repairs preserve captured structures and source menu styles. */
+.hamburger-menu { position: fixed; inset: 0; z-index: 10000; }
+[data-gallery-hidden="true"] { display: none !important; }
+.expand-gallery .wixui-gallery__container { display: block; transform: none; }
+.expand-gallery .wixui-gallery__item { width: 100%; }
+.expand-gallery .scroller { transform: none; }

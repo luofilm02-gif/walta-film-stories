@@ -1,4 +1,5 @@
-import { useSyncExternalStore } from "react";
+import { Children, cloneElement, isValidElement, useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
+import importedRepairsCSS from "../styles/import-repairs.css?raw";
 import { createIsomorphicFn } from "@tanstack/react-start";
 import { getRequestHeader, getResponseHeader, setResponseHeader } from "@tanstack/react-start/server";
 import type { CSSProperties } from "react";
@@ -6,7 +7,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/index.css?raw";
 export const Route = createFileRoute("/")({
   loader: () => ({ importedPhoneProfile: importedRequestPhone() }),
-  head: ({ loaderData }) => ({ meta: [{ title: "Home | The Silence We Flee - a Political Thriller. After witnessing the state-sponsored murder of her family, a young African woman flees to the United States seeking asylum- Africa to CA." }, ...(loaderData?.importedPhoneProfile ? [{ name: "viewport", content: "width=device-width, initial-scale=1" }] : [])] }),
+  head: () => ({ meta: [{"title": "The Silence We Flee | Political Thriller"}, {"name": "description", "content": "Explore The Silence We Flee, a political thriller by Hassan Mageye, with film news, investor information and production updates."}, {"property": "og:title", "content": "The Silence We Flee | Political Thriller"}, {"property": "og:description", "content": "Explore The Silence We Flee, a political thriller by Hassan Mageye, with film news, investor information and production updates."}, {"property": "og:type", "content": "website"}, {"name": "twitter:card", "content": "summary_large_image"}] }),
   staticData: { importedDocument: { html: { "data-import-profile": "desktop", "lang": "en" }, body: { "className": "responsive no-outline", "data-import-profile": "desktop", "style": { "--scrollbar-width": "15px" } as import("react").CSSProperties }, mobile: { html: { "data-import-profile": "mobile", "lang": "en" }, body: { "className": "device-mobile-responsive responsive", "data-import-profile": "mobile", "data-site-import-popup-incomplete": "budget", "data-site-import-scroll-incomplete": "budget" }, viewport: "width=device-width, initial-scale=1" } } },
   component: Index,
 });
@@ -14,10 +15,40 @@ export const Route = createFileRoute("/")({
 function Index() {
   const initialPhoneProfile = Route.useLoaderData().importedPhoneProfile;
   const phone = useSyncExternalStore(subscribeImportedViewport, importedPhoneViewport, () => initialPhoneProfile);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [galleryIndex, setGallery] = useState<number | null>(null);
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const menuTrigger = useRef<HTMLElement | null>(null);
+  const openMenu = () => { menuTrigger.current = document.activeElement instanceof HTMLElement ? document.activeElement : null; setMenuOpen(true); };
+  const closeMenu = () => { setMenuOpen(false); menuTrigger.current?.focus(); };
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    if (galleryIndex !== null && dialog && !dialog.open) dialog.showModal();
+    if (galleryIndex === null && dialog?.open) dialog.close();
+  }, [galleryIndex, phone]);
+  useEffect(() => {
+    if (!menuOpen) return;
+    const menu = document.querySelector<HTMLElement>('.hamburger-menu');
+    menu?.querySelector<HTMLElement>('button')?.focus();
+    const key = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') closeMenu();
+      if (event.key === 'Tab') {
+        const items = menu?.querySelectorAll<HTMLElement>('button, a');
+        const first = items?.[0]; const last = items?.[items.length - 1];
+        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
+        else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
+      }
+    };
+    document.addEventListener('keydown', key);
+    return () => document.removeEventListener('keydown', key);
+  }, [menuOpen]);
+
   return (
     <>
       <style>{capturedCSS}</style>
-      {phone ? <MobilePage /> : <DesktopPage />}
+      <style>{importedRepairsCSS}</style>
+      {repairImportedTree(phone ? MobilePage() : DesktopPage(), { openMenu, galleryIndex, setGallery, dialogRef })}
+      {menuOpen && <ImportedMenu closeMenu={closeMenu} />}
     </>
   );
 }
@@ -2329,3 +2360,78 @@ function MobilePage() {
   );
 }
 
+
+const galleryTitles: string[] = [];
+
+function ImportedMenu({ closeMenu }: { closeMenu: () => void }) {
+  return (<div aria-label="Site" aria-modal="true" className="hamburger-menu _dialog_1azfb_1 _dialog_41eo3_1" role="dialog"><div className="_dialogContent_1azfb_31"><header className="_header_1azfb_63"><div className="hamburger-menu-header-content _headerContent_1azfb_72"><div className="container _internalContainerRoot_1xyyz_1 builder-root builder-root comp-mb7ogqrp_r_comp-mrxyjqra3" data-testid="internal-container-root" id="comp-mb7ogqrp_r_comp-mrxyjqra3"><div className="_backgroundLayer_1xyyz_25" data-testid="internal-container-background-layer"></div><div className="comp-mb7ogqrp_r_comp-mrxyjqra3-container" data-testid="internal-container-content" role="group"></div></div></div><div className="wix-presets-wrapper w-4190f51c-3836-49f6-8114-96219c165b29 hamburgerCloseButton-presets-wrapper"><button onClick={closeMenu} aria-label="Close Menu" className="_root_jzgsr_1 hamburger-close-button _closeButton_1azfb_92 _button_jzgsr_20 button _fallbackDirection_uix1w_1 wixui-button _active_jzgsr_24 _hasTransitions_jzgsr_52" data-semantic-classname="button" data-testid="buttonContent" type="button"><div className="_animatedIcon_jg4gf_2 animatedIcon icon animated-icon _icon_jzgsr_75"><div><svg data-bbox="82.189 55.096 481.811 481.808" viewBox="0 0 600 592" xmlns="http://www.w3.org/2000/svg">
+<g>
+<path d="M531.936 536.904L323.094 328.063 114.253 536.904l-32.064-32.062L291.032 296 82.189 87.157l32.064-32.061 208.842 208.842L531.936 55.096 564 87.157 355.155 296 564 504.842l-32.064 32.062z"></path>
+</g>
+</svg>
+</div></div></button></div></header><main className="_main_1azfb_77"><div id="comp-mb7ogqrp_r_comp-mrxyjqqo-hamburger-menu-content"><nav aria-label="Site" className="_root_o27jg_2 navbar _navbar_cohan_1 _navbar_1azfb_96 _ltr_cohan_24" data-hook="menu-root" data-part="navbar" dir="ltr"><ul className="_container_o27jg_173"><li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18 menu__item--selected" data-interactive="false" data-part="menu-item-content" data-selected="true"><a aria-current="page" className="" data-part="menu-item-link" data-testid="linkElement" href="/"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">Home</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li><li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/about" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">About</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li><li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/blank-2" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">Behind the Scenes</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li></ul><div className="_root_12ho9_1"><div aria-hidden="true" aria-label="scroll" className="_root_107ew_1 _hidden_107ew_39 scroll-button" data-hidden="true" data-menu-scroll-action="page" data-part="scroll-backward-button"><span className="_icon_107ew_13"><svg viewBox="0 0 6 12" xmlns="http://www.w3.org/2000/svg"><path d="M0 6L5.2 0 6 .7 1.3 6 6 11.3 5.2 12z"></path></svg></span></div><div aria-hidden="true" aria-label="scroll" className="_root_107ew_1 _hidden_107ew_39 scroll-button" data-hidden="true" data-menu-scroll-action="page" data-part="scroll-forward-button"><span className="_icon_107ew_13"><svg viewBox="0 0 6 12" xmlns="http://www.w3.org/2000/svg"><path d="M6 6L.8 0 0 .7 4.7 6 0 11.3l.8.7z"></path></svg></span></div></div></nav></div><div className="hamburger-menu-content _content_1azfb_83"><div className="container _internalContainerRoot_1xyyz_1 builder-root builder-root comp-mb7ogqrp_r_comp-mrxyjqra2" data-testid="internal-container-root" id="comp-mb7ogqrp_r_comp-mrxyjqra2"><div className="_backgroundLayer_1xyyz_25" data-testid="internal-container-background-layer"></div><div className="comp-mb7ogqrp_r_comp-mrxyjqra2-container" data-testid="internal-container-content" role="group"></div></div></div></main></div><div className="_backdrop_1azfb_22"></div></div>);
+}
+
+type ImportedControls = {
+  openMenu: () => void;
+  galleryIndex: number | null;
+  setGallery: (index: number | null) => void;
+  dialogRef: React.RefObject<HTMLDialogElement | null>;
+};
+function repairImportedTree(tree: ReactNode, controls: ImportedControls): ReactNode {
+  let itemIndex = 0;
+  const walk = (node: ReactNode, expanded = false): ReactNode => {
+    if (!isValidElement<Record<string, unknown>>(node)) return node;
+    const props = node.props;
+    const cls = typeof props['className'] === 'string' ? props['className'] : '';
+    const inExpanded = expanded || cls.includes('expand-gallery');
+    const changes: Record<string, unknown> = {};
+    if (cls.includes('hamburger-open-button')) {
+      changes['onClick'] = controls.openMenu;
+      changes['aria-expanded'] = false;
+    }
+    if (props['id'] === 'SKIP_TO_CONTENT_BTN') changes['onClick'] = () => document.querySelector<HTMLElement>('main')?.focus();
+    if (props['href'] === '/#Fan%20Community') changes['onClick'] = (event: React.MouseEvent) => {
+      event.preventDefault(); document.querySelector('[aria-label="Political Thriller Subscription"]')?.scrollIntoView({ behavior: 'smooth', block: 'center' }); history.replaceState(null, '', '/#Fan%20Community');
+    };
+    if (props['href'] === '/#Investor%20Relations') changes['onClick'] = (event: React.MouseEvent) => {
+      event.preventDefault(); document.querySelector('[aria-label="Investor Inquiry Form"]')?.scrollIntoView({ behavior: 'smooth', block: 'center' }); history.replaceState(null, '', '/#Investor%20Relations');
+    };
+    if (node.type === 'dialog' && cls.includes('expand-gallery')) {
+      changes['ref'] = controls.dialogRef;
+      changes['className'] = cls + (controls.galleryIndex !== null ? ' _expandDialogShown_iodqn_65' : '');
+      changes['onCancel'] = () => controls.setGallery(null);
+      changes['aria-label'] = 'Photo viewer';
+    }
+    if (props['role'] === 'listitem' && cls.includes('wixui-gallery__item')) {
+      if (!inExpanded) {
+        const index = itemIndex++;
+        changes['onClick'] = () => controls.setGallery(index);
+        changes['tabIndex'] = 0;
+        changes['onKeyDown'] = (event: React.KeyboardEvent) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); controls.setGallery(index); } };
+      } else {
+        const index = galleryTitles.indexOf(String(props['aria-label']));
+        const active = index === controls.galleryIndex;
+        changes['data-gallery-hidden'] = !active;
+        changes['inert'] = !active;
+        changes['aria-hidden'] = !active;
+        changes['className'] = cls.replace(/\bactive\b/g, '') + (active ? ' active' : '');
+      }
+    }
+    if (cls.includes('expand-close-button')) changes['onClick'] = () => controls.setGallery(null);
+    if (cls.includes('expand-next-button')) {
+      changes['onClick'] = () => controls.setGallery(Math.min(galleryTitles.length - 1, (controls.galleryIndex ?? 0) + 1));
+      changes['disabled'] = controls.galleryIndex === galleryTitles.length - 1;
+    }
+    if (cls.includes('expand-prev-button')) {
+      changes['onClick'] = () => controls.setGallery(Math.max(0, (controls.galleryIndex ?? 0) - 1));
+      changes['disabled'] = controls.galleryIndex === 0;
+      changes['className'] = cls.replace(/\bdisabled\b|button--disabled/g, '');
+    }
+    changes['children'] = cls === 'expand-slide-counter' ? `${String((controls.galleryIndex ?? 0) + 1).padStart(2, '0')} / ${galleryTitles.length}`
+      : props['id'] === 'expanded-gallery-inner-title' ? galleryTitles[controls.galleryIndex ?? 0]
+      : Children.map(props['children'] as ReactNode, child => walk(child, inExpanded));
+    return cloneElement(node, changes);
+  };
+  return Children.map(tree, child => walk(child));
+}
