@@ -3,7 +3,7 @@ import { createIsomorphicFn } from "@tanstack/react-start";
 import { getRequestHeader, getResponseHeader, setResponseHeader } from "@tanstack/react-start/server";
 import type { CSSProperties } from "react";
 import { createFileRoute } from "@tanstack/react-router";
-import capturedCSS from "../styles/site.css?raw";
+import capturedCSS from "../styles/pages/index.css?raw";
 export const Route = createFileRoute("/")({
   loader: () => ({ importedPhoneProfile: importedRequestPhone() }),
   head: ({ loaderData }) => ({ meta: [{ title: "Home | The Silence We Flee - a Political Thriller. After witnessing the state-sponsored murder of her family, a young African woman flees to the United States seeking asylum- Africa to CA." }, ...(loaderData?.importedPhoneProfile ? [{ name: "viewport", content: "width=device-width, initial-scale=1" }] : [])] }),
