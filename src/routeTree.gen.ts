@@ -10,33 +10,43 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as Blank2RouteImport } from './routes/blank-2'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const Blank2Route = Blank2RouteImport.update({
+  id: '/blank-2',
+  path: '/blank-2',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/blank-2': typeof Blank2Route
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/blank-2': typeof Blank2Route
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/blank-2': typeof Blank2Route
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths: '/' | '/blank-2'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/blank-2'
+  id: '__root__' | '/' | '/blank-2'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  Blank2Route: typeof Blank2Route
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +58,19 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blank-2': {
+      id: '/blank-2'
+      path: '/blank-2'
+      fullPath: '/blank-2'
+      preLoaderRoute: typeof Blank2RouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  Blank2Route: Blank2Route,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

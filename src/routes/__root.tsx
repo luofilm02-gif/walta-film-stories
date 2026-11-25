@@ -1,3 +1,5 @@
+import { useEffect as useImportedProfileEffect, useSyncExternalStore as useImportedPhoneProfile } from "react";
+import { useMatches as useImportedMatches } from "@tanstack/react-router";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
@@ -81,11 +83,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "The Silence We Flee" },
+      { name: "description", content: "The Silence We Flee — film news and production updates." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "The Silence We Flee" },
+      { property: "og:description", content: "The Silence We Flee — film news and production updates." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
@@ -104,13 +106,39 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   errorComponent: ErrorComponent,
 });
 
+declare module "@tanstack/react-router" {
+  interface StaticDataRouteOption {
+    importedDocument?: {
+      mobile?: { html?: import("react").HTMLAttributes<HTMLHtmlElement> & Record<`data-${string}`, string>; body?: import("react").HTMLAttributes<HTMLBodyElement> & Record<`data-${string}`, string>; viewport?: string };
+      html?: import("react").HTMLAttributes<HTMLHtmlElement> & Record<`data-${string}`, string>;
+      body?: import("react").HTMLAttributes<HTMLBodyElement> & Record<`data-${string}`, string>;
+    };
+  }
+}
+
 function RootShell({ children }: { children: ReactNode }) {
+  const importedProfile = useImportedMatches({ select: matches => matches.at(-1)?.staticData.importedDocument });
+  const initialPhoneProfile = useImportedMatches({ select: matches => {
+    const data = matches.at(-1)?.loaderData;
+    return !!data && typeof data === "object" && "importedPhoneProfile" in data && data.importedPhoneProfile === true;
+  } });
+  const phoneProfile = useImportedPhoneProfile(subscribeImportedViewport, importedPhoneViewport, () => initialPhoneProfile);
+  const importedDocument = phoneProfile && importedProfile?.mobile ? importedProfile.mobile : importedProfile;
+  useImportedProfileEffect(() => {
+    if (!importedProfile?.mobile?.viewport) return;
+    let viewport = document.querySelector<HTMLMetaElement>('meta[name="viewport"]');
+    const created = !viewport;
+    if (!viewport) { viewport = document.createElement("meta"); viewport.name = "viewport"; document.head.appendChild(viewport); }
+    viewport.content = phoneProfile ? importedProfile.mobile.viewport : importedDesktopViewport;
+    return () => { if (created) viewport.remove(); else viewport.content = importedDesktopViewport; };
+  }, [phoneProfile, importedProfile]);
   return (
-    <html lang="en">
+    <html lang="en" {...importedDocument?.html}>
       <head>
+        <style href="site-import-inline" precedence="imported-inline">{"@layer imported-inline;"}</style>
         <HeadContent />
       </head>
-      <body>
+      <body {...importedDocument?.body}>
         {children}
         <Scripts />
       </body>
@@ -128,3 +156,18 @@ function RootComponent() {
     </QueryClientProvider>
   );
 }
+
+
+function importedPhoneViewport() {
+ const hints = (navigator as Navigator & { userAgentData?: { mobile?: boolean } }).userAgentData;
+ const device = hints?.mobile ?? /Android.*Mobile|iPhone|iPod|Windows Phone/i.test(navigator.userAgent);
+ const viewport = window.visualViewport;
+ return device || (viewport ? viewport.width * viewport.scale : innerWidth) < 768;
+}
+function subscribeImportedViewport(change: () => void) {
+ window.addEventListener("resize", change);
+ window.visualViewport?.addEventListener("resize", change);
+ return () => { window.removeEventListener("resize", change); window.visualViewport?.removeEventListener("resize", change); };
+}
+
+const importedDesktopViewport = "width=device-width, initial-scale=1";
