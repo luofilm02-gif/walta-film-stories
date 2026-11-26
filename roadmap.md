@@ -11,3 +11,4 @@
 - [ ] Gallery image quality: several captured images remain blurred; source high-resolution variants were not retained.
 - [ ] Source entrance motion is not fully reproduced.
 - [x] Slideshow + typing effect in WORKS (was Media & Press) section; restore film section
+- [x] Works buttons in caps, styled like the About Hassan Mageye button; typing writes both paragraphs in order without moving the section.

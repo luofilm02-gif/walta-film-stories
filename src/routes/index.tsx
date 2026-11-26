@@ -1,6 +1,6 @@
 import { Children, cloneElement, isValidElement, useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
 import { SideSlideshow } from "@/components/home/SideSlideshow";
-import { TypingText } from "@/components/home/TypingText";
+import { WorksCopy } from "@/components/home/WorksCopy";
 import importedRepairsCSS from "../styles/import-repairs.css?raw";
 import { createIsomorphicFn } from "@tanstack/react-start";
 import { getRequestHeader, getResponseHeader, setResponseHeader } from "@tanstack/react-start/server";
@@ -420,17 +420,7 @@ function DesktopPage() {
                                 </div>
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt4/comp-mrxye5r4/comp-mrxyh613">
                                   <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxyh613 _wrichtext_aqg9v_1 wrichtext" id="comp-mrxyh613" data-interact-enter="done">
-                                    <p>
-                                      <span><TypingText text="San Francisco news stations take great interest in The Silence We Flee production because the film includes a scene representing ICE and the agency's threat to immigrant safety." /></span>
-                                    </p>
-                                    <p>
-                                      <span>
-                                        <span>​</span>
-                                      </span>
-                                    </p>
-                                    <p>
-                                      <span><TypingText text="Click the news stories below to read about the controversy surrounding the First Amendment right to free speech and Mageye Global Works' application for permission to film tense subject matter on the streets of Santa Rosa, California in Sonoma County, a region of Northern California." speed={14} /></span>
-                                    </p>
+                                    <WorksCopy />
                                     <div className="works-actions">
                                       <a className="works-action" href="https://www.youtube.com/watch?v=Vtz6gk91SzQ" rel="noreferrer noopener" target="_blank">Watch Films</a>
                                       <a className="works-action" href="/projects" target="_self">Projects</a>
@@ -1614,17 +1604,7 @@ function MobilePage() {
                                 </div>
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt4/comp-mrxye5r4/comp-mrxyh613">
                                   <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxyh613 _wrichtext_aqg9v_1 wrichtext" id="comp-mrxyh613" data-interact-enter="done">
-                                    <p>
-                                      <span><TypingText text="San Francisco news stations take great interest in The Silence We Flee production because the film includes a scene representing ICE and the agency's threat to immigrant safety." /></span>
-                                    </p>
-                                    <p>
-                                      <span>
-                                        <span>​</span>
-                                      </span>
-                                    </p>
-                                    <p>
-                                      <span><TypingText text="Click the news stories below to read about the controversy surrounding the First Amendment right to free speech and Mageye Global Works' application for permission to film tense subject matter on the streets of Santa Rosa, California in Sonoma County, a region of Northern California." speed={14} /></span>
-                                    </p>
+                                    <WorksCopy />
                                     <div className="works-actions">
                                       <a className="works-action" href="https://www.youtube.com/watch?v=Vtz6gk91SzQ" rel="noreferrer noopener" target="_blank">Watch Films</a>
                                       <a className="works-action" href="/projects" target="_self">Projects</a>
