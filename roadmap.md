@@ -13,5 +13,6 @@
 - [x] Slideshow + typing effect in WORKS (was Media & Press) section; restore film section
 - [x] Works buttons in caps, styled like the About Hassan Mageye button; typing writes both paragraphs in order without moving the section.
 - [x] Add slide-specific WATCH and DETAILS buttons to the Works slideshow.
-- [x] Add a full Updates section below Works and improve contribution fields; verified desktop and phone.
+- [x] Improve contribution fields; verified desktop and phone.
+- [x] Remove the duplicated Updates section and add only a heading above the existing news below Works.
 - [ ] Connect real contribution payments — built-in providers are unavailable for Uganda film contributions; awaiting the user's payment-service checkout link.

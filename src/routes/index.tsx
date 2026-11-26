@@ -1,7 +1,6 @@
 import { Children, cloneElement, isValidElement, useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
 import { SideSlideshow } from "@/components/home/SideSlideshow";
 import { WorksCopy } from "@/components/home/WorksCopy";
-import { UpdatesSection } from "@/components/home/UpdatesSection";
 import importedRepairsCSS from "../styles/import-repairs.css?raw";
 import { createIsomorphicFn } from "@tanstack/react-start";
 import { getRequestHeader, getResponseHeader, setResponseHeader } from "@tanstack/react-start/server";
@@ -2530,8 +2529,10 @@ function repairImportedTree(tree: ReactNode, controls: ImportedControls): ReactN
     changes['children'] = cls === 'expand-slide-counter' ? `${String((controls.galleryIndex ?? 0) + 1).padStart(2, '0')} / ${galleryTitles.length}`
       : props['id'] === 'expanded-gallery-inner-title' ? galleryTitles[controls.galleryIndex ?? 0]
       : Children.map(props['children'] as ReactNode, child => walk(child, inExpanded));
-    const repaired = cloneElement(node, changes);
-    return props['id'] === 'comp-mrxye4bt4' ? <>{repaired}<UpdatesSection /></> : repaired;
+    if (cls.includes('comp-mrxye5r4-container')) {
+      changes['children'] = <>{changes['children'] as ReactNode}<h2 id="updates" className="existing-updates-heading">UPDATES</h2></>;
+    }
+    return cloneElement(node, changes);
   };
   return Children.map(tree, child => walk(child));
 }
