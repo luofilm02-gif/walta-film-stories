@@ -193,3 +193,22 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
     background: rgb(var(--wix-color-1) / .72);
   }
 }
+
+/* Header labels in caps */
+#main_MF [data-part="label"], header [data-part="label"] { text-transform: uppercase !important; letter-spacing: .08em; }
+
+/* Side slideshow (film section) */
+.side-slideshow { position: absolute; inset: 0; width: 100%; height: 100%; overflow: hidden; border-radius: 6px; box-shadow: 0 20px 50px -20px color-mix(in oklab, #3FA9F5 45%, transparent); }
+.side-slideshow img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.15); filter: none !important; transition: opacity 1.4s ease, transform 6s ease-out !important; }
+.side-slideshow img.is-active { opacity: 1 !important; transform: scale(1); filter: none !important; }
+.side-slideshow-dots { position: absolute; left: 0; right: 0; bottom: 14px; display: flex; justify-content: center; gap: 8px; z-index: 2; }
+.side-slideshow-dots button { width: 9px; height: 9px; border-radius: 999px; border: 0; padding: 0; background: rgba(255,255,255,.45); cursor: pointer; transition: width .4s, background .4s; }
+.side-slideshow-dots button.is-active { width: 26px; background: #3FA9F5; }
+
+/* Typewriter text */
+.typing-text { position: relative; }
+.typing-ghost { opacity: 0; }
+.typing-caret { display: inline-block; width: 2px; height: 1em; margin: 0 1px -2px; background: #3FA9F5; animation: typing-blink .8s steps(1) infinite; }
+.typing-caret.is-done { animation: typing-blink 1s steps(1) 3 forwards; opacity: 0; }
+@keyframes typing-blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .side-slideshow img { transition: opacity .3s; transform: none; filter: none; } }

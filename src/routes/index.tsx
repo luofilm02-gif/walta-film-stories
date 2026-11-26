@@ -1,4 +1,6 @@
 import { Children, cloneElement, isValidElement, useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
+import { SideSlideshow } from "@/components/home/SideSlideshow";
+import { TypingText } from "@/components/home/TypingText";
 import importedRepairsCSS from "../styles/import-repairs.css?raw";
 import { createIsomorphicFn } from "@tanstack/react-start";
 import { getRequestHeader, getResponseHeader, setResponseHeader } from "@tanstack/react-start/server";
@@ -125,7 +127,7 @@ function DesktopPage() {
                                               <div className="item _labelContainer_1xgw8_18 menu__item--selected" data-selected="true" data-part="menu-item-content">
                                                 <a aria-current="page" className="" href="/">
                                                   <span className="_labelWrapper_1xgw8_75">
-                                                    <span className="_label_1xgw8_18" data-part="label">Home</span>
+                                                    <span className="_label_1xgw8_18" data-part="label">HOME</span>
                                                   </span>
                                                 </a>
                                               </div>
@@ -137,7 +139,7 @@ function DesktopPage() {
                                               <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
                                                 <a className="" href="/bio" target="_self">
                                                   <span className="_labelWrapper_1xgw8_75">
-                                                    <span className="_label_1xgw8_18" data-part="label">Bio</span>
+                                                    <span className="_label_1xgw8_18" data-part="label">BIO</span>
                                                   </span>
                                                 </a>
                                               </div>
@@ -149,7 +151,7 @@ function DesktopPage() {
                                               <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
                                                 <a className="" href="/resume" target="_self">
                                                   <span className="_labelWrapper_1xgw8_75">
-                                                    <span className="_label_1xgw8_18" data-part="label">Resume</span>
+                                                    <span className="_label_1xgw8_18" data-part="label">RESUME</span>
                                                   </span>
                                                 </a>
                                               </div>
@@ -161,7 +163,7 @@ function DesktopPage() {
                                               <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
                                                 <a className="" href="/projects" target="_self">
                                                   <span className="_labelWrapper_1xgw8_75">
-                                                    <span className="_label_1xgw8_18" data-part="label">Projects</span>
+                                                    <span className="_label_1xgw8_18" data-part="label">PROJECTS</span>
                                                   </span>
                                                 </a>
                                               </div>
@@ -173,7 +175,7 @@ function DesktopPage() {
                                               <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
                                                 <a className="" href="/events" target="_self">
                                                   <span className="_labelWrapper_1xgw8_75">
-                                                    <span className="_label_1xgw8_18" data-part="label">Events</span>
+                                                    <span className="_label_1xgw8_18" data-part="label">EVENTS</span>
                                                   </span>
                                                 </a>
                                               </div>
@@ -185,7 +187,7 @@ function DesktopPage() {
                                               <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
                                                 <a className="" href="/blank-2" target="_self">
                                                   <span className="_labelWrapper_1xgw8_75">
-                                                    <span className="_label_1xgw8_18" data-part="label">Gallery</span>
+                                                    <span className="_label_1xgw8_18" data-part="label">GALLERY</span>
                                                   </span>
                                                 </a>
                                               </div>
@@ -197,7 +199,7 @@ function DesktopPage() {
                                               <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
                                                 <a className="" href="/contact" target="_self">
                                                   <span className="_labelWrapper_1xgw8_75">
-                                                    <span className="_label_1xgw8_18" data-part="label">Contact</span>
+                                                    <span className="_label_1xgw8_18" data-part="label">CONTACT</span>
                                                   </span>
                                                 </a>
                                               </div>
@@ -360,8 +362,8 @@ function DesktopPage() {
                                         <div className="_imageLayer_jjeep_20" data-motion-part="BG_MEDIA comp-mry145ca">
                                           <div data-ce="wow-image" className="_wowImage_jjeep_30" id="img-comp-mry145ca">
                                             <picture>
-                                              <img style={{ width: "100%", objectFit: "cover" }} alt="An unwelcome visitor." fetchPriority="high" src="/site-assets/f38b6b6198c90827.avif" />
-                                            </picture>
+<img style={{ width: "100%", objectFit: "cover" }} alt="An unwelcome visitor." fetchPriority="high" src="/site-assets/f38b6b6198c90827.avif" />
+</picture>
                                           </div>
                                         </div>
                                       </div>
@@ -403,7 +405,7 @@ function DesktopPage() {
                               <div className={"comp-mrxye5r4-container \x6dax-width-container"} role="group">
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt4/comp-mrxye5r4/comp-mrxyh5yf">
                                   <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxyh5yf _wrichtext_aqg9v_1 wrichtext" id="comp-mrxyh5yf" data-interact-enter="done">
-                                    <h2>MedIA &amp; PRESS</h2>
+                                    <h2>WORKS</h2>
                                   </div>
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-msr6idtl _wrichtext_aqg9v_1 wrichtext" id="comp-msr6idtl">
@@ -419,7 +421,7 @@ function DesktopPage() {
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt4/comp-mrxye5r4/comp-mrxyh613">
                                   <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxyh613 _wrichtext_aqg9v_1 wrichtext" id="comp-mrxyh613" data-interact-enter="done">
                                     <p>
-                                      <span>San Francisco news stations take great interest in  <span style={{ fontStyle: "italic" }}>The Silence We Flee</span> production because the film includes  a scene representing ICE and the agency's threat to  immigrant safety.</span>
+                                      <span><TypingText text="San Francisco news stations take great interest in The Silence We Flee production because the film includes a scene representing ICE and the agency's threat to immigrant safety." /></span>
                                     </p>
                                     <p>
                                       <span>
@@ -427,7 +429,7 @@ function DesktopPage() {
                                       </span>
                                     </p>
                                     <p>
-                                      <span>Click the news stories below to read about the  controversy surrounding the First Amendment right to free speech and Mageye Global Works' application for permission to film tense subject matter  on the streets of Santa Rosa, California in Sonoma County, a region of Northern California.</span>
+                                      <span><TypingText text="Click the news stories below to read about the controversy surrounding the First Amendment right to free speech and Mageye Global Works' application for permission to film tense subject matter on the streets of Santa Rosa, California in Sonoma County, a region of Northern California." speed={14} /></span>
                                     </p>
                                   </div>
                                 </div>
@@ -437,8 +439,8 @@ function DesktopPage() {
                                       <div className="_imageLayer_jjeep_20" data-motion-part="BG_MEDIA comp-ms9ltd0r">
                                         <div data-ce="wow-image" className="_wowImage_jjeep_30" id="img-comp-ms9ltd0r">
                                           <picture>
-                                            <img style={{ width: "100%", objectFit: "cover" }} role="presentation" alt="" fetchPriority="high" src="/site-assets/63da0350eba4bbbb.avif" />
-                                          </picture>
+<img style={{ width: "100%", objectFit: "cover" }} role="presentation" alt="" fetchPriority="high" src="/site-assets/63da0350eba4bbbb.avif" />
+</picture>
                                         </div>
                                       </div>
                                     </div>
@@ -450,8 +452,8 @@ function DesktopPage() {
                                       <div className="_imageLayer_jjeep_20" data-motion-part="BG_MEDIA comp-msdjr592">
                                         <div data-ce="wow-image" className="_wowImage_jjeep_30" id="img-comp-msdjr592">
                                           <picture>
-                                            <img style={{ width: "100%", objectFit: "cover" }} alt="Santa Rosa Mayor Interviewed.png" fetchPriority="high" src="/site-assets/c89b1b2bbf1e3e1f.avif" />
-                                          </picture>
+<img style={{ width: "100%", objectFit: "cover" }} alt="Santa Rosa Mayor Interviewed.png" fetchPriority="high" src="/site-assets/c89b1b2bbf1e3e1f.avif" />
+</picture>
                                         </div>
                                       </div>
                                     </div>
@@ -742,9 +744,7 @@ function DesktopPage() {
                                   <div className="_image3_jjeep_5">
                                     <div className="_imageLayer_jjeep_20" data-motion-part="BG_MEDIA comp-msr330ka">
                                       <div data-ce="wow-image" className="_wowImage_jjeep_30" id="img-comp-msr330ka">
-                                        <picture>
-                                          <img style={{ width: "100%", objectFit: "cover" }} alt="Hassan-KTVU-Interview.jpeg" fetchPriority="high" src="/site-assets/02048c5e978e4029.avif" />
-                                        </picture>
+                                        <SideSlideshow />
                                       </div>
                                     </div>
                                   </div>
@@ -1316,7 +1316,7 @@ function MobilePage() {
                                               <div className="item _labelContainer_1xgw8_18 menu__item--selected" data-selected="true" data-part="menu-item-content">
                                                 <a aria-current="page" className="" href="/">
                                                   <span className="_labelWrapper_1xgw8_75">
-                                                    <span className="_label_1xgw8_18" data-part="label">Home</span>
+                                                    <span className="_label_1xgw8_18" data-part="label">HOME</span>
                                                   </span>
                                                 </a>
                                               </div>
@@ -1328,7 +1328,7 @@ function MobilePage() {
                                               <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
                                                 <a className="" href="/bio" target="_self">
                                                   <span className="_labelWrapper_1xgw8_75">
-                                                    <span className="_label_1xgw8_18" data-part="label">Bio</span>
+                                                    <span className="_label_1xgw8_18" data-part="label">BIO</span>
                                                   </span>
                                                 </a>
                                               </div>
@@ -1340,7 +1340,7 @@ function MobilePage() {
                                               <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
                                                 <a className="" href="/resume" target="_self">
                                                   <span className="_labelWrapper_1xgw8_75">
-                                                    <span className="_label_1xgw8_18" data-part="label">Resume</span>
+                                                    <span className="_label_1xgw8_18" data-part="label">RESUME</span>
                                                   </span>
                                                 </a>
                                               </div>
@@ -1352,7 +1352,7 @@ function MobilePage() {
                                               <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
                                                 <a className="" href="/projects" target="_self">
                                                   <span className="_labelWrapper_1xgw8_75">
-                                                    <span className="_label_1xgw8_18" data-part="label">Projects</span>
+                                                    <span className="_label_1xgw8_18" data-part="label">PROJECTS</span>
                                                   </span>
                                                 </a>
                                               </div>
@@ -1364,7 +1364,7 @@ function MobilePage() {
                                               <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
                                                 <a className="" href="/events" target="_self">
                                                   <span className="_labelWrapper_1xgw8_75">
-                                                    <span className="_label_1xgw8_18" data-part="label">Events</span>
+                                                    <span className="_label_1xgw8_18" data-part="label">EVENTS</span>
                                                   </span>
                                                 </a>
                                               </div>
@@ -1376,7 +1376,7 @@ function MobilePage() {
                                               <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
                                                 <a className="" href="/blank-2" target="_self">
                                                   <span className="_labelWrapper_1xgw8_75">
-                                                    <span className="_label_1xgw8_18" data-part="label">Gallery</span>
+                                                    <span className="_label_1xgw8_18" data-part="label">GALLERY</span>
                                                   </span>
                                                 </a>
                                               </div>
@@ -1388,7 +1388,7 @@ function MobilePage() {
                                               <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
                                                 <a className="" href="/contact" target="_self">
                                                   <span className="_labelWrapper_1xgw8_75">
-                                                    <span className="_label_1xgw8_18" data-part="label">Contact</span>
+                                                    <span className="_label_1xgw8_18" data-part="label">CONTACT</span>
                                                   </span>
                                                 </a>
                                               </div>
@@ -1551,8 +1551,8 @@ function MobilePage() {
                                         <div className="_imageLayer_1vtez_20" data-motion-part="BG_MEDIA comp-mry145ca">
                                           <div data-ce="wow-image" className="_wowImage_1vtez_30" id="img-comp-mry145ca">
                                             <picture>
-                                              <img style={{ width: "100%", objectFit: "cover" }} alt="An unwelcome visitor." fetchPriority="high" src="/site-assets/ab535a69ca6a9f3e.avif" />
-                                            </picture>
+<img style={{ width: "100%", objectFit: "cover" }} alt="An unwelcome visitor." fetchPriority="high" src="/site-assets/f38b6b6198c90827.avif" />
+</picture>
                                           </div>
                                         </div>
                                       </div>
@@ -1594,7 +1594,7 @@ function MobilePage() {
                               <div className={"comp-mrxye5r4-container \x6dax-width-container"} role="group">
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt4/comp-mrxye5r4/comp-mrxyh5yf">
                                   <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxyh5yf _wrichtext_aqg9v_1 wrichtext" id="comp-mrxyh5yf" data-interact-enter="done">
-                                    <h2>MedIA &amp; PRESS</h2>
+                                    <h2>WORKS</h2>
                                   </div>
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-msr6idtl _wrichtext_aqg9v_1 wrichtext" id="comp-msr6idtl">
@@ -1610,7 +1610,7 @@ function MobilePage() {
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt4/comp-mrxye5r4/comp-mrxyh613">
                                   <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxyh613 _wrichtext_aqg9v_1 wrichtext" id="comp-mrxyh613" data-interact-enter="done">
                                     <p>
-                                      <span>San Francisco news stations take great interest in  <span style={{ fontStyle: "italic" }}>The Silence We Flee</span> production because the film includes  a scene representing ICE and the agency's threat to  immigrant safety.</span>
+                                      <span><TypingText text="San Francisco news stations take great interest in The Silence We Flee production because the film includes a scene representing ICE and the agency's threat to immigrant safety." /></span>
                                     </p>
                                     <p>
                                       <span>
@@ -1618,7 +1618,7 @@ function MobilePage() {
                                       </span>
                                     </p>
                                     <p>
-                                      <span>Click the news stories below to read about the  controversy surrounding the First Amendment right to free speech and Mageye Global Works' application for permission to film tense subject matter  on the streets of Santa Rosa, California in Sonoma County, a region of Northern California.</span>
+                                      <span><TypingText text="Click the news stories below to read about the controversy surrounding the First Amendment right to free speech and Mageye Global Works' application for permission to film tense subject matter on the streets of Santa Rosa, California in Sonoma County, a region of Northern California." speed={14} /></span>
                                     </p>
                                   </div>
                                 </div>
@@ -2472,12 +2472,12 @@ function ImportedMenu({ closeMenu }: { closeMenu: () => void }) {
 <path d="M531.936 536.904L323.094 328.063 114.253 536.904l-32.064-32.062L291.032 296 82.189 87.157l32.064-32.061 208.842 208.842L531.936 55.096 564 87.157 355.155 296 564 504.842l-32.064 32.062z"></path>
 </g>
 </svg>
-</div></div></button></div></header><main className="_main_1azfb_77"><div id="comp-mb7ogqrp_r_comp-mrxyjqqo-hamburger-menu-content"><nav aria-label="Site" className="_root_o27jg_2 navbar _navbar_cohan_1 _navbar_1azfb_96 _ltr_cohan_24" data-hook="menu-root" data-part="navbar" dir="ltr"><ul className="_container_o27jg_173"><li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18 menu__item--selected" data-interactive="false" data-part="menu-item-content" data-selected="true"><a aria-current="page" className="" data-part="menu-item-link" data-testid="linkElement" href="/"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">Home</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li><li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/bio" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">Bio</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li>
-<li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/resume" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">Resume</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li>
-<li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/projects" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">Projects</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li>
-<li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/events" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">Events</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li>
-<li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/blank-2" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">Gallery</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li>
-<li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/contact" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">Contact</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li></ul><div className="_root_12ho9_1"><div aria-hidden="true" aria-label="scroll" className="_root_107ew_1 _hidden_107ew_39 scroll-button" data-hidden="true" data-menu-scroll-action="page" data-part="scroll-backward-button"><span className="_icon_107ew_13"><svg viewBox="0 0 6 12" xmlns="http://www.w3.org/2000/svg"><path d="M0 6L5.2 0 6 .7 1.3 6 6 11.3 5.2 12z"></path></svg></span></div><div aria-hidden="true" aria-label="scroll" className="_root_107ew_1 _hidden_107ew_39 scroll-button" data-hidden="true" data-menu-scroll-action="page" data-part="scroll-forward-button"><span className="_icon_107ew_13"><svg viewBox="0 0 6 12" xmlns="http://www.w3.org/2000/svg"><path d="M6 6L.8 0 0 .7 4.7 6 0 11.3l.8.7z"></path></svg></span></div></div></nav></div><div className="hamburger-menu-content _content_1azfb_83"><div className="container _internalContainerRoot_1xyyz_1 builder-root builder-root comp-mb7ogqrp_r_comp-mrxyjqra2" data-testid="internal-container-root" id="comp-mb7ogqrp_r_comp-mrxyjqra2"><div className="_backgroundLayer_1xyyz_25" data-testid="internal-container-background-layer"></div><div className="comp-mb7ogqrp_r_comp-mrxyjqra2-container" data-testid="internal-container-content" role="group"></div></div></div></main></div><div className="_backdrop_1azfb_22"></div></div>);
+</div></div></button></div></header><main className="_main_1azfb_77"><div id="comp-mb7ogqrp_r_comp-mrxyjqqo-hamburger-menu-content"><nav aria-label="Site" className="_root_o27jg_2 navbar _navbar_cohan_1 _navbar_1azfb_96 _ltr_cohan_24" data-hook="menu-root" data-part="navbar" dir="ltr"><ul className="_container_o27jg_173"><li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18 menu__item--selected" data-interactive="false" data-part="menu-item-content" data-selected="true"><a aria-current="page" className="" data-part="menu-item-link" data-testid="linkElement" href="/"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">HOME</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li><li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/bio" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">BIO</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li>
+<li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/resume" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">RESUME</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li>
+<li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/projects" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">PROJECTS</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li>
+<li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/events" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">EVENTS</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li>
+<li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/blank-2" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">GALLERY</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li>
+<li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/contact" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">CONTACT</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li></ul><div className="_root_12ho9_1"><div aria-hidden="true" aria-label="scroll" className="_root_107ew_1 _hidden_107ew_39 scroll-button" data-hidden="true" data-menu-scroll-action="page" data-part="scroll-backward-button"><span className="_icon_107ew_13"><svg viewBox="0 0 6 12" xmlns="http://www.w3.org/2000/svg"><path d="M0 6L5.2 0 6 .7 1.3 6 6 11.3 5.2 12z"></path></svg></span></div><div aria-hidden="true" aria-label="scroll" className="_root_107ew_1 _hidden_107ew_39 scroll-button" data-hidden="true" data-menu-scroll-action="page" data-part="scroll-forward-button"><span className="_icon_107ew_13"><svg viewBox="0 0 6 12" xmlns="http://www.w3.org/2000/svg"><path d="M6 6L.8 0 0 .7 4.7 6 0 11.3l.8.7z"></path></svg></span></div></div></nav></div><div className="hamburger-menu-content _content_1azfb_83"><div className="container _internalContainerRoot_1xyyz_1 builder-root builder-root comp-mb7ogqrp_r_comp-mrxyjqra2" data-testid="internal-container-root" id="comp-mb7ogqrp_r_comp-mrxyjqra2"><div className="_backgroundLayer_1xyyz_25" data-testid="internal-container-background-layer"></div><div className="comp-mb7ogqrp_r_comp-mrxyjqra2-container" data-testid="internal-container-content" role="group"></div></div></div></main></div><div className="_backdrop_1azfb_22"></div></div>);
 }
 
 type ImportedControls = {

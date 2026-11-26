@@ -10,3 +10,4 @@
 - [x] Verify photo next/previous/close and section scrolling on desktop and phone.
 - [ ] Gallery image quality: several captured images remain blurred; source high-resolution variants were not retained.
 - [ ] Source entrance motion is not fully reproduced.
+- [x] Slideshow + typing effect in WORKS (was Media & Press) section; restore film section
