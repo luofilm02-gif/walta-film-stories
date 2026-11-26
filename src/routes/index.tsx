@@ -284,8 +284,8 @@ function DesktopPage() {
                                   </p>
                                 </div>
                                 <div className={"wix-presets-wrapper \x77-4190f51c-3836-49f6-8114-96219c165b29 comp-mrxyfy6x-presets-wrapper"}>
-                                  <a className="_link_jzgsr_58 _root_jzgsr_1 builder-root builder-root comp-mrxyfy6x _button_jzgsr_20 button _fallbackDirection_uix1w_1 _hasTransitions_jzgsr_52" href="/#Fan%20Community" id="comp-mrxyfy6x" target="_self">
-                                    <span className="label _label_jzgsr_48">STAY INFORMED</span>
+                                  <a className="_link_jzgsr_58 _root_jzgsr_1 builder-root builder-root comp-mrxyfy6x _button_jzgsr_20 button _fallbackDirection_uix1w_1 _hasTransitions_jzgsr_52" href="/projects" id="comp-mrxyfy6x" target="_self">
+                                    <span className="label _label_jzgsr_48">MY WORK</span>
                                     <div className="_animatedIcon_jg4gf_2 animated-icon _icon_jzgsr_75">
                                       <div>
                                         <svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
@@ -313,8 +313,8 @@ function DesktopPage() {
                                   </a>
                                 </div>
                                 <div className={"wix-presets-wrapper \x77-4190f51c-3836-49f6-8114-96219c165b29 comp-mrxyfybb-presets-wrapper"}>
-                                  <a className="_link_jzgsr_58 _root_jzgsr_1 builder-root builder-root comp-mrxyfybb _button_jzgsr_20 button _fallbackDirection_uix1w_1 _hasTransitions_jzgsr_52" href="/#Investor%20Relations" id="comp-mrxyfybb" target="_self">
-                                    <span className="label _label_jzgsr_48">INVESTOR RELATIONS</span>
+                                  <a className="_link_jzgsr_58 _root_jzgsr_1 builder-root builder-root comp-mrxyfybb _button_jzgsr_20 button _fallbackDirection_uix1w_1 _hasTransitions_jzgsr_52" href="/bio" id="comp-mrxyfybb" target="_self">
+                                    <span className="label _label_jzgsr_48">READ MORE</span>
                                     <div className="_animatedIcon_jg4gf_2 animated-icon _icon_jzgsr_75">
                                       <div>
                                         <svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
@@ -1475,8 +1475,8 @@ function MobilePage() {
                                   </p>
                                 </div>
                                 <div className={"wix-presets-wrapper \x77-4190f51c-3836-49f6-8114-96219c165b29 comp-mrxyfy6x-presets-wrapper"} data-preset="z78117e4f">
-                                  <a className="_link_jzgsr_58 _root_jzgsr_1 builder-root builder-root comp-mrxyfy6x _button_jzgsr_20 button _fallbackDirection_uix1w_1 _hasTransitions_jzgsr_52" href="/#Fan%20Community" id="comp-mrxyfy6x" target="_self">
-                                    <span className="label _label_jzgsr_48">STAY INFORMED</span>
+                                  <a className="_link_jzgsr_58 _root_jzgsr_1 builder-root builder-root comp-mrxyfy6x _button_jzgsr_20 button _fallbackDirection_uix1w_1 _hasTransitions_jzgsr_52" href="/projects" id="comp-mrxyfy6x" target="_self">
+                                    <span className="label _label_jzgsr_48">MY WORK</span>
                                     <div className="_animatedIcon_jg4gf_2 animated-icon _icon_jzgsr_75">
                                       <div>
                                         <svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
@@ -1504,8 +1504,8 @@ function MobilePage() {
                                   </a>
                                 </div>
                                 <div className={"wix-presets-wrapper \x77-4190f51c-3836-49f6-8114-96219c165b29 comp-mrxyfybb-presets-wrapper"} data-preset="z78117e4f">
-                                  <a className="_link_jzgsr_58 _root_jzgsr_1 builder-root builder-root comp-mrxyfybb _button_jzgsr_20 button _fallbackDirection_uix1w_1 _hasTransitions_jzgsr_52" href="/#Investor%20Relations" id="comp-mrxyfybb" target="_self">
-                                    <span className="label _label_jzgsr_48">INVESTOR RELATIONS</span>
+                                  <a className="_link_jzgsr_58 _root_jzgsr_1 builder-root builder-root comp-mrxyfybb _button_jzgsr_20 button _fallbackDirection_uix1w_1 _hasTransitions_jzgsr_52" href="/bio" id="comp-mrxyfybb" target="_self">
+                                    <span className="label _label_jzgsr_48">READ MORE</span>
                                     <div className="_animatedIcon_jg4gf_2 animated-icon _icon_jzgsr_75">
                                       <div>
                                         <svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
