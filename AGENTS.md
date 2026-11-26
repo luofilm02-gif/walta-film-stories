@@ -33,3 +33,5 @@ use the editor.
 - Override captured hero sizing and button wrapper display in the repair stylesheet so source grid rules cannot stretch the hero or separate its actions.
 - Keep Works slide actions in the slideshow's slide records and render only the active action, so image changes and their buttons stay synchronized.
 - Add the Updates heading within the captured Works grid during tree repair; retain existing news items rather than duplicating them in a new section.
+
+- Render home awards outside the captured vision grid and the contribution introduction inside its own section, so imported grid positions cannot reorder these bands.

@@ -796,19 +796,11 @@ function DesktopPage() {
                                     </div>
                                   </div>
                                 </div>
-                                <AwardsSection />
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt2/comp-mrxye5qe/comp-mrxygkr8">
                                   <div className={"wix-presets-wrapper \x77-d2ff230a-71c3-4e58-8742-d68f69a2de0b comp-mrxygkr8-presets-wrapper"}>
                                     <div className={"builder-root builder-root comp-mrxygkr8 _root_1fluj_1 _fallbackDirection_uix1w_1 \x6cine-wrapper"} id="comp-mrxygkr8" dir="ltr" data-interact-enter="done">
                                       <div className="_line_1fluj_31 line" />
                                     </div>
-                                  </div>
-                                </div>
-                                <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt2/comp-mrxye5qe/comp-msdlew6h">
-                                  <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-msdlew6h _wrichtext_aqg9v_1 wrichtext" id="comp-msdlew6h" data-interact-enter="done">
-                                    <h3>
-                                      <span>Interested in joining our efforts to bring <span style={{ fontStyle: "italic" }}>The Silence We Flee</span> to audiences as a powerful tool for social change?  We welcome your participation!</span>
-                                    </h3>
                                   </div>
                                 </div>
                                 <div className={"wix-presets-wrapper \x77-4190f51c-3836-49f6-8114-96219c165b29 comp-msdt0ioz-presets-wrapper"}>
@@ -847,8 +839,19 @@ function DesktopPage() {
                                 </div>
                               </div>
                             </div>
+                            <AwardsSection />
                           </section>
                           <section className="ke5pl1 section comp-msdlel4e fwXYgt" id="comp-msdlel4e" tabIndex={-1}>
+                            <div className="contribution-intro"><h2>CONTRIBUTE</h2>
+                                <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt2/comp-mrxye5qe/comp-msdlew6h">
+                                  <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-msdlew6h _wrichtext_aqg9v_1 wrichtext" id="comp-msdlew6h" data-interact-enter="done">
+                                    <h3>
+                                      <span>Interested in joining our efforts to bring <span style={{ fontStyle: "italic" }}>The Silence We Flee</span> to audiences as a powerful tool for social change?  We welcome your participation!</span>
+                                    </h3>
+                                  </div>
+                                </div>
+                            </div>
+
                             <div className={"\x63ontainer _internalContainerRoot_1xyyz_1 builder-root theme-vars builder-root theme-vars comp-msdlel4o"} id="comp-msdlel4o">
                               <div className="_backgroundLayer_1xyyz_25" data-testid="internal-container-background-layer">
                                 <div className="builder-root builder-root comp-msdlel4p2 _background_x7ip3_1 _mask_x7ip3_35 background" id="comp-msdlel4p2" />
@@ -1975,19 +1978,11 @@ function MobilePage() {
                                     </div>
                                   </div>
                                 </div>
-                                <AwardsSection />
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt2/comp-mrxye5qe/comp-mrxygkr8">
                                   <div className={"wix-presets-wrapper \x77-d2ff230a-71c3-4e58-8742-d68f69a2de0b comp-mrxygkr8-presets-wrapper"} data-preset="zfcfde1ff">
                                     <div className={"builder-root builder-root comp-mrxygkr8 _root_1fluj_1 _fallbackDirection_uix1w_1 \x6cine-wrapper"} id="comp-mrxygkr8" dir="ltr" data-interact-enter="done">
                                       <div className="_line_1fluj_31 line" />
                                     </div>
-                                  </div>
-                                </div>
-                                <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt2/comp-mrxye5qe/comp-msdlew6h">
-                                  <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-msdlew6h _wrichtext_aqg9v_1 wrichtext" id="comp-msdlew6h" data-interact-enter="done">
-                                    <h3>
-                                      <span>Interested in joining our efforts to bring <span style={{ fontStyle: "italic" }}>The Silence We Flee</span> to audiences as a powerful tool for social change?  We welcome your participation!</span>
-                                    </h3>
                                   </div>
                                 </div>
                                 <div className={"wix-presets-wrapper \x77-4190f51c-3836-49f6-8114-96219c165b29 comp-msdt0ioz-presets-wrapper"} data-preset="z78117e4f">
@@ -2026,8 +2021,19 @@ function MobilePage() {
                                 </div>
                               </div>
                             </div>
+                            <AwardsSection />
                           </section>
                           <section className="ke5pl1 section comp-msdlel4e fwXYgt" id="comp-msdlel4e" tabIndex={-1}>
+                            <div className="contribution-intro"><h2>CONTRIBUTE</h2>
+                                <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt2/comp-mrxye5qe/comp-msdlew6h">
+                                  <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-msdlew6h _wrichtext_aqg9v_1 wrichtext" id="comp-msdlew6h" data-interact-enter="done">
+                                    <h3>
+                                      <span>Interested in joining our efforts to bring <span style={{ fontStyle: "italic" }}>The Silence We Flee</span> to audiences as a powerful tool for social change?  We welcome your participation!</span>
+                                    </h3>
+                                  </div>
+                                </div>
+                            </div>
+
                             <div className={"\x63ontainer _internalContainerRoot_1xyyz_1 builder-root theme-vars builder-root theme-vars comp-msdlel4o"} id="comp-msdlel4o">
                               <div className="_backgroundLayer_1xyyz_25" data-testid="internal-container-background-layer">
                                 <div className="builder-root builder-root comp-msdlel4p2 _background_x7ip3_1 _mask_x7ip3_35 background" id="comp-msdlel4p2" />
