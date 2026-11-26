@@ -216,31 +216,29 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  height: 44px;
-  padding: 0 22px;
-  border: 1px solid #3FA9F5;
-  border-radius: 999px;
-  background: rgb(63 169 245 / .12);
-  color: #EAF4FF;
+  padding: 14px 28px;
+  border: 0;
+  border-radius: 5px;
+  background: #3FA9F5;
+  color: #0A122A;
   font-family: public-sans, sans-serif;
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: .08em;
-  line-height: 1;
-  text-transform: uppercase;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: 1.2;
+  text-transform: none;
   text-decoration: none;
   white-space: nowrap;
-  transition: background .3s, color .3s, transform .3s;
+  transition: filter .3s, transform .3s;
 }
 #main_MF #comp-mrxyh613 .works-action:hover,
 #main_MF #comp-mrxyh613 .works-action:focus-visible {
-  background: #3FA9F5;
-  color: #060B1E;
+  filter: brightness(1.08);
   transform: translateY(-2px);
 }
 @media (max-width: 767px) {
   #main_MF #comp-mrxyh613 .works-actions { margin-top: 18px; gap: 10px; }
-  #main_MF #comp-mrxyh613 .works-action { height: 38px; padding: 0 16px; font-size: 11px; }
+  #main_MF #comp-mrxyh613 .works-action { padding: 10px 16px; font-size: 13px; }
 }
 
 /* Typewriter text */
