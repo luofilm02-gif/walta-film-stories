@@ -6,6 +6,7 @@ import type { CSSProperties } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/index.css?raw";
 import heroPortrait from "../assets/hero-portrait-cutout.png.asset.json";
+import heroBackground from "../assets/hero-background.jpg.asset.json";
 import { recolorCapturedCSS } from "../styles/recolor";
 export const Route = createFileRoute("/")({
   loader: () => ({ importedPhoneProfile: importedRequestPhone() }),
@@ -254,7 +255,7 @@ function DesktopPage() {
                                   <div className="builder-root builder-root comp-mrxye5pc1 _background_x7ip3_1 _mask_x7ip3_35 background" style={{ "--motion-comp-height": "1027px" } as CSSProperties} id="comp-mrxye5pc1" data-motion-part="BG_LAYER comp-mrxye5pc1">
                                     <div className="_media_x7ip3_25" data-motion-part="BG_MEDIA comp-mrxye5pc1">
                                       <div data-ce="wow-image" className="_image_8j9vj_1" style={{ "--wix-img-max-width": "max(984px, 100%)" } as CSSProperties} id="bgImg_comp-mrxye5pc1" data-motion-part="BG_IMG comp-mrxye5pc1">
-                                        <img style={{ width: "1521px", height: "1027px", objectFit: "cover" }} alt="Naomi on the run from government forces." fetchPriority="high" src="/site-assets/d1585078ff5b85c0.avif" data-site-import-responsive="53" />
+                                        <img className="hero-background-image" alt="Hassan Mageye with fellow filmmakers at a film event" fetchPriority="high" src={heroBackground.url} />
                                       </div>
                                     </div>
                                   </div>
@@ -1445,7 +1446,7 @@ function MobilePage() {
                                   <div className="builder-root builder-root comp-mrxye5pc1 _background_x7ip3_1 _mask_x7ip3_35 background" style={{ "--motion-comp-height": "810px" } as CSSProperties} id="comp-mrxye5pc1" data-motion-part="BG_LAYER comp-mrxye5pc1">
                                     <div className="_media_x7ip3_25" data-motion-part="BG_MEDIA comp-mrxye5pc1">
                                       <div data-ce="wow-image" className="_image_8j9vj_1" style={{ "--wix-img-max-width": "max(984px, 100%)" } as CSSProperties} id="bgImg_comp-mrxye5pc1" data-motion-part="BG_IMG comp-mrxye5pc1">
-                                        <img style={{ width: "390px", height: "844px", objectFit: "cover" }} alt="Naomi on the run from government forces." fetchPriority="high" src="/site-assets/729bcf5328c51464.avif" />
+                                        <img className="hero-background-image" alt="Hassan Mageye with fellow filmmakers at a film event" fetchPriority="high" src={heroBackground.url} />
                                       </div>
                                     </div>
                                   </div>

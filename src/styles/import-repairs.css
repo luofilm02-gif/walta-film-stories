@@ -49,42 +49,65 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
 * { --borderColor-rgb: 245,248,255 !important; --buttonsBackgroundColor: 63,169,245 !important; --buttonsBackgroundColor-rgb: 63,169,245 !important; --buttonsBackgroundColorHover: 63,169,245 !important; --buttonsBackgroundColorHover-rgb: 63,169,245 !important; --buttonsBorderColor-rgb: 6,11,30 !important; --buttonsColor: 6,11,30 !important; --buttonsColor-rgb: 6,11,30 !important; --buttonsColorHover: 6,11,30 !important; --buttonsColorHover-rgb: 6,11,30 !important; --dropdownBackgroundColor: 6,11,30 !important; --dropdownBackgroundColor-rgb: 6,11,30 !important; --dropdownOptionTextColor: 245,248,255 !important; --dropdownOptionTextColor-rgb: 245,248,255 !important; --formBackground: 6,11,30 !important; --formBackground-rgb: 6,11,30 !important; --headerFiveColor: 245,248,255 !important; --headerFiveColor-rgb: 245,248,255 !important; --headerFourColor: 245,248,255 !important; --headerFourColor-rgb: 245,248,255 !important; --headerOneColor: 245,248,255 !important; --headerOneColor-rgb: 245,248,255 !important; --headerSixColor: 245,248,255 !important; --headerSixColor-rgb: 245,248,255 !important; --headerThreeColor: 245,248,255 !important; --headerThreeColor-rgb: 245,248,255 !important; --headerTwoColor: 245,248,255 !important; --headerTwoColor-rgb: 245,248,255 !important; --inputBackgroundColor: 6,11,30 !important; --inputBackgroundColor-rgb: 6,11,30 !important; --inputBackgroundColorHover: 6,11,30 !important; --inputBackgroundColorHover-rgb: 6,11,30 !important; --inputBorderColor-rgb: 245,248,255 !important; --inputBorderColorHover: 245,248,255 !important; --inputBorderColorHover-rgb: 245,248,255 !important; --inputLabelColor: 245,248,255 !important; --inputLabelColor-rgb: 245,248,255 !important; --inputNoteColor: 200,215,245 !important; --inputNoteColor-rgb: 200,215,245 !important; --inputOptionColor: 245,248,255 !important; --inputOptionColor-rgb: 245,248,255 !important; --inputPlaceholderColor: 200,215,245 !important; --inputPlaceholderColor-rgb: 200,215,245 !important; --inputSelectionColor: 63,169,245 !important; --inputSelectionColor-rgb: 63,169,245 !important; --inputValueColor: 245,248,255 !important; --inputValueColor-rgb: 245,248,255 !important; --linkColor: 63,169,245 !important; --linkColor-rgb: 63,169,245 !important; --nextButtonBackgroundColor: 63,169,245 !important; --nextButtonBackgroundColor-rgb: 63,169,245 !important; --nextButtonBackgroundColorHover: 63,169,245 !important; --nextButtonBackgroundColorHover-rgb: 63,169,245 !important; --nextButtonBorderColor-rgb: 6,11,30 !important; --nextButtonBorderColorHover-rgb: 6,11,30 !important; --nextButtonColor: 6,11,30 !important; --nextButtonColor-rgb: 6,11,30 !important; --nextButtonColorHover: 6,11,30 !important; --nextButtonColorHover-rgb: 6,11,30 !important; --paragraphColor: 245,248,255 !important; --paragraphColor-rgb: 245,248,255 !important; --previousButtonBackgroundColor: 63,169,245 !important; --previousButtonBackgroundColor-rgb: 63,169,245 !important; --previousButtonBackgroundColorHover: 63,169,245 !important; --previousButtonBackgroundColorHover-rgb: 63,169,245 !important; --previousButtonBorderColor: 245,248,255 !important; --previousButtonBorderColor-rgb: 245,248,255 !important; --previousButtonBorderColorHover-rgb: 6,11,30 !important; --previousButtonColor: 245,248,255 !important; --previousButtonColor-rgb: 245,248,255 !important; --previousButtonColorHover: 6,11,30 !important; --previousButtonColorHover-rgb: 6,11,30 !important; --shadowColor-rgb: 245,248,255 !important; --submitButtonBackgroundColor: 6,11,30 !important; --submitButtonBackgroundColor-rgb: 6,11,30 !important; --submitButtonBackgroundColorHover: 63,169,245 !important; --submitButtonBackgroundColorHover-rgb: 63,169,245 !important; --submitButtonBorderColor-rgb: 6,11,30 !important; --submitButtonBorderColorHover-rgb: 6,11,30 !important; --submitButtonColor: 63,169,245 !important; --submitButtonColor-rgb: 63,169,245 !important; --submitButtonColorHover: 6,11,30 !important; --submitButtonColorHover-rgb: 6,11,30 !important; --thankYouMessageColor: 245,248,255 !important; --thankYouMessageColor-rgb: 245,248,255 !important; }
 
 /* Keep the imported hero content intact, with the portrait to its left. */
-#main_MF #comp-mrxye4bt { height: auto; min-height: 0; }
-#main_MF #comp-mrxye5p9 { position: relative; height: auto !important; min-height: 720px; }
+#main_MF #comp-mrxye4bt { height: auto !important; min-height: 0 !important; }
+#main_MF #comp-mrxye5p9 { position: relative; display: block !important; height: auto !important; min-height: 0 !important; }
+#main_MF #comp-mrxye5p9 > ._backgroundLayer_1xyyz_25 { z-index: 0 !important; }
+#main_MF #bgImg_comp-mrxye5pc1, #main_MF #comp-mrxye5pc1 { height: 100% !important; }
+#main_MF #bgImg_comp-mrxye5pc1 .hero-background-image { width: 100% !important; height: 100% !important; object-fit: cover; object-position: center; }
 #main_MF #comp-mrxye4bt .max-width-container {
   position: relative;
   z-index: 2;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  grid-template-rows: repeat(4, min-content) !important;
+  align-content: center;
+  align-items: start;
   width: 43%;
   max-width: 640px;
   margin: 0 5% 0 52%;
-  padding: 80px 0;
-  gap: 26px;
-  min-height: 720px;
+  padding: 48px 0 !important;
+  gap: 22px 16px !important;
+  min-height: 600px !important;
+  height: auto !important;
 }
 #main_MF #comp-mrxye4bt .max-width-container > * {
-  position: relative;
-  margin: 0;
-  inset: auto;
-  width: 100%;
+  position: relative !important;
+  margin: 0 !important;
+  inset: auto !important;
+  width: 100% !important;
   max-width: 100%;
   min-height: 0;
-  height: auto;
+  height: auto !important;
   align-self: auto;
+  grid-area: auto !important;
 }
-#main_MF #comp-mrxye4bt h1 { font-size: 64px; line-height: 1.08; letter-spacing: 0; }
-#main_MF #comp-mrxye4bt p { font-size: 18px; line-height: 1.6; }
-#main_MF #comp-mrxye4bt #comp-mrxyfy6x { width: 240px; max-width: 100%; }
+#main_MF #comp-mrxye4bt .max-width-container > :nth-child(-n+3) { grid-column: 1 / -1 !important; }
+#main_MF #comp-mrxye4bt .max-width-container > .wix-presets-wrapper { display: block !important; }
+#main_MF #comp-mrxye4bt h1 { font-size: 56px !important; line-height: 1.08 !important; letter-spacing: 0; text-align: left !important; }
+#main_MF #comp-mrxye4bt p { font-size: 18px !important; line-height: 1.6 !important; text-align: left !important; }
+#main_MF #comp-mrxye4bt :is(#comp-mrxyfy6x, #comp-mrxyfybb) {
+  position: relative !important;
+  inset: auto !important;
+  margin: 0 !important;
+  width: 100% !important;
+  max-width: 100%;
+  min-height: 54px !important;
+  height: 54px !important;
+  padding: 10px 12px !important;
+  box-sizing: border-box;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+#main_MF #comp-mrxye4bt :is(#comp-mrxyfy6x, #comp-mrxyfybb) .label { font-size: 16px !important; line-height: 1.2 !important; white-space: nowrap; letter-spacing: 0; }
+#main_MF #comp-mrxye4bt :is(#comp-mrxyfy6x, #comp-mrxyfybb) .animated-icon { width: 18px !important; height: 18px !important; }
 .hero-portrait {
   position: absolute;
   z-index: 2;
   left: 2%;
   right: auto;
   bottom: 0;
-  height: 94%;
+  height: 96%;
   width: 48%;
   max-width: 740px;
   object-fit: contain;
@@ -99,33 +122,34 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
     width: auto;
     max-width: none;
     margin: 0 24px;
-    padding: 32px 0 48px;
-    min-height: 0;
-    gap: 20px;
+    padding: 24px 0 36px !important;
+    min-height: 0 !important;
+    gap: 16px 10px !important;
   }
-  #main_MF #comp-mrxye4bt h1 { font-size: 40px; }
-  #main_MF #comp-mrxye4bt p { font-size: 16px; }
+  #main_MF #comp-mrxye4bt h1 { font-size: 36px !important; }
+  #main_MF #comp-mrxye4bt p { font-size: 16px !important; }
+  #main_MF #comp-mrxye4bt :is(#comp-mrxyfy6x, #comp-mrxyfybb) .label { font-size: 11px !important; }
   .hero-portrait {
     position: relative;
     left: auto;
     width: 100%;
-    height: 340px;
+    height: 260px;
     max-width: 100%;
     grid-row: 1;
   }
 }
 
 /* Keep the hero title readable where it meets the photo. */
-#comp-mrxye5p9::after {
+#main_MF #comp-mrxye5p9::after {
   content: "";
   position: absolute;
   inset: 0;
   z-index: 1;
   pointer-events: none;
-  background: linear-gradient(90deg, rgb(var(--wix-color-1) / .65), rgb(var(--wix-color-1) / .96) 55%);
+  background: linear-gradient(90deg, rgb(var(--wix-color-1) / .35), rgb(var(--wix-color-1) / .82) 55%);
 }
 @media (max-width: 767px) {
-  #comp-mrxye5p9::after {
-    background: rgb(var(--wix-color-1) / .85);
+  #main_MF #comp-mrxye5p9::after {
+    background: rgb(var(--wix-color-1) / .72);
   }
 }

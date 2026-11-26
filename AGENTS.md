@@ -30,3 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - Preserve imported page markup and interactions in each route file, with source styles and assets separate, to retain capture fidelity.
+- Override captured hero sizing and button wrapper display in the repair stylesheet so source grid rules cannot stretch the hero or separate its actions.
