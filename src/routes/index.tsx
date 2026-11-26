@@ -132,27 +132,76 @@ function DesktopPage() {
                                           <li className="_listItem_1xgw8_1" data-part="menu-item" data-animation-name="none">
                                             <div className="_itemWrapper_1xgw8_10">
                                               <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
-                                                <a className="" href="/about" target="_self">
+                                                <a className="" href="/bio" target="_self">
                                                   <span className="_labelWrapper_1xgw8_75">
-                                                    <span className="_label_1xgw8_18" data-part="label">About</span>
+                                                    <span className="_label_1xgw8_18" data-part="label">Bio</span>
                                                   </span>
                                                 </a>
                                               </div>
                                             </div>
                                             <span className="_divider_1xgw8_205" />
                                           </li>
-                                          <li className="_listItem_1xgw8_1" data-part="menu-item" data-animation-name="none">
+<li className="_listItem_1xgw8_1" data-part="menu-item" data-animation-name="none">
+                                            <div className="_itemWrapper_1xgw8_10">
+                                              <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
+                                                <a className="" href="/resume" target="_self">
+                                                  <span className="_labelWrapper_1xgw8_75">
+                                                    <span className="_label_1xgw8_18" data-part="label">Resume</span>
+                                                  </span>
+                                                </a>
+                                              </div>
+                                            </div>
+                                            <span className="_divider_1xgw8_205" />
+                                          </li>
+<li className="_listItem_1xgw8_1" data-part="menu-item" data-animation-name="none">
+                                            <div className="_itemWrapper_1xgw8_10">
+                                              <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
+                                                <a className="" href="/projects" target="_self">
+                                                  <span className="_labelWrapper_1xgw8_75">
+                                                    <span className="_label_1xgw8_18" data-part="label">Projects</span>
+                                                  </span>
+                                                </a>
+                                              </div>
+                                            </div>
+                                            <span className="_divider_1xgw8_205" />
+                                          </li>
+<li className="_listItem_1xgw8_1" data-part="menu-item" data-animation-name="none">
+                                            <div className="_itemWrapper_1xgw8_10">
+                                              <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
+                                                <a className="" href="/events" target="_self">
+                                                  <span className="_labelWrapper_1xgw8_75">
+                                                    <span className="_label_1xgw8_18" data-part="label">Events</span>
+                                                  </span>
+                                                </a>
+                                              </div>
+                                            </div>
+                                            <span className="_divider_1xgw8_205" />
+                                          </li>
+<li className="_listItem_1xgw8_1" data-part="menu-item" data-animation-name="none">
                                             <div className="_itemWrapper_1xgw8_10">
                                               <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
                                                 <a className="" href="/blank-2" target="_self">
                                                   <span className="_labelWrapper_1xgw8_75">
-                                                    <span className="_label_1xgw8_18" data-part="label">Behind the Scenes</span>
+                                                    <span className="_label_1xgw8_18" data-part="label">Gallery</span>
                                                   </span>
                                                 </a>
                                               </div>
                                             </div>
                                             <span className="_divider_1xgw8_205" />
                                           </li>
+<li className="_listItem_1xgw8_1" data-part="menu-item" data-animation-name="none">
+                                            <div className="_itemWrapper_1xgw8_10">
+                                              <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
+                                                <a className="" href="/contact" target="_self">
+                                                  <span className="_labelWrapper_1xgw8_75">
+                                                    <span className="_label_1xgw8_18" data-part="label">Contact</span>
+                                                  </span>
+                                                </a>
+                                              </div>
+                                            </div>
+                                            <span className="_divider_1xgw8_205" />
+                                          </li>
+                                          
                                         </ul>
                                         <div className="_root_12ho9_1">
                                           <div className={"_root_107ew_1 _hidden_107ew_39 \x73croll-button"} aria-hidden="true" aria-label="scroll">
@@ -1273,27 +1322,76 @@ function MobilePage() {
                                           <li className="_listItem_1xgw8_1" data-part="menu-item" data-animation-name="none">
                                             <div className="_itemWrapper_1xgw8_10">
                                               <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
-                                                <a className="" href="/about" target="_self">
+                                                <a className="" href="/bio" target="_self">
                                                   <span className="_labelWrapper_1xgw8_75">
-                                                    <span className="_label_1xgw8_18" data-part="label">About</span>
+                                                    <span className="_label_1xgw8_18" data-part="label">Bio</span>
                                                   </span>
                                                 </a>
                                               </div>
                                             </div>
                                             <span className="_divider_1xgw8_205" />
                                           </li>
-                                          <li className="_listItem_1xgw8_1" data-part="menu-item" data-animation-name="none">
+<li className="_listItem_1xgw8_1" data-part="menu-item" data-animation-name="none">
+                                            <div className="_itemWrapper_1xgw8_10">
+                                              <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
+                                                <a className="" href="/resume" target="_self">
+                                                  <span className="_labelWrapper_1xgw8_75">
+                                                    <span className="_label_1xgw8_18" data-part="label">Resume</span>
+                                                  </span>
+                                                </a>
+                                              </div>
+                                            </div>
+                                            <span className="_divider_1xgw8_205" />
+                                          </li>
+<li className="_listItem_1xgw8_1" data-part="menu-item" data-animation-name="none">
+                                            <div className="_itemWrapper_1xgw8_10">
+                                              <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
+                                                <a className="" href="/projects" target="_self">
+                                                  <span className="_labelWrapper_1xgw8_75">
+                                                    <span className="_label_1xgw8_18" data-part="label">Projects</span>
+                                                  </span>
+                                                </a>
+                                              </div>
+                                            </div>
+                                            <span className="_divider_1xgw8_205" />
+                                          </li>
+<li className="_listItem_1xgw8_1" data-part="menu-item" data-animation-name="none">
+                                            <div className="_itemWrapper_1xgw8_10">
+                                              <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
+                                                <a className="" href="/events" target="_self">
+                                                  <span className="_labelWrapper_1xgw8_75">
+                                                    <span className="_label_1xgw8_18" data-part="label">Events</span>
+                                                  </span>
+                                                </a>
+                                              </div>
+                                            </div>
+                                            <span className="_divider_1xgw8_205" />
+                                          </li>
+<li className="_listItem_1xgw8_1" data-part="menu-item" data-animation-name="none">
                                             <div className="_itemWrapper_1xgw8_10">
                                               <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
                                                 <a className="" href="/blank-2" target="_self">
                                                   <span className="_labelWrapper_1xgw8_75">
-                                                    <span className="_label_1xgw8_18" data-part="label">Behind the Scenes</span>
+                                                    <span className="_label_1xgw8_18" data-part="label">Gallery</span>
                                                   </span>
                                                 </a>
                                               </div>
                                             </div>
                                             <span className="_divider_1xgw8_205" />
                                           </li>
+<li className="_listItem_1xgw8_1" data-part="menu-item" data-animation-name="none">
+                                            <div className="_itemWrapper_1xgw8_10">
+                                              <div className="item _labelContainer_1xgw8_18" data-part="menu-item-content" data-interactive="true">
+                                                <a className="" href="/contact" target="_self">
+                                                  <span className="_labelWrapper_1xgw8_75">
+                                                    <span className="_label_1xgw8_18" data-part="label">Contact</span>
+                                                  </span>
+                                                </a>
+                                              </div>
+                                            </div>
+                                            <span className="_divider_1xgw8_205" />
+                                          </li>
+                                          
                                         </ul>
                                         <div className="_root_12ho9_1">
                                           <div className={"_root_107ew_1 _hidden_107ew_39 \x73croll-button"} aria-hidden="true" aria-label="scroll">
@@ -2369,7 +2467,12 @@ function ImportedMenu({ closeMenu }: { closeMenu: () => void }) {
 <path d="M531.936 536.904L323.094 328.063 114.253 536.904l-32.064-32.062L291.032 296 82.189 87.157l32.064-32.061 208.842 208.842L531.936 55.096 564 87.157 355.155 296 564 504.842l-32.064 32.062z"></path>
 </g>
 </svg>
-</div></div></button></div></header><main className="_main_1azfb_77"><div id="comp-mb7ogqrp_r_comp-mrxyjqqo-hamburger-menu-content"><nav aria-label="Site" className="_root_o27jg_2 navbar _navbar_cohan_1 _navbar_1azfb_96 _ltr_cohan_24" data-hook="menu-root" data-part="navbar" dir="ltr"><ul className="_container_o27jg_173"><li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18 menu__item--selected" data-interactive="false" data-part="menu-item-content" data-selected="true"><a aria-current="page" className="" data-part="menu-item-link" data-testid="linkElement" href="/"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">Home</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li><li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/about" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">About</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li><li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/blank-2" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">Behind the Scenes</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li></ul><div className="_root_12ho9_1"><div aria-hidden="true" aria-label="scroll" className="_root_107ew_1 _hidden_107ew_39 scroll-button" data-hidden="true" data-menu-scroll-action="page" data-part="scroll-backward-button"><span className="_icon_107ew_13"><svg viewBox="0 0 6 12" xmlns="http://www.w3.org/2000/svg"><path d="M0 6L5.2 0 6 .7 1.3 6 6 11.3 5.2 12z"></path></svg></span></div><div aria-hidden="true" aria-label="scroll" className="_root_107ew_1 _hidden_107ew_39 scroll-button" data-hidden="true" data-menu-scroll-action="page" data-part="scroll-forward-button"><span className="_icon_107ew_13"><svg viewBox="0 0 6 12" xmlns="http://www.w3.org/2000/svg"><path d="M6 6L.8 0 0 .7 4.7 6 0 11.3l.8.7z"></path></svg></span></div></div></nav></div><div className="hamburger-menu-content _content_1azfb_83"><div className="container _internalContainerRoot_1xyyz_1 builder-root builder-root comp-mb7ogqrp_r_comp-mrxyjqra2" data-testid="internal-container-root" id="comp-mb7ogqrp_r_comp-mrxyjqra2"><div className="_backgroundLayer_1xyyz_25" data-testid="internal-container-background-layer"></div><div className="comp-mb7ogqrp_r_comp-mrxyjqra2-container" data-testid="internal-container-content" role="group"></div></div></div></main></div><div className="_backdrop_1azfb_22"></div></div>);
+</div></div></button></div></header><main className="_main_1azfb_77"><div id="comp-mb7ogqrp_r_comp-mrxyjqqo-hamburger-menu-content"><nav aria-label="Site" className="_root_o27jg_2 navbar _navbar_cohan_1 _navbar_1azfb_96 _ltr_cohan_24" data-hook="menu-root" data-part="navbar" dir="ltr"><ul className="_container_o27jg_173"><li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18 menu__item--selected" data-interactive="false" data-part="menu-item-content" data-selected="true"><a aria-current="page" className="" data-part="menu-item-link" data-testid="linkElement" href="/"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">Home</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li><li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/bio" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">Bio</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li>
+<li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/resume" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">Resume</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li>
+<li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/projects" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">Projects</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li>
+<li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/events" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">Events</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li>
+<li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/blank-2" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">Gallery</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li>
+<li className="_listItem_1xgw8_1" data-animation-name="none" data-item-depth="0" data-part="menu-item"><div className="_itemWrapper_1xgw8_10"><div className="item _labelContainer_1xgw8_18" data-interactive="true" data-part="menu-item-content"><a className="" data-part="menu-item-link" data-testid="linkElement" href="/contact" target="_self"><span className="_labelWrapper_1xgw8_75"><span className="item-label _label_1xgw8_18" data-part="label">Contact</span></span></a></div></div><span className="_divider_1xgw8_205"></span></li></ul><div className="_root_12ho9_1"><div aria-hidden="true" aria-label="scroll" className="_root_107ew_1 _hidden_107ew_39 scroll-button" data-hidden="true" data-menu-scroll-action="page" data-part="scroll-backward-button"><span className="_icon_107ew_13"><svg viewBox="0 0 6 12" xmlns="http://www.w3.org/2000/svg"><path d="M0 6L5.2 0 6 .7 1.3 6 6 11.3 5.2 12z"></path></svg></span></div><div aria-hidden="true" aria-label="scroll" className="_root_107ew_1 _hidden_107ew_39 scroll-button" data-hidden="true" data-menu-scroll-action="page" data-part="scroll-forward-button"><span className="_icon_107ew_13"><svg viewBox="0 0 6 12" xmlns="http://www.w3.org/2000/svg"><path d="M6 6L.8 0 0 .7 4.7 6 0 11.3l.8.7z"></path></svg></span></div></div></nav></div><div className="hamburger-menu-content _content_1azfb_83"><div className="container _internalContainerRoot_1xyyz_1 builder-root builder-root comp-mb7ogqrp_r_comp-mrxyjqra2" data-testid="internal-container-root" id="comp-mb7ogqrp_r_comp-mrxyjqra2"><div className="_backgroundLayer_1xyyz_25" data-testid="internal-container-background-layer"></div><div className="comp-mb7ogqrp_r_comp-mrxyjqra2-container" data-testid="internal-container-content" role="group"></div></div></div></main></div><div className="_backdrop_1azfb_22"></div></div>);
 }
 
 type ImportedControls = {
