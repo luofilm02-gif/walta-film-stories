@@ -5,6 +5,7 @@ import { getRequestHeader, getResponseHeader, setResponseHeader } from "@tanstac
 import type { CSSProperties } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/index.css?raw";
+import heroPortrait from "../assets/hero-portrait.jpg.asset.json";
 import { recolorCapturedCSS } from "../styles/recolor";
 export const Route = createFileRoute("/")({
   loader: () => ({ importedPhoneProfile: importedRequestPhone() }),
@@ -259,6 +260,7 @@ function DesktopPage() {
                                   </div>
                                 </div>
                               </div>
+                              <img className="hero-portrait" alt="Hassan Mageye" src={heroPortrait.url} />
                               <div className={"comp-mrxye5p9-container \x6dax-width-container"} role="group">
                                 <div className={"_root_1w52m_1 _minHeightFix_1w52m_5 \x63ontainer builder-root builder-root comp-mrxyfxuw"} id="comp-mrxyfxuw">
                                   <div className={"\x63ontainer _internalContainerRoot_1xyyz_1 builder-root builder-root comp-mrxyfxux3 comp-mrxyfxux3-container"} id="comp-mrxyfxux3">
@@ -1449,6 +1451,7 @@ function MobilePage() {
                                   </div>
                                 </div>
                               </div>
+                              <img className="hero-portrait" alt="Hassan Mageye" src={heroPortrait.url} />
                               <div className={"comp-mrxye5p9-container \x6dax-width-container"} role="group">
                                 <div className={"_root_1w52m_1 _minHeightFix_1w52m_5 \x63ontainer builder-root builder-root comp-mrxyfxuw"} id="comp-mrxyfxuw">
                                   <div className={"\x63ontainer _internalContainerRoot_1xyyz_1 builder-root builder-root comp-mrxyfxux3 comp-mrxyfxux3-container"} id="comp-mrxyfxux3">
