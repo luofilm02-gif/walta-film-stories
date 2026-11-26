@@ -16,3 +16,4 @@
 - [x] Improve contribution fields; verified desktop and phone.
 - [x] Remove the duplicated Updates section and add only a heading above the existing news below Works.
 - [ ] Connect real contribution payments — built-in providers are unavailable for Uganda film contributions; awaiting the user's payment-service checkout link.
+- [x] Remove the two empty placeholder boxes that rendered as solid rectangles below the Works buttons.
