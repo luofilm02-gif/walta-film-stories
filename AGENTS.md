@@ -32,3 +32,4 @@ use the editor.
 - Preserve imported page markup and interactions in each route file, with source styles and assets separate, to retain capture fidelity.
 - Override captured hero sizing and button wrapper display in the repair stylesheet so source grid rules cannot stretch the hero or separate its actions.
 - Keep Works slide actions in the slideshow's slide records and render only the active action, so image changes and their buttons stay synchronized.
+- Insert the shared Updates section after the captured Works section during tree repair, so desktop and phone keep identical news without rewriting imported markup.
