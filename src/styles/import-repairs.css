@@ -19,20 +19,20 @@
 }
 
 /* Site palette: all-blue — deep navy backgrounds with bright azure accents. */
-:root, body, body *, .theme-vars {
-  --wix-color-1: 6,11,30; --wix-color-2: 11,22,56; --wix-color-3: 22,41,79;
-  --wix-color-4: 200,215,245; --wix-color-5: 245,248,255;
-  --wix-color-6: 11,22,56; --wix-color-7: 22,41,79; --wix-color-8: 63,169,245;
-  --wix-color-9: 200,215,245; --wix-color-10: 245,248,255; --wix-color-11: 11,22,56;
-  --wix-color-12: 22,41,79; --wix-color-13: 30,95,216; --wix-color-14: 200,215,245;
-  --wix-color-15: 245,248,255; --wix-color-16: 11,22,56; --wix-color-17: 22,41,79;
-  --wix-color-18: 30,95,216; --wix-color-19: 200,215,245; --wix-color-20: 245,248,255;
-  --wix-color-21: 11,22,56; --wix-color-22: 22,41,79; --wix-color-23: 30,95,216;
-  --wix-color-24: 200,215,245; --wix-color-25: 245,248,255; --wix-color-26: 6,11,30;
-  --wix-color-27: 245,248,255; --wix-color-28: 11,22,56; --wix-color-29: 22,41,79;
-  --wix-color-30: 200,215,245; --wix-color-31: 63,169,245; --wix-color-32: 30,95,216;
-  --wix-color-33: 20,45,100; --wix-color-34: 8,16,44; --wix-color-38: 63,169,245;
-  --wix-color-40: 6,11,30;
+:root, :host, .spxThemeOverride, body, body * {
+  --wix-color-1: 6,11,30 !important; --wix-color-2: 11,22,56 !important; --wix-color-3: 22,41,79 !important;
+  --wix-color-4: 200,215,245 !important; --wix-color-5: 245,248,255 !important;
+  --wix-color-6: 11,22,56 !important; --wix-color-7: 22,41,79 !important; --wix-color-8: 63,169,245 !important;
+  --wix-color-9: 200,215,245 !important; --wix-color-10: 245,248,255 !important; --wix-color-11: 11,22,56 !important;
+  --wix-color-12: 22,41,79 !important; --wix-color-13: 30,95,216 !important; --wix-color-14: 200,215,245 !important;
+  --wix-color-15: 245,248,255 !important; --wix-color-16: 11,22,56 !important; --wix-color-17: 22,41,79 !important;
+  --wix-color-18: 30,95,216 !important; --wix-color-19: 200,215,245 !important; --wix-color-20: 245,248,255 !important;
+  --wix-color-21: 11,22,56 !important; --wix-color-22: 22,41,79 !important; --wix-color-23: 30,95,216 !important;
+  --wix-color-24: 200,215,245 !important; --wix-color-25: 245,248,255 !important; --wix-color-26: 6,11,30 !important;
+  --wix-color-27: 245,248,255 !important; --wix-color-28: 11,22,56 !important; --wix-color-29: 22,41,79 !important;
+  --wix-color-30: 200,215,245 !important; --wix-color-31: 63,169,245 !important; --wix-color-32: 30,95,216 !important;
+  --wix-color-33: 20,45,100 !important; --wix-color-34: 8,16,44 !important; --wix-color-38: 63,169,245 !important;
+  --wix-color-40: 6,11,30 !important;
 }
 body { background-color: rgb(6,11,30); }
 /* Tint the captured gold logo toward the blue palette. */
