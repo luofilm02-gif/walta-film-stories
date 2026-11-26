@@ -52,6 +52,15 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
 #main_MF #comp-mrxye4bt { height: auto !important; min-height: 0 !important; }
 #main_MF #comp-mrxye5p9 { position: relative; display: block !important; height: auto !important; min-height: 0 !important; }
 #main_MF #comp-mrxye5p9 > ._backgroundLayer_1xyyz_25 { z-index: 0 !important; }
+#main_MF #comp-mrxye5p9 > ._backgroundLayer_1xyyz_25::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(90deg, rgb(var(--wix-color-1) / .3), rgb(var(--wix-color-1) / .82) 60%);
+  pointer-events: none;
+}
+#main_MF #comp-mrxye5pc1 [data-motion-part] { transform: none !important; }
 #main_MF #bgImg_comp-mrxye5pc1, #main_MF #comp-mrxye5pc1 { height: 100% !important; }
 #main_MF #bgImg_comp-mrxye5pc1 .hero-background-image { width: 100% !important; height: 100% !important; object-fit: cover; object-position: center; }
 #main_MF #comp-mrxye4bt .max-width-container {
