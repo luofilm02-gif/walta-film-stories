@@ -5,7 +5,7 @@ import { getRequestHeader, getResponseHeader, setResponseHeader } from "@tanstac
 import type { CSSProperties } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/index.css?raw";
-import heroPortrait from "../assets/hero-portrait.jpg.asset.json";
+import heroPortrait from "../assets/hero-portrait-cutout.png.asset.json";
 import { recolorCapturedCSS } from "../styles/recolor";
 export const Route = createFileRoute("/")({
   loader: () => ({ importedPhoneProfile: importedRequestPhone() }),

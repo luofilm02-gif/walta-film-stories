@@ -48,29 +48,69 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
 :root, :host, .spxThemeOverride { --color_0: 6,11,30 !important; --color_1: 6,11,30 !important; --color_2: 11,22,56 !important; --color_3: 22,41,79 !important; --color_4: 200,215,245 !important; --color_5: 245,248,255 !important; --color_6: 11,22,56 !important; --color_7: 22,41,79 !important; --color_8: 63,169,245 !important; --color_9: 200,215,245 !important; --color_10: 245,248,255 !important; --color_11: 6,11,30 !important; --color_12: 11,22,56 !important; --color_13: 22,41,79 !important; --color_14: 200,215,245 !important; --color_15: 245,248,255 !important; --color_16: 11,22,56 !important; --color_17: 22,41,79 !important; --color_18: 63,169,245 !important; --color_19: 200,215,245 !important; --color_20: 245,248,255 !important; --color_21: 11,22,56 !important; --color_22: 22,41,79 !important; --color_23: 30,95,216 !important; --color_24: 200,215,245 !important; --color_25: 245,248,255 !important; --color_26: 11,22,56 !important; --color_27: 22,41,79 !important; --color_28: 30,95,216 !important; --color_29: 200,215,245 !important; --color_30: 245,248,255 !important; --color_31: 11,22,56 !important; --color_32: 22,41,79 !important; --color_33: 30,95,216 !important; --color_34: 200,215,245 !important; --color_35: 245,248,255 !important; --color_36: 6,11,30 !important; --color_37: 245,248,255 !important; --color_38: 11,22,56 !important; --color_39: 22,41,79 !important; --color_40: 200,215,245 !important; --color_41: 63,169,245 !important; --color_42: 30,95,216 !important; --color_43: 20,45,100 !important; --color_44: 8,16,44 !important; --color_45: 245,248,255 !important; --color_46: 245,248,255 !important; --color_47: 245,248,255 !important; --color_48: 63,169,245 !important; --color_49: 245,248,255 !important; --color_50: 6,11,30 !important; --color_51: 63,169,245 !important; --color_52: 245,248,255 !important; --color_53: 6,11,30 !important; --color_54: 22,41,79 !important; --color_55: 22,41,79 !important; --color_56: 6,11,30 !important; --color_57: 6,11,30 !important; --color_58: 63,169,245 !important; --color_59: 63,169,245 !important; --color_60: 6,11,30 !important; --color_61: 63,169,245 !important; --color_62: 63,169,245 !important; --color_63: 22,41,79 !important; --color_64: 22,41,79 !important; --color_65: 63,169,245 !important; }
 * { --borderColor-rgb: 245,248,255 !important; --buttonsBackgroundColor: 63,169,245 !important; --buttonsBackgroundColor-rgb: 63,169,245 !important; --buttonsBackgroundColorHover: 63,169,245 !important; --buttonsBackgroundColorHover-rgb: 63,169,245 !important; --buttonsBorderColor-rgb: 6,11,30 !important; --buttonsColor: 6,11,30 !important; --buttonsColor-rgb: 6,11,30 !important; --buttonsColorHover: 6,11,30 !important; --buttonsColorHover-rgb: 6,11,30 !important; --dropdownBackgroundColor: 6,11,30 !important; --dropdownBackgroundColor-rgb: 6,11,30 !important; --dropdownOptionTextColor: 245,248,255 !important; --dropdownOptionTextColor-rgb: 245,248,255 !important; --formBackground: 6,11,30 !important; --formBackground-rgb: 6,11,30 !important; --headerFiveColor: 245,248,255 !important; --headerFiveColor-rgb: 245,248,255 !important; --headerFourColor: 245,248,255 !important; --headerFourColor-rgb: 245,248,255 !important; --headerOneColor: 245,248,255 !important; --headerOneColor-rgb: 245,248,255 !important; --headerSixColor: 245,248,255 !important; --headerSixColor-rgb: 245,248,255 !important; --headerThreeColor: 245,248,255 !important; --headerThreeColor-rgb: 245,248,255 !important; --headerTwoColor: 245,248,255 !important; --headerTwoColor-rgb: 245,248,255 !important; --inputBackgroundColor: 6,11,30 !important; --inputBackgroundColor-rgb: 6,11,30 !important; --inputBackgroundColorHover: 6,11,30 !important; --inputBackgroundColorHover-rgb: 6,11,30 !important; --inputBorderColor-rgb: 245,248,255 !important; --inputBorderColorHover: 245,248,255 !important; --inputBorderColorHover-rgb: 245,248,255 !important; --inputLabelColor: 245,248,255 !important; --inputLabelColor-rgb: 245,248,255 !important; --inputNoteColor: 200,215,245 !important; --inputNoteColor-rgb: 200,215,245 !important; --inputOptionColor: 245,248,255 !important; --inputOptionColor-rgb: 245,248,255 !important; --inputPlaceholderColor: 200,215,245 !important; --inputPlaceholderColor-rgb: 200,215,245 !important; --inputSelectionColor: 63,169,245 !important; --inputSelectionColor-rgb: 63,169,245 !important; --inputValueColor: 245,248,255 !important; --inputValueColor-rgb: 245,248,255 !important; --linkColor: 63,169,245 !important; --linkColor-rgb: 63,169,245 !important; --nextButtonBackgroundColor: 63,169,245 !important; --nextButtonBackgroundColor-rgb: 63,169,245 !important; --nextButtonBackgroundColorHover: 63,169,245 !important; --nextButtonBackgroundColorHover-rgb: 63,169,245 !important; --nextButtonBorderColor-rgb: 6,11,30 !important; --nextButtonBorderColorHover-rgb: 6,11,30 !important; --nextButtonColor: 6,11,30 !important; --nextButtonColor-rgb: 6,11,30 !important; --nextButtonColorHover: 6,11,30 !important; --nextButtonColorHover-rgb: 6,11,30 !important; --paragraphColor: 245,248,255 !important; --paragraphColor-rgb: 245,248,255 !important; --previousButtonBackgroundColor: 63,169,245 !important; --previousButtonBackgroundColor-rgb: 63,169,245 !important; --previousButtonBackgroundColorHover: 63,169,245 !important; --previousButtonBackgroundColorHover-rgb: 63,169,245 !important; --previousButtonBorderColor: 245,248,255 !important; --previousButtonBorderColor-rgb: 245,248,255 !important; --previousButtonBorderColorHover-rgb: 6,11,30 !important; --previousButtonColor: 245,248,255 !important; --previousButtonColor-rgb: 245,248,255 !important; --previousButtonColorHover: 6,11,30 !important; --previousButtonColorHover-rgb: 6,11,30 !important; --shadowColor-rgb: 245,248,255 !important; --submitButtonBackgroundColor: 6,11,30 !important; --submitButtonBackgroundColor-rgb: 6,11,30 !important; --submitButtonBackgroundColorHover: 63,169,245 !important; --submitButtonBackgroundColorHover-rgb: 63,169,245 !important; --submitButtonBorderColor-rgb: 6,11,30 !important; --submitButtonBorderColorHover-rgb: 6,11,30 !important; --submitButtonColor: 63,169,245 !important; --submitButtonColor-rgb: 63,169,245 !important; --submitButtonColorHover: 6,11,30 !important; --submitButtonColorHover-rgb: 6,11,30 !important; --thankYouMessageColor: 245,248,255 !important; --thankYouMessageColor-rgb: 245,248,255 !important; }
 
-/* Portrait photo in the home hero: large, at the right side. */
-#comp-mrxye4bt .max-width-container { position: relative; z-index: 2; }
+/* Keep the imported hero content intact, with the portrait to its left. */
+#main_MF #comp-mrxye5p9 { position: relative; min-height: 720px; }
+#main_MF #comp-mrxye4bt .max-width-container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 43%;
+  max-width: 640px;
+  margin: 0 5% 0 52%;
+  padding: 80px 0;
+  gap: 26px;
+  min-height: 720px;
+}
+#main_MF #comp-mrxye4bt .max-width-container > * {
+  position: relative;
+  margin: 0;
+  inset: auto;
+  width: 100%;
+  max-width: 100%;
+  min-height: 0;
+  height: auto;
+  align-self: auto;
+}
+#main_MF #comp-mrxye4bt h1 { font-size: 64px; line-height: 1.08; letter-spacing: 0; }
+#main_MF #comp-mrxye4bt p { font-size: 18px; line-height: 1.6; }
+#main_MF #comp-mrxye4bt #comp-mrxyfy6x { width: 240px; max-width: 100%; }
 .hero-portrait {
   position: absolute;
-  z-index: 1;
-  right: clamp(0.5rem, 5vw, 5rem);
+  z-index: 2;
+  left: 2%;
+  right: auto;
   bottom: 0;
-  height: min(92%, 940px);
-  width: auto;
-  max-width: 45%;
-  object-fit: cover;
-  object-position: center top;
-  border-radius: 22px 22px 0 0;
-  box-shadow: 0 24px 70px rgba(6,11,30,.8), 0 0 0 1px rgba(63,169,245,.4);
+  height: 94%;
+  width: 48%;
+  max-width: 740px;
+  object-fit: contain;
+  object-position: center bottom;
+  border-radius: 0;
+  box-shadow: none;
   pointer-events: none;
 }
 @media (max-width: 767px) {
+  #main_MF #comp-mrxye5p9 { min-height: 0; }
+  #main_MF #comp-mrxye4bt .max-width-container {
+    width: auto;
+    max-width: none;
+    margin: 0 24px;
+    padding: 32px 0 48px;
+    min-height: 0;
+    gap: 20px;
+  }
+  #main_MF #comp-mrxye4bt h1 { font-size: 40px; }
+  #main_MF #comp-mrxye4bt p { font-size: 16px; }
   .hero-portrait {
-    right: 0;
-    height: 42%;
-    max-width: 55%;
-    border-radius: 16px 16px 0 0;
-    box-shadow: 0 14px 40px rgba(6,11,30,.75), 0 0 0 1px rgba(63,169,245,.35);
+    position: relative;
+    left: auto;
+    width: 100%;
+    height: 340px;
+    max-width: 100%;
+    grid-row: 1;
   }
 }
 
@@ -81,10 +121,10 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
   inset: 0;
   z-index: 1;
   pointer-events: none;
-  background: linear-gradient(90deg, rgba(6,11,30,.95) 0%, rgba(6,11,30,.85) 42%, rgba(6,11,30,.55) 62%, rgba(6,11,30,0) 80%);
+  background: linear-gradient(90deg, rgb(var(--wix-color-1) / .65), rgb(var(--wix-color-1) / .96) 55%);
 }
 @media (max-width: 767px) {
   #comp-mrxye5p9::after {
-    background: linear-gradient(180deg, rgba(6,11,30,.55) 0%, rgba(6,11,30,.2) 45%, rgba(6,11,30,.8) 100%);
+    background: rgb(var(--wix-color-1) / .85);
   }
 }
