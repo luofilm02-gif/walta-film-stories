@@ -60,9 +60,35 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
   background: linear-gradient(90deg, rgb(var(--wix-color-1) / .3), rgb(var(--wix-color-1) / .82) 60%);
   pointer-events: none;
 }
-#main_MF #comp-mrxye5pc1 [data-motion-part] { transform: none !important; }
-#main_MF #bgImg_comp-mrxye5pc1, #main_MF #comp-mrxye5pc1 { height: 100% !important; }
-#main_MF #bgImg_comp-mrxye5pc1 .hero-background-image { width: 100% !important; height: 100% !important; object-fit: cover; object-position: center; }
+/* Remove the captured viewport-sized parallax canvas, not the compact hero size. */
+#main_MF #comp-mrxye5pc1 [data-motion-part] {
+  position: absolute !important;
+  inset: 0 !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  transform: none !important;
+  animation: none !important;
+}
+#main_MF #bgImg_comp-mrxye5pc1, #main_MF #comp-mrxye5pc1 { height: 100% !important; overflow: hidden; }
+#main_MF #bgImg_comp-mrxye5pc1 {
+  background: rgb(var(--wix-color-1));
+}
+#main_MF #bgImg_comp-mrxye5pc1 .hero-background-image {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain;
+  object-position: center;
+  filter: grayscale(1) brightness(.6) contrast(1.08);
+}
+#main_MF #bgImg_comp-mrxye5pc1::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgb(var(--wix-color-1) / .15), rgb(var(--wix-color-1) / .72));
+  pointer-events: none;
+}
 #main_MF #comp-mrxye4bt .max-width-container {
   position: relative;
   z-index: 2;
