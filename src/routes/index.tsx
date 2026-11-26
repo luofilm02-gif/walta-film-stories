@@ -1,6 +1,7 @@
 import { Children, cloneElement, isValidElement, useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
 import { SideSlideshow } from "@/components/home/SideSlideshow";
 import { WorksCopy } from "@/components/home/WorksCopy";
+import { AwardsSection } from "@/components/home/AwardsSection";
 import importedRepairsCSS from "../styles/import-repairs.css?raw";
 import { createIsomorphicFn } from "@tanstack/react-start";
 import { getRequestHeader, getResponseHeader, setResponseHeader } from "@tanstack/react-start/server";
@@ -771,16 +772,9 @@ function DesktopPage() {
                                       </span>
                                     </p>
                                     <p>
-                                      <span>Released in Uganda in 2025, the last film Mageye wrote and directed, <span style={{ fontStyle: "italic" }}><span style={{ textDecoration: "underline" }}><a href="https://www.imdb.com/title/tt36166805/" rel="noreferrer noopener" target="_blank">Kimote</a></span>, </span>won<span style={{ fontStyle: "italic" }}> </span>7 awards for Best Actor, Best Feature Film, Best Supporting Actor, Best Director, Best Screenplay, Best Cinematography, and Best Indigenous Film at the Uganda Film Festival. </span>
-                                    </p>
-                                    <p> </p>
-                                    <p>
-                                      <span><span style={{ fontStyle: "italic" }}>Kimote </span>was chosen by the Uganda Academy Selection Committee to submit to the the 2026 Academy Awards in the category of Best International Feature Film. </span>
-                                    </p>
-                                    <p> </p>
-                                    <p>
                                       <span>Mageye Global Works seeks strategic partners who share our commitment to social justice and the power of cinematic narrative. Your investment will support the production of a feature film that reveals truths, underscores the current threats to justice and human rights, and asks for accountability. </span>
                                     </p>
+                                    <AwardsSection />
                                   </div>
                                 </div>
                                 <div className={"_root_1w52m_1 _minHeightFix_1w52m_5 \x63ontainer builder-root builder-root comp-mry196sf"} id="comp-mry196sf">
@@ -1957,16 +1951,9 @@ function MobilePage() {
                                       </span>
                                     </p>
                                     <p>
-                                      <span>Released in Uganda in 2025, the last film Mageye wrote and directed, <span style={{ fontStyle: "italic" }}><span style={{ textDecoration: "underline" }}><a href="https://www.imdb.com/title/tt36166805/" rel="noreferrer noopener" target="_blank">Kimote</a></span>, </span>won<span style={{ fontStyle: "italic" }}> </span>7 awards for Best Actor, Best Feature Film, Best Supporting Actor, Best Director, Best Screenplay, Best Cinematography, and Best Indigenous Film at the Uganda Film Festival. </span>
-                                    </p>
-                                    <p> </p>
-                                    <p>
-                                      <span><span style={{ fontStyle: "italic" }}>Kimote </span>was chosen by the Uganda Academy Selection Committee to submit to the the 2026 Academy Awards in the category of Best International Feature Film. </span>
-                                    </p>
-                                    <p> </p>
-                                    <p>
                                       <span>Mageye Global Works seeks strategic partners who share our commitment to social justice and the power of cinematic narrative. Your investment will support the production of a feature film that reveals truths, underscores the current threats to justice and human rights, and asks for accountability. </span>
                                     </p>
+                                    <AwardsSection />
                                   </div>
                                 </div>
                                 <div className={"_root_1w52m_1 _minHeightFix_1w52m_5 \x63ontainer builder-root builder-root comp-mry196sf"} id="comp-mry196sf">
