@@ -5,6 +5,7 @@ import { getRequestHeader, getResponseHeader, setResponseHeader } from "@tanstac
 import type { CSSProperties } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/index.css?raw";
+import { recolorCapturedCSS } from "../styles/recolor";
 export const Route = createFileRoute("/")({
   loader: () => ({ importedPhoneProfile: importedRequestPhone() }),
   head: () => ({ meta: [{"title": "The Silence We Flee | Political Thriller"}, {"name": "description", "content": "Explore The Silence We Flee, a political thriller by Hassan Mageye, with film news, investor information and production updates."}, {"property": "og:title", "content": "The Silence We Flee | Political Thriller"}, {"property": "og:description", "content": "Explore The Silence We Flee, a political thriller by Hassan Mageye, with film news, investor information and production updates."}, {"property": "og:type", "content": "website"}, {"name": "twitter:card", "content": "summary_large_image"}] }),
@@ -45,7 +46,7 @@ function Index() {
 
   return (
     <>
-      <style>{capturedCSS}</style>
+      <style>{recolorCapturedCSS(capturedCSS)}</style>
       <style>{importedRepairsCSS}</style>
       {repairImportedTree(phone ? MobilePage() : DesktopPage(), { openMenu, galleryIndex, setGallery, dialogRef })}
       {menuOpen && <ImportedMenu closeMenu={closeMenu} />}
