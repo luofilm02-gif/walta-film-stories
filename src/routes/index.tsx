@@ -431,6 +431,11 @@ function DesktopPage() {
                                     <p>
                                       <span><TypingText text="Click the news stories below to read about the controversy surrounding the First Amendment right to free speech and Mageye Global Works' application for permission to film tense subject matter on the streets of Santa Rosa, California in Sonoma County, a region of Northern California." speed={14} /></span>
                                     </p>
+                                    <div className="works-actions">
+                                      <a className="works-action" href="https://www.youtube.com/watch?v=Vtz6gk91SzQ" rel="noreferrer noopener" target="_blank">Watch Films</a>
+                                      <a className="works-action" href="/projects" target="_self">Projects</a>
+                                      <a className="works-action" href="/contact" target="_self">Contact</a>
+                                    </div>
                                   </div>
                                 </div>
                                 <div className="_root_jjeep_1 builder-root builder-root comp-ms9ltd0r image" style={{ "--original-aspect-ratio": "1.7826086956521738" } as CSSProperties} id="comp-ms9ltd0r">
@@ -1620,6 +1625,11 @@ function MobilePage() {
                                     <p>
                                       <span><TypingText text="Click the news stories below to read about the controversy surrounding the First Amendment right to free speech and Mageye Global Works' application for permission to film tense subject matter on the streets of Santa Rosa, California in Sonoma County, a region of Northern California." speed={14} /></span>
                                     </p>
+                                    <div className="works-actions">
+                                      <a className="works-action" href="https://www.youtube.com/watch?v=Vtz6gk91SzQ" rel="noreferrer noopener" target="_blank">Watch Films</a>
+                                      <a className="works-action" href="/projects" target="_self">Projects</a>
+                                      <a className="works-action" href="/contact" target="_self">Contact</a>
+                                    </div>
                                   </div>
                                 </div>
                                 <div className="_root_1vtez_1 builder-root builder-root comp-ms9ltd0r image" style={{ "--original-aspect-ratio": "1.7826086956521738" } as CSSProperties} id="comp-ms9ltd0r">

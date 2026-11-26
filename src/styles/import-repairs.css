@@ -205,6 +205,44 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
 .side-slideshow-dots button { width: 9px; height: 9px; border-radius: 999px; border: 0; padding: 0; background: rgba(255,255,255,.45); cursor: pointer; transition: width .4s, background .4s; }
 .side-slideshow-dots button.is-active { width: 26px; background: #3FA9F5; }
 
+/* Works section action buttons */
+#main_MF #comp-mrxyh613 .works-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+#main_MF #comp-mrxyh613 .works-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding: 0 22px;
+  border: 1px solid #3FA9F5;
+  border-radius: 999px;
+  background: rgb(63 169 245 / .12);
+  color: #EAF4FF;
+  font-family: public-sans, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  line-height: 1;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background .3s, color .3s, transform .3s;
+}
+#main_MF #comp-mrxyh613 .works-action:hover,
+#main_MF #comp-mrxyh613 .works-action:focus-visible {
+  background: #3FA9F5;
+  color: #060B1E;
+  transform: translateY(-2px);
+}
+@media (max-width: 767px) {
+  #main_MF #comp-mrxyh613 .works-actions { margin-top: 18px; gap: 10px; }
+  #main_MF #comp-mrxyh613 .works-action { height: 38px; padding: 0 16px; font-size: 11px; }
+}
+
 /* Typewriter text */
 .typing-text { position: relative; }
 .typing-ghost { opacity: 0; }
