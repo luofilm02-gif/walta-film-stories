@@ -215,9 +215,8 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
   #main_MF #comp-ms9mi8r5 { margin-top: 64px; }
 }
 
-/* Keep awards outside the captured vision grid and contributions below them. */
-#main_MF #comp-mrxye4bt2,
-#main_MF #comp-msdlel4e { flex-direction: column; }
+/* Keep awards outside the captured vision grid. */
+#main_MF #comp-mrxye4bt2 { flex-direction: column; }
 #main_MF #comp-mrxye5qe .comp-mrxye5qe-container { grid-template-rows: repeat(6, min-content); }
 #main_MF #comp-msdt0ioz { margin-bottom: 24px; }
 #main_MF .awards-section {
@@ -236,9 +235,6 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
 #main_MF .award { display: flex; flex-direction: column; align-items: center; text-align: center; min-width: 0; }
 #main_MF .award-image { width: 100%; max-width: 104px; aspect-ratio: 1 / 1; object-fit: contain; filter: brightness(1.45) saturate(1.15) drop-shadow(0 6px 16px rgba(var(--wix-color-8), .45)); }
 #main_MF .award-title { display: block; margin-top: 10px; color: rgb(var(--wix-color-5)); font-family: public-sans, sans-serif; font-size: 15px; font-weight: 700; line-height: 1.3; text-transform: uppercase; }
-#main_MF .contribution-intro { width: 100%; max-width: 1050px; box-sizing: border-box; margin: 0 auto; padding: 28px 28px 18px; pointer-events: auto; }
-#main_MF .contribution-intro > h2 { margin: 0 0 20px; font: 700 28px/1.2 public-sans, sans-serif; color: rgb(var(--wix-color-8)); }
-#main_MF .contribution-intro #comp-msdlew6h { width: 100%; margin: 0; grid-area: auto; font-size: 22px; }
 @media (max-width: 1023px) {
   #main_MF .awards-grid { grid-template-columns: repeat(8, 150px); overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x proximity; }
   #main_MF .award { scroll-snap-align: start; }
@@ -249,36 +245,8 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
   #main_MF .awards-grid { gap: 12px; grid-template-columns: repeat(8, 126px); }
   #main_MF .award-image { max-width: 84px; }
   #main_MF .award-title { font-size: 13px; }
-  #main_MF .contribution-intro { padding: 24px 24px 16px; }
-  #main_MF .contribution-intro > h2 { font-size: 24px; }
-  #main_MF .contribution-intro #comp-msdlew6h { font-size: 18px; }
 }
 
-/* A clear, spacious contribution form without changing its source structure. */
-#main_MF #comp-msdlew5j { color: rgb(var(--wix-color-5)); }
-#main_MF #comp-msdlew5j form { padding: 28px; border: 1px solid rgba(var(--wix-color-8), .35); border-radius: 8px; background: rgb(var(--wix-color-2)); }
-#main_MF #comp-msdlew5j form > fieldset { padding: 0; border: 0; }
-#main_MF #comp-msdlew5j .shszO9W { font-size: 14px; font-weight: 600; color: rgb(var(--wix-color-5)); }
-#main_MF #comp-msdlew5j .ckHV4G { row-gap: 24px; }
-#main_MF #comp-msdlew5j .siLSxkt { border: 1px solid rgba(var(--wix-color-4), .3); border-radius: 5px; background: rgb(var(--wix-color-1)); }
-#main_MF #comp-msdlew5j .siLSxkt:focus-within { border-color: rgb(var(--wix-color-8)); outline: 2px solid rgba(var(--wix-color-8), .2); outline-offset: 2px; }
-#main_MF #comp-msdlew5j input:not([type="radio"]):not([type="checkbox"]),
-#main_MF #comp-msdlew5j textarea { color: rgb(var(--wix-color-5)); min-height: 48px; font-size: 16px; }
-#main_MF #comp-msdlew5j .AOdmvk { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-#main_MF #comp-msdlew5j .sN2xD_u { position: relative; padding: 14px; border: 1px solid rgba(var(--wix-color-4), .25); border-radius: 5px; background: rgb(var(--wix-color-1)); height: 100%; box-sizing: border-box; }
-#main_MF #comp-msdlew5j .sN2xD_u:hover,
-#main_MF #comp-msdlew5j .sN2xD_u:has(input:checked) { border-color: rgb(var(--wix-color-8)); background: rgba(var(--wix-color-8), .12); }
-#main_MF #comp-msdlew5j .sXFaeD_ { font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
-#main_MF #comp-msdlew5j .sHNknFZ { align-items: center; }
-#main_MF #comp-msdlew5j .sN2xD_u input[type="radio"] { position: absolute; inset: 0; width: 100% !important; height: 100% !important; clip: auto; clip-path: none; opacity: 0; z-index: 2; cursor: pointer; margin: 0; }
-#main_MF #comp-msdlew5j .sN2xD_u:has(input:focus-visible) { outline: 2px solid rgb(var(--wix-color-8)); outline-offset: 3px; }
-#main_MF #comp-msdlew5j .sN2xD_u:has(input:checked) .spB74ro { background: rgb(var(--wix-color-8)); border-color: rgb(var(--wix-color-8)); }
-#main_MF #comp-msdlew5j .su1uQaF { margin-top: 12px; }
-#main_MF #comp-msdlew5j button { border-radius: 5px; font-weight: 700; text-transform: uppercase; }
-@media (max-width: 767px) {
-  #main_MF #comp-msdlew5j form { padding: 18px; }
-  #main_MF #comp-msdlew5j .AOdmvk { grid-template-columns: 1fr; }
-}
 
 /* Works section action buttons */
 #main_MF #comp-mrxyh613 .works-actions {

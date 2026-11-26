@@ -15,7 +15,9 @@
 - [x] Add slide-specific WATCH and DETAILS buttons to the Works slideshow.
 - [x] Improve contribution fields; verified desktop and phone.
 - [x] Remove the duplicated Updates section and add only a heading above the existing news below Works.
-- [ ] Connect real contribution payments — built-in providers are unavailable for Uganda film contributions; awaiting the user's payment-service checkout link.
+- [x] Remove the CONTRIBUTE section (invitation text and inquiry form) at the user's request; the film-updates sign-up form remains. Payment wiring is no longer pending unless the user asks for it back.
 - [x] Remove the two empty placeholder boxes that rendered as solid rectangles below the Works buttons.
 
 - [x] Display the seven documented film awards individually and separate awards from the contribution invitation and form.
+
+- [x] Remove the CONTRIBUTE section and its inquiry form from both desktop and mobile markup; dead styles cleaned up.
