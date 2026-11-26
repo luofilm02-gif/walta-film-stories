@@ -212,6 +212,7 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
 #main_MF .existing-updates-heading { grid-area: 5 / 1 / 6 / 2; align-self: start; justify-self: start; margin: 76px 0 12px 4.4%; color: rgb(var(--wix-color-5)); font-family: public-sans, sans-serif; font-size: 36px; font-weight: 700; line-height: 1.2; letter-spacing: 0; pointer-events: auto; }
 @media (max-width: 767px) {
   #main_MF .existing-updates-heading { margin: 16px 24px; font-size: 28px; }
+  #main_MF #comp-ms9mi8r5 { margin-top: 64px; }
 }
 
 /* A clear, spacious contribution form without changing its source structure. */
