@@ -35,3 +35,5 @@
   --wix-color-40: 10,18,42;
 }
 body { background-color: rgb(10,18,42); }
+/* Seven menu items must fit the header width. */
+[data-part="menu-item"] ._labelContainer_1xgw8_18 { padding-inline: 0.9rem !important; }
