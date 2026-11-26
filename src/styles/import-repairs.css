@@ -73,3 +73,18 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
     box-shadow: 0 14px 40px rgba(6,11,30,.75), 0 0 0 1px rgba(63,169,245,.35);
   }
 }
+
+/* Keep the hero title readable where it meets the photo. */
+#comp-mrxye5p9::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(90deg, rgba(6,11,30,.95) 0%, rgba(6,11,30,.85) 42%, rgba(6,11,30,.55) 62%, rgba(6,11,30,0) 80%);
+}
+@media (max-width: 767px) {
+  #comp-mrxye5p9::after {
+    background: linear-gradient(180deg, rgba(6,11,30,.55) 0%, rgba(6,11,30,.2) 45%, rgba(6,11,30,.8) 100%);
+  }
+}
