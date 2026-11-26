@@ -774,7 +774,6 @@ function DesktopPage() {
                                     <p>
                                       <span>Mageye Global Works seeks strategic partners who share our commitment to social justice and the power of cinematic narrative. Your investment will support the production of a feature film that reveals truths, underscores the current threats to justice and human rights, and asks for accountability. </span>
                                     </p>
-                                    <AwardsSection />
                                   </div>
                                 </div>
                                 <div className={"_root_1w52m_1 _minHeightFix_1w52m_5 \x63ontainer builder-root builder-root comp-mry196sf"} id="comp-mry196sf">
@@ -797,6 +796,7 @@ function DesktopPage() {
                                     </div>
                                   </div>
                                 </div>
+                                <AwardsSection />
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt2/comp-mrxye5qe/comp-mrxygkr8">
                                   <div className={"wix-presets-wrapper \x77-d2ff230a-71c3-4e58-8742-d68f69a2de0b comp-mrxygkr8-presets-wrapper"}>
                                     <div className={"builder-root builder-root comp-mrxygkr8 _root_1fluj_1 _fallbackDirection_uix1w_1 \x6cine-wrapper"} id="comp-mrxygkr8" dir="ltr" data-interact-enter="done">
@@ -1953,7 +1953,6 @@ function MobilePage() {
                                     <p>
                                       <span>Mageye Global Works seeks strategic partners who share our commitment to social justice and the power of cinematic narrative. Your investment will support the production of a feature film that reveals truths, underscores the current threats to justice and human rights, and asks for accountability. </span>
                                     </p>
-                                    <AwardsSection />
                                   </div>
                                 </div>
                                 <div className={"_root_1w52m_1 _minHeightFix_1w52m_5 \x63ontainer builder-root builder-root comp-mry196sf"} id="comp-mry196sf">
@@ -1976,6 +1975,7 @@ function MobilePage() {
                                     </div>
                                   </div>
                                 </div>
+                                <AwardsSection />
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt2/comp-mrxye5qe/comp-mrxygkr8">
                                   <div className={"wix-presets-wrapper \x77-d2ff230a-71c3-4e58-8742-d68f69a2de0b comp-mrxygkr8-presets-wrapper"} data-preset="zfcfde1ff">
                                     <div className={"builder-root builder-root comp-mrxygkr8 _root_1fluj_1 _fallbackDirection_uix1w_1 \x6cine-wrapper"} id="comp-mrxygkr8" dir="ltr" data-interact-enter="done">
