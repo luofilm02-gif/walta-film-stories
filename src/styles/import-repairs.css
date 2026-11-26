@@ -18,23 +18,23 @@
   }
 }
 
-/* Site palette: deep midnight blue with warm rose-coral accents. */
+/* Site palette: all-blue — deep navy backgrounds with bright azure accents. */
 :root, body, body *, .theme-vars {
-  --wix-color-1: 10,18,42; --wix-color-2: 18,30,64; --wix-color-3: 38,54,98;
-  --wix-color-4: 196,206,230; --wix-color-5: 250,246,242;
-  --wix-color-6: 18,30,64; --wix-color-7: 38,54,98; --wix-color-8: 240,128,110;
-  --wix-color-9: 196,206,230; --wix-color-10: 250,246,242; --wix-color-11: 18,30,64;
-  --wix-color-12: 38,54,98; --wix-color-13: 214,96,96; --wix-color-14: 196,206,230;
-  --wix-color-15: 250,246,242; --wix-color-16: 18,30,64; --wix-color-17: 38,54,98;
-  --wix-color-18: 214,96,96; --wix-color-19: 196,206,230; --wix-color-20: 250,246,242;
-  --wix-color-21: 18,30,64; --wix-color-22: 38,54,98; --wix-color-23: 214,96,96;
-  --wix-color-24: 196,206,230; --wix-color-25: 250,246,242; --wix-color-26: 10,18,42;
-  --wix-color-27: 250,246,242; --wix-color-28: 18,30,64; --wix-color-29: 38,54,98;
-  --wix-color-30: 196,206,230; --wix-color-31: 240,128,110; --wix-color-32: 214,96,96;
-  --wix-color-33: 120,50,70; --wix-color-34: 50,22,40; --wix-color-38: 240,128,110;
-  --wix-color-40: 10,18,42;
+  --wix-color-1: 6,11,30; --wix-color-2: 11,22,56; --wix-color-3: 22,41,79;
+  --wix-color-4: 200,215,245; --wix-color-5: 245,248,255;
+  --wix-color-6: 11,22,56; --wix-color-7: 22,41,79; --wix-color-8: 63,169,245;
+  --wix-color-9: 200,215,245; --wix-color-10: 245,248,255; --wix-color-11: 11,22,56;
+  --wix-color-12: 22,41,79; --wix-color-13: 30,95,216; --wix-color-14: 200,215,245;
+  --wix-color-15: 245,248,255; --wix-color-16: 11,22,56; --wix-color-17: 22,41,79;
+  --wix-color-18: 30,95,216; --wix-color-19: 200,215,245; --wix-color-20: 245,248,255;
+  --wix-color-21: 11,22,56; --wix-color-22: 22,41,79; --wix-color-23: 30,95,216;
+  --wix-color-24: 200,215,245; --wix-color-25: 245,248,255; --wix-color-26: 6,11,30;
+  --wix-color-27: 245,248,255; --wix-color-28: 11,22,56; --wix-color-29: 22,41,79;
+  --wix-color-30: 200,215,245; --wix-color-31: 63,169,245; --wix-color-32: 30,95,216;
+  --wix-color-33: 20,45,100; --wix-color-34: 8,16,44; --wix-color-38: 63,169,245;
+  --wix-color-40: 6,11,30;
 }
-body { background-color: rgb(10,18,42); }
+body { background-color: rgb(6,11,30); }
 /* Seven menu items must fit the header width. */
 nav.navbar ul._container_o27jg_173 { column-gap: 0.25rem !important; }
 nav.navbar li._listItem_1xgw8_1 { gap: 0 !important; }
