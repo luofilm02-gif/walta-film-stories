@@ -39,3 +39,5 @@ body { background-color: rgb(10,18,42); }
 nav.navbar ul._container_o27jg_173 { column-gap: 0.25rem !important; }
 nav.navbar li._listItem_1xgw8_1 { gap: 0 !important; }
 nav.navbar ._labelContainer_1xgw8_18 { padding-inline: 0.7rem !important; }
+nav.navbar li._listItem_1xgw8_1 { width: auto !important; flex: 0 0 auto !important; min-width: 0 !important; }
+nav.navbar ._divider_1xgw8_205 { display: none !important; }
