@@ -208,7 +208,6 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
 .side-slideshow .side-slide-button { pointer-events: auto; height: 36px; min-width: 108px; padding: 8px 14px; border-radius: 5px; background: rgb(var(--wix-color-8)); color: rgb(var(--wix-color-1)); font-family: public-sans, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0; text-decoration: none; }
 .side-slideshow .side-slide-button:hover { background: rgb(var(--wix-color-8)); filter: brightness(1.08); }
 .side-slideshow-dots button { min-width: 0; height: 9px; box-shadow: none; }
-#main_MF #comp-mrxygxjn { scroll-margin-top: 100px; }
 #main_MF .existing-updates-heading { grid-area: 5 / 1 / 6 / 2; align-self: start; justify-self: start; margin: 76px 0 12px 4.4%; color: rgb(var(--wix-color-5)); font-family: public-sans, sans-serif; font-size: 36px; font-weight: 700; line-height: 1.2; letter-spacing: 0; pointer-events: auto; }
 @media (max-width: 767px) {
   #main_MF .existing-updates-heading { margin: 16px 24px; font-size: 28px; }
