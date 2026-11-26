@@ -204,6 +204,10 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
 .side-slideshow-dots { position: absolute; left: 0; right: 0; bottom: 14px; display: flex; justify-content: center; gap: 8px; z-index: 2; }
 .side-slideshow-dots button { width: 9px; height: 9px; border-radius: 999px; border: 0; padding: 0; background: rgba(255,255,255,.45); cursor: pointer; transition: width .4s, background .4s; }
 .side-slideshow-dots button.is-active { width: 26px; background: #3FA9F5; }
+.side-slideshow-action { position: absolute; inset: auto 0 0; z-index: 1; display: flex; justify-content: center; padding: 56px 20px 42px; background: linear-gradient(transparent, rgb(var(--wix-color-1) / .85)); pointer-events: none; }
+.side-slideshow .side-slide-button { pointer-events: auto; height: 48px; min-width: 148px; padding: 14px 28px; border-radius: 5px; background: rgb(var(--wix-color-8)); color: rgb(var(--wix-color-1)); font-family: public-sans, sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0; text-decoration: none; }
+.side-slideshow .side-slide-button:hover { background: rgb(var(--wix-color-8)); filter: brightness(1.08); }
+.side-slideshow-dots button { min-width: 0; height: 9px; box-shadow: none; }
 
 /* Works section action buttons */
 #main_MF #comp-mrxyh613 .works-actions {

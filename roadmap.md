@@ -12,3 +12,4 @@
 - [ ] Source entrance motion is not fully reproduced.
 - [x] Slideshow + typing effect in WORKS (was Media & Press) section; restore film section
 - [x] Works buttons in caps, styled like the About Hassan Mageye button; typing writes both paragraphs in order without moving the section.
+- [x] Add slide-specific WATCH and DETAILS buttons to the Works slideshow.
