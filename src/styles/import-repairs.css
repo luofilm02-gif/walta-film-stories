@@ -219,38 +219,36 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
 #main_MF #comp-mrxye4bt2,
 #main_MF #comp-msdlel4e { flex-direction: column; }
 #main_MF #comp-mrxye5qe .comp-mrxye5qe-container { grid-template-rows: repeat(6, min-content); }
+#main_MF #comp-msdt0ioz { margin-bottom: 24px; }
 #main_MF .awards-section {
   pointer-events: auto;
   box-sizing: border-box;
   width: 100%;
-  padding: 54px 28px;
-  background: rgb(var(--wix-color-2));
-  border-block: 1px solid rgba(var(--wix-color-8), .3);
+  padding: 24px 28px;
+  background: transparent;
+  border: 0;
 }
-#main_MF .awards-heading { margin: 0 auto 32px; color: rgb(var(--wix-color-8)); font-family: public-sans, sans-serif; font-size: 28px; font-weight: 700; line-height: 1.2; letter-spacing: 0; text-transform: uppercase; text-align: center; }
-#main_MF .awards-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 20px; max-width: 1320px; margin: 0 auto; padding: 0; list-style: none; }
+#main_MF .awards-heading { margin: 0 auto 18px; color: rgb(var(--wix-color-8)); font-family: public-sans, sans-serif; font-size: 28px; font-weight: 700; line-height: 1.2; letter-spacing: 0; text-transform: uppercase; text-align: center; }
+#main_MF .awards-grid { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 16px; max-width: 1320px; margin: 0 auto; padding: 0; list-style: none; }
 #main_MF .award { display: flex; flex-direction: column; align-items: center; text-align: center; min-width: 0; }
-#main_MF .award-image { width: 100%; max-width: 145px; aspect-ratio: 1 / 1; object-fit: contain; }
+#main_MF .award-image { width: 100%; max-width: 120px; aspect-ratio: 1 / 1; object-fit: contain; }
 #main_MF .award-title { display: block; margin-top: 12px; color: rgb(var(--wix-color-5)); font-family: public-sans, sans-serif; font-size: 17px; font-weight: 700; line-height: 1.35; }
 #main_MF .award-detail { display: block; margin-top: 8px; color: rgba(var(--wix-color-5), .78); font-size: 14px; line-height: 1.55; }
-#main_MF .award-selection { display: flex; align-items: center; justify-content: center; gap: 22px; max-width: 1320px; margin: 38px auto 0; padding-top: 24px; border-top: 1px solid rgba(var(--wix-color-8), .2); }
-#main_MF .award-selection .award-image { width: 110px; flex-shrink: 0; }
-#main_MF .contribution-intro { width: 100%; max-width: 1050px; box-sizing: border-box; margin: 0 auto; padding: 58px 28px 30px; pointer-events: auto; }
+#main_MF .contribution-intro { width: 100%; max-width: 1050px; box-sizing: border-box; margin: 0 auto; padding: 28px 28px 18px; pointer-events: auto; }
 #main_MF .contribution-intro > h2 { margin: 0 0 20px; font: 700 28px/1.2 public-sans, sans-serif; color: rgb(var(--wix-color-8)); }
 #main_MF .contribution-intro #comp-msdlew6h { width: 100%; margin: 0; grid-area: auto; font-size: 22px; }
 @media (max-width: 1023px) {
-  #main_MF .awards-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 28px; }
+  #main_MF .awards-grid { grid-template-columns: repeat(8, 145px); overflow-x: auto; padding-bottom: 12px; scroll-snap-type: x proximity; }
+  #main_MF .award { scroll-snap-align: start; }
 }
 @media (max-width: 767px) {
-  #main_MF .awards-section { padding: 36px 20px; }
+  #main_MF .awards-section { padding: 20px; }
   #main_MF .awards-heading { font-size: 24px; }
-  #main_MF .awards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 16px; }
-  #main_MF .award-image { max-width: 130px; }
+  #main_MF .awards-grid { gap: 16px; }
+  #main_MF .award-image { max-width: 110px; }
   #main_MF .award-title { font-size: 15px; }
   #main_MF .award-detail { font-size: 13px; }
-  #main_MF .award-selection { gap: 14px; }
-  #main_MF .award-selection .award-image { width: 80px; }
-  #main_MF .contribution-intro { padding: 40px 24px 24px; }
+  #main_MF .contribution-intro { padding: 24px 24px 16px; }
   #main_MF .contribution-intro > h2 { font-size: 24px; }
   #main_MF .contribution-intro #comp-msdlew6h { font-size: 18px; }
 }

@@ -20,14 +20,12 @@ export function AwardsSection() {
             <span className="award-detail">Kimote<br />Uganda Film Festival</span>
           </li>
         ))}
+        <li className="award">
+          <img className="award-image" src="/awards/laurel-reel.png" alt="" />
+          <span className="award-title">2026 Academy Awards</span>
+          <span className="award-detail">Kimote · Uganda’s Submission<br />Best International Feature Film</span>
+        </li>
       </ul>
-      <div className="award-selection">
-        <img className="award-image" src="/awards/laurel-reel.png" alt="" />
-        <div>
-          <h3 className="award-title">2026 Academy Awards — Uganda’s Submission</h3>
-          <p className="award-detail">Kimote · Best International Feature Film<br />Selected by the Uganda Academy Selection Committee.</p>
-        </div>
-      </div>
     </section>
   );
 }
