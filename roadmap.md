@@ -1,4 +1,5 @@
 # Website import
+- [x] Compact the home hero, balance portrait and text, align both actions, and replace its background with the uploaded group photo.
 - [x] Remove fixed-width blank strips from both imported pages; verify desktop and phone rendering.
 - [x] Import Home and Behind the Scenes; retain captured assets and styles.
 - [x] Compare desktop and phone layouts and scroll through both pages.
