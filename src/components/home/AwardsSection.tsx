@@ -23,7 +23,7 @@ export function AwardsSection() {
         <li className="award">
           <img className="award-image" src="/awards/laurel-reel.png" alt="" />
           <span className="award-title">2026 Academy Awards</span>
-          <span className="award-detail">Kimote · Uganda’s Submission<br />Best International Feature Film</span>
+          <span className="award-detail">Uganda’s Submission<br />Best International Feature Film</span>
         </li>
       </ul>
     </section>
