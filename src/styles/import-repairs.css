@@ -82,6 +82,11 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
   object-position: center;
   filter: grayscale(1) brightness(.6) contrast(1.08);
 }
+@media (min-width: 768px) {
+  #main_MF #bgImg_comp-mrxye5pc1 .hero-background-image {
+    object-fit: cover;
+  }
+}
 #main_MF #bgImg_comp-mrxye5pc1::after {
   content: "";
   position: absolute;
