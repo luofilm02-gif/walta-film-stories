@@ -53,9 +53,8 @@ function BioPage() {
   return (
     <div className="bio-page">
       <header className="bio-header">
-        <Link to="/" className="bio-brand" aria-label="Walta Gabriel Busulwa, home">
-          <span className="bio-brand-mark">WGB</span>
-          <span className="bio-brand-name">WALTA GABRIEL<br />BUSULWA</span>
+        <Link to="/" className="bio-brand" aria-label="The Silence We Flee, home">
+          <img className="bio-brand-logo" src="/site-assets/0d8910fc396b84ff.avif" alt="The Silence We Flee" />
         </Link>
         <nav className="bio-desktop-nav" aria-label="Main navigation">
           {NAV.map(([label, href]) => (
@@ -76,9 +75,9 @@ function BioPage() {
         </button>
         {menuOpen && (
           <nav id="bio-mobile-navigation" className="bio-mobile-nav" aria-label="Mobile navigation">
-            {NAV.map(([label, href], index) => (
+            {NAV.map(([label, href]) => (
               <Link key={href} to={href} onClick={() => setMenuOpen(false)}>
-                <span>0{index + 1}</span>{label}<ArrowUpRight aria-hidden="true" />
+                {label}<ArrowUpRight aria-hidden="true" />
               </Link>
             ))}
           </nav>
