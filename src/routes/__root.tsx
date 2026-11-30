@@ -13,6 +13,9 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
+import "../styles/bio.css";
+import "../styles/portfolio.css";
+import { SiteHeader } from "@/components/portfolio/SiteHeader";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
@@ -148,11 +151,13 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const matches = useImportedMatches();
+  const isHome = matches.at(-1)?.pathname === "/";
 
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <Outlet />
+      {isHome ? <Outlet /> : <div className="bio-page portfolio-page"><SiteHeader /><Outlet /><footer className="portfolio-footer"><span>© 2026 WALTA GABRIEL BUSULWA</span><span>UGANDA · CANADA · THE WORLD</span><Link to="/contact">LET’S CONNECT ↗</Link></footer></div>}
     </QueryClientProvider>
   );
 }

@@ -1,3 +1,6 @@
+# Current page redesign
+- [ ] Match all secondary pages to Home, with résumé, films, gallery, events/booking and contact; verify desktop and phone.
+
 # Website import
 - [x] Match Bio’s header, navigation, typography and blue theme to the Home page while retaining Walta’s verified content; verified desktop and phone navigation.
 - [x] Recreate Bio as a polished, responsive profile for Walta Gabriel Busulwa; verified content against https://filmfreeway.com/WaltaGabrielBusulwa.

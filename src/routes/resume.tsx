@@ -1,27 +1,8 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { SimplePage } from "@/components/SimplePage";
-
-export const Route = createFileRoute("/resume")({
-  head: () => ({
-    meta: [
-      { title: "Resume — Hassan Mageye | The Silence We Flee" },
-      { name: "description", content: "Filmography, awards and recognition of Ugandan filmmaker Hassan Mageye." },
-      { property: "og:title", content: "Resume — Hassan Mageye" },
-      { property: "og:description", content: "Filmography, awards and recognition of Ugandan filmmaker Hassan Mageye." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-    ],
-  }),
-  component: Page,
-});
-
-function Page() {
-
-  return (
-    <SimplePage title="Resume" intro="Selected films, awards and recognition." sections={[
-      { heading: "Filmography", body: <ul className="list-disc pl-6"><li><b>The Silence We Flee</b> — Writer / Director (political thriller, in production)</li><li><b>Kimote</b> — Writer / Director (feature film)</li></ul> },
-      { heading: "Awards", body: <ul className="list-disc pl-6"><li>Uganda Film Festival — 7 awards for Kimote: Best Actor, Best Feature Film, Best Supporting Actor, Best Director, Best Screenplay, Best Cinematography, Best Indigenous Film</li><li>Kimote — Uganda's submission, Best International Feature Film, 2026 Academy Awards</li></ul> },
-      { heading: "Press", body: <p>Interviewed by reporter Tom Vacar about The Silence We Flee.</p> },
-    ]} />
-  );
-}
+import { createFileRoute } from '@tanstack/react-router';
+import { Printer, ArrowUpRight } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { PageHeading } from '@/components/portfolio/PageHeading';
+import { films,pageMeta,profileUrl } from '@/components/portfolio/data';
+import portrait from '../assets/hero-portrait-cutout.png.asset.json';
+export const Route=createFileRoute('/resume')({head:()=>pageMeta('Résumé','Film credits, education, international labs and recognition of Ugandan-Canadian filmmaker Walta Gabriel Busulwa.'),component:Resume});
+function Resume(){return <main className="portfolio-main"><PageHeading eyebrow="Experience & filmography" title="RÉSUMÉ" intro="A filmmaking practice across documentary, fiction and two continents." action={<Button className="portfolio-button" onClick={()=>window.print()}><Printer/> PRINT RÉSUMÉ</Button>}/><section className="resume-profile"><div><p className="portfolio-eyebrow">Writer / Director / Producer</p><h2>WALTA GABRIEL BUSULWA</h2><p>Award-winning Ugandan-Canadian filmmaker exploring African and diasporic narratives, Afrofuturism, Pan-Africanism and Black Canadian cinema.</p><p>Waltadocs Media · Toronto, Canada · Uganda</p></div><img className="resume-photo" src={portrait.url} alt="Walta Gabriel Busulwa"/></section><div className="resume-columns"><section className="portfolio-section"><div className="section-top"><h2>SELECTED FILM CREDITS</h2></div>{films.map(f=><article className="credit-row" key={f.title}><time>{f.year}</time><div><h3>{f.title}</h3><p>{f.type} · {f.credit}</p></div></article>)}<a className="bio-text-link" href={profileUrl} target="_blank" rel="noreferrer">OFFICIAL FILMOGRAPHY <ArrowUpRight/></a></section><aside className="resume-notes"><section className="portfolio-section"><p className="portfolio-eyebrow">Education</p><h3>Toronto Metropolitan University</h3><p>Film Studies</p><h3>Trebas Institute</h3><p>Television Production & Post-Production</p><h3>CDI College</h3><p>Animation & Graphic Design</p></section><section><p className="portfolio-eyebrow">International labs</p><ul><li>Cinephilia Film & TV Workroom · USA</li><li>Interaction Doc Lab · Serbia</li><li>Ogo-Tawa Black Arts Lab · Canada</li><li>DocLab Montréal · 2025</li><li>Linz / Cannes Talent Lab · 2025–2026</li></ul></section><section className="portfolio-section"><p className="portfolio-eyebrow">Selected recognition</p><h3>Best Documentary · 2025</h3><p>Uganda Film Festival — Masaka to Toronto</p><h3>Award of Distinction · 2024</h3><p>Canada Shorts Film Festival — Masaka to Toronto</p><h3>Arts & development grants</h3><p>Toronto Arts Council Media Projects Grant, Peter Wintonick Grant and Arts Abroad Grant.</p></section></aside></div></main>;}

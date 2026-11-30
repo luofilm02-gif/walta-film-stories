@@ -1,13 +1,7 @@
-import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowDownRight, ArrowUpRight, Menu, X } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 import portrait from "../assets/hero-portrait-cutout.png.asset.json";
 import "../styles/bio.css";
-
-const NAV = [
-  ["HOME", "/"], ["BIO", "/bio"], ["RESUME", "/resume"], ["PROJECTS", "/projects"],
-  ["EVENTS", "/events"], ["GALLERY", "/blank-2"], ["CONTACT", "/contact"],
-] as const;
 
 const selectedWork = [
   {
@@ -48,42 +42,9 @@ export const Route = createFileRoute("/bio")({
 });
 
 function BioPage() {
-  const [menuOpen, setMenuOpen] = useState(false);
 
   return (
     <div className="bio-page">
-      <header className="bio-header">
-        <Link to="/" className="bio-brand" aria-label="The Silence We Flee, home">
-          <img className="bio-brand-logo" src="/site-assets/0d8910fc396b84ff.avif" alt="The Silence We Flee" />
-        </Link>
-        <nav className="bio-desktop-nav" aria-label="Main navigation">
-          {NAV.map(([label, href]) => (
-            <Link key={href} to={href} className="bio-nav-link" activeProps={{ "aria-current": "page" }}>
-              {label}
-            </Link>
-          ))}
-        </nav>
-        <button
-          type="button"
-          className="bio-menu-button"
-          aria-label={menuOpen ? "Close navigation" : "Open navigation"}
-          aria-expanded={menuOpen}
-          aria-controls="bio-mobile-navigation"
-          onClick={() => setMenuOpen((open) => !open)}
-        >
-          {menuOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
-        </button>
-        {menuOpen && (
-          <nav id="bio-mobile-navigation" className="bio-mobile-nav" aria-label="Mobile navigation">
-            {NAV.map(([label, href]) => (
-              <Link key={href} to={href} onClick={() => setMenuOpen(false)}>
-                {label}<ArrowUpRight aria-hidden="true" />
-              </Link>
-            ))}
-          </nav>
-        )}
-      </header>
-
       <main>
         <section className="bio-hero" aria-labelledby="bio-title">
           <div className="bio-hero-copy">
@@ -171,11 +132,7 @@ function BioPage() {
         </section>
       </main>
 
-      <footer className="bio-footer">
-        <p>© 2026 WALTA GABRIEL BUSULWA</p>
-        <p>UGANDA <span>·</span> CANADA <span>·</span> THE WORLD</p>
-        <a href="#bio-title">BACK TO TOP ↑</a>
-      </footer>
+
     </div>
   );
 }

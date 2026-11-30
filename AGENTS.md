@@ -35,3 +35,8 @@ use the editor.
 - Add the Updates heading within the captured Works grid during tree repair; retain existing news items rather than duplicating them in a new section.
 
 - Render home awards outside the captured vision grid and the contribution introduction inside its own section, so imported grid positions cannot reorder these bands.
+
+- Keep secondary-page navigation and footer in the root shell, using the Home-matched header; the imported Home retains its captured shell for fidelity.
+- Keep verified profile and filmography data shared across the résumé, projects and contact pages to prevent conflicting credits.
+- Contact and event enquiries compose email drafts through the official public email address; never show them as delivered or bookings as confirmed.
+- Preserve the legacy captured gallery markup in its route while rendering the curated gallery from shared photo records, keeping the existing URL working.

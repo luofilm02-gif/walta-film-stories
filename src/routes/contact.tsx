@@ -1,25 +1,7 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { SimplePage, btn } from "@/components/SimplePage";
-
-export const Route = createFileRoute("/contact")({
-  head: () => ({
-    meta: [
-      { title: "Contact — Hassan Mageye | The Silence We Flee" },
-      { name: "description", content: "Contact Hassan Mageye about The Silence We Flee — press, screenings and partnerships." },
-      { property: "og:title", content: "Contact — Hassan Mageye" },
-      { property: "og:description", content: "Contact Hassan Mageye about The Silence We Flee — press, screenings and partnerships." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-    ],
-  }),
-  component: Page,
-});
-
-function Page() {
-  return (
-    <SimplePage title="Contact" intro="For press, screenings, partnerships or investment in The Silence We Flee." sections={[
-      { heading: "Get in Touch", body: <><p>Interested in joining our efforts to bring The Silence We Flee to audiences? We welcome your participation.</p><a className={btn} href="/#comp-msdlew5j">Contribute or Invest</a></> },
-      { heading: "Follow the Film", body: <p>Watch the trailer on <a className="text-accent underline" href="https://www.youtube.com/watch?v=Vtz6gk91SzQ" target="_blank" rel="noreferrer">YouTube</a> and see behind the scenes in the <a className="text-accent underline" href="/blank-2">Gallery</a>.</p> },
-    ]} />
-  );
-}
+import { createFileRoute } from '@tanstack/react-router';
+import { MapPin } from 'lucide-react';
+import { PageHeading } from '@/components/portfolio/PageHeading';
+import { EnquiryForm } from '@/components/portfolio/EnquiryForm';
+import { contactEmail,studioEmail,profileUrl,pageMeta } from '@/components/portfolio/data';
+export const Route=createFileRoute('/contact')({head:()=>pageMeta('Contact','Contact Walta Gabriel Busulwa and Waltadocs Media for filmmaking, press, screenings and event bookings.'),component:Contact});
+function Contact(){return <main className="portfolio-main"><PageHeading eyebrow="Start a conversation" title="LET’S CONNECT" intro="A film idea, a screening, a collaboration—or simply a conversation. I’d love to hear from you."/><section className="portfolio-section contact-layout"><div><p className="portfolio-eyebrow">Contact Walta</p><a className="contact-link" href={`mailto:${contactEmail}`}><small>DIRECT ENQUIRIES</small><strong>{contactEmail}</strong></a><a className="contact-link" href={`mailto:${studioEmail}`}><small>WALTADOCS MEDIA</small><strong>{studioEmail}</strong></a><a className="contact-link" href="tel:+14372248771"><small>STUDIO PHONE</small><strong>+1 (437) 224-8771</strong></a><a className="contact-link" href={profileUrl} target="_blank" rel="noreferrer"><small>OFFICIAL PROFILE</small><strong>FilmFreeway ↗</strong></a><p className="contact-location"><MapPin size={18}/> Toronto, Canada · Uganda</p></div><div><div className="section-top"><h2>SEND AN ENQUIRY</h2></div><EnquiryForm/></div></section></main>;}

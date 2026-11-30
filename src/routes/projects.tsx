@@ -1,25 +1,13 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { SimplePage, btn } from "@/components/SimplePage";
-
-export const Route = createFileRoute("/projects")({
-  head: () => ({
-    meta: [
-      { title: "Projects — Hassan Mageye | The Silence We Flee" },
-      { name: "description", content: "Films and projects by Hassan Mageye, including The Silence We Flee and Kimote." },
-      { property: "og:title", content: "Projects — Hassan Mageye" },
-      { property: "og:description", content: "Films and projects by Hassan Mageye, including The Silence We Flee and Kimote." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-    ],
-  }),
-  component: Page,
-});
-
-function Page() {
-  return (
-    <SimplePage title="Projects" intro="Stories of courage and justice, from Uganda to the world." sections={[
-      { heading: "The Silence We Flee", body: <><p>A political thriller taking the viewer from Africa to California. Naomi's story reminds us that with courage we can find the allies we need to defend justice.</p><a className={btn} href="https://www.youtube.com/watch?v=Vtz6gk91SzQ" target="_blank" rel="noreferrer">Watch Trailer</a></> },
-      { heading: "Kimote", body: <p>Winner of 7 Uganda Film Festival awards and Uganda's 2026 Academy Awards submission for Best International Feature Film.</p> },
-    ]} />
-  );
-}
+import { useState } from 'react';
+import { createFileRoute,Link } from '@tanstack/react-router';
+import { ArrowUpRight } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { Dialog,DialogContent,DialogTitle,DialogDescription } from '@/components/ui/dialog';
+import { films,upcoming,pageMeta,profileUrl } from '@/components/portfolio/data';
+import { PageHeading } from '@/components/portfolio/PageHeading';
+import background from '../assets/hero-background.jpg.asset.json';
+export const Route=createFileRoute('/projects')({head:()=>pageMeta('Films & Projects','Discover Walta Gabriel Busulwa’s upcoming films and browse his documentary and fiction filmography.'),component:Projects});
+function Projects(){const [filter,setFilter]=useState('All');const [active,setActive]=useState<(typeof films)[number]|null>(null);const [development,setDevelopment]=useState<(typeof upcoming)[number]|null>(null);return <main className="portfolio-main"><PageHeading eyebrow="Waltadocs Media" title="FILMS & PROJECTS" intro="African stories. Global perspectives. Explore the films—and the stories still to come."/>
+<section className="upcoming-feature"><img src={background.url} alt="Filmmakers together at a film industry event"/><div className="upcoming-copy"><p className="portfolio-eyebrow">UPCOMING · IN DEVELOPMENT</p><h2>ZONA & NEDA</h2><p>{upcoming[0].description}</p><Button className="portfolio-button" onClick={()=>setDevelopment(upcoming[0])}>FILM DETAILS <ArrowUpRight/></Button></div></section><div className="upcoming-secondary"><div><h3>Disco of the Dead</h3><p>UPCOMING · RELEASE TO BE ANNOUNCED</p></div><Button variant="ghost" onClick={()=>setDevelopment(upcoming[1])}>DETAILS <ArrowUpRight/></Button></div>
+<section className="portfolio-section"><div className="section-top"><h2>THE FILM COLLECTION</h2><div className="filter-tabs" aria-label="Film categories">{['All','Documentary','Fiction'].map(c=><Button key={c} variant="ghost" className="filter-tab" aria-pressed={filter===c} onClick={()=>setFilter(c)}>{c.toUpperCase()}</Button>)}</div></div><div className="film-grid">{films.filter(f=>filter==='All'||f.type===filter).map(f=><article key={f.title} className="film-item"><Button className={`film-poster poster-${f.tone}`} aria-label={`View ${f.title}`} onClick={()=>setActive(f)}><small>WALTA GABRIEL BUSULWA</small><strong>{f.title.toUpperCase()}</strong><small>{f.type.toUpperCase()} · {f.year}</small></Button><h3>{f.title}</h3><p>{f.year} · {f.type}</p></article>)}</div></section>
+<Dialog open={active!==null||development!==null} onOpenChange={o=>{if(!o){setActive(null);setDevelopment(null);}}}><DialogContent className="dialog-panel"><DialogTitle>{active?.title??development?.title}</DialogTitle><DialogDescription>{active?`${active.type} · ${active.year}`:development?.type}</DialogDescription><p>{active?.description??development?.description}</p>{active&&<p>{active.credit}</p>}<Button asChild className="portfolio-button"><a href={development?'https://filmtalentacademy.com/gabriel-walta-busulwa/':profileUrl} target="_blank" rel="noreferrer">OFFICIAL PROJECT PROFILE <ArrowUpRight/></a></Button><Button asChild variant="outline"><Link to="/contact">SCREENING & COLLABORATION ENQUIRIES</Link></Button></DialogContent></Dialog></main>;}

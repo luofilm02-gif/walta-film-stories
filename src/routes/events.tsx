@@ -1,25 +1,7 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { SimplePage, btn } from "@/components/SimplePage";
-
-export const Route = createFileRoute("/events")({
-  head: () => ({
-    meta: [
-      { title: "Events — Hassan Mageye | The Silence We Flee" },
-      { name: "description", content: "Screenings, festivals and events for The Silence We Flee and Hassan Mageye." },
-      { property: "og:title", content: "Events — Hassan Mageye" },
-      { property: "og:description", content: "Screenings, festivals and events for The Silence We Flee and Hassan Mageye." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-    ],
-  }),
-  component: Page,
-});
-
-function Page() {
-  return (
-    <SimplePage title="Events" intro="Where to meet the film and the filmmaker." sections={[
-      { heading: "Festivals & Screenings", body: <p>Hassan Mageye has presented his work at film events including CineSud, NL Film Fonds and Doc Days. New screening dates for The Silence We Flee will be announced here.</p> },
-      { heading: "Host a Screening", body: <><p>Want to bring The Silence We Flee to your community, school or festival as a tool for social change?</p><a className={btn} href="/contact">Get in Touch</a></> },
-    ]} />
-  );
-}
+import { createFileRoute } from '@tanstack/react-router';
+import { ArrowUpRight } from 'lucide-react';
+import { PageHeading } from '@/components/portfolio/PageHeading';
+import { EnquiryForm } from '@/components/portfolio/EnquiryForm';
+import { pageMeta,profileUrl } from '@/components/portfolio/data';
+export const Route=createFileRoute('/events')({head:()=>pageMeta('Events & Updates','Film news, festival updates and screening or speaking booking enquiries for Walta Gabriel Busulwa.'),component:Events});
+function Events(){return <main className="portfolio-main"><PageHeading eyebrow="On screen & in conversation" title="EVENTS & UPDATES" intro="Festival moments, new stories and opportunities to connect with Walta."/><div className="event-layout"><section className="portfolio-section"><div className="section-top"><h2>LATEST UPDATES</h2></div><article className="event-story"><time>2026 · FESTIVAL NEWS</time><h3>Last Taxi to Kawempe</h3><p>Announced for the 33rd New York African Film Festival. Discover Walta’s latest short film and follow its festival journey.</p><a href="https://filmtalentacademy.com/gabriel-walta-busulwa/" target="_blank" rel="noreferrer">READ THE ANNOUNCEMENT <ArrowUpRight size={14}/></a></article><article className="event-story"><time>2025 · RECOGNITION</time><h3>Best Documentary for Masaka to Toronto</h3><p>Recognition at the Uganda Film Festival, following an Award of Distinction at Canada Shorts in 2024.</p><a href={profileUrl} target="_blank" rel="noreferrer">AWARDS & SELECTIONS <ArrowUpRight size={14}/></a></article><article className="event-story"><time>2025–2026 · DEVELOPMENT</time><h3>Zona & Neda at the Talent Academy</h3><p>A short fiction project developed through the Linz / Cannes Talent Lab, with new creative and production partnerships on the horizon.</p></article></section><section className="portfolio-section"><div className="section-top"><h2>UPCOMING EVENTS</h2></div><div className="event-empty">No public dates are confirmed yet. New screenings, talks and festival appearances will be listed here when announced.</div><p className="portfolio-eyebrow">Available for enquiries</p><article className="event-story"><h3>Film screenings & Q&As</h3><p>For festivals, cinemas, schools and community organisations.</p></article><article className="event-story"><h3>Conversations & workshops</h3><p>Documentary practice, independent filmmaking and African / diasporic storytelling.</p></article></section></div><section className="booking-band event-layout" id="booking"><div><p className="portfolio-eyebrow">Bring a story to your audience</p><h2>BOOK AN EVENT</h2><p>Invite Walta for a screening, filmmaker conversation or workshop. Share your date, location and plans to begin a booking enquiry.</p><p>Bookings are confirmed directly after discussion.</p></div><EnquiryForm booking/></section></main>;}

@@ -1,3 +1,4 @@
+import { GalleryPage } from "@/components/portfolio/GalleryPage";
 import { Children, cloneElement, isValidElement, useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
 import importedRepairsCSS from "../styles/import-repairs.css?raw";
 import { createIsomorphicFn } from "@tanstack/react-start";
@@ -8,51 +9,12 @@ import capturedCSS from "../styles/pages/blank-2.css?raw";
 import { recolorCapturedCSS } from "../styles/recolor";
 export const Route = createFileRoute("/blank-2")({
   loader: () => ({ importedPhoneProfile: importedRequestPhone() }),
-  head: () => ({ meta: [{"title": "Behind the Scenes | The Silence We Flee"}, {"name": "description", "content": "Go behind the scenes of The Silence We Flee with photographs from the film production and its cast and crew."}, {"property": "og:title", "content": "Behind the Scenes | The Silence We Flee"}, {"property": "og:description", "content": "Go behind the scenes of The Silence We Flee with photographs from the film production and its cast and crew."}, {"property": "og:type", "content": "website"}, {"name": "twitter:card", "content": "summary_large_image"}] }),
+  head: () => ({ meta: [{"title": "Gallery — Walta Gabriel Busulwa"}, {"name": "description", "content": "Explore film stills, behind-the-scenes photographs and press moments from The Silence We Flee."}, {"property": "og:title", "content": "Gallery — Walta Gabriel Busulwa"}, {"property": "og:description", "content": "Explore film stills, behind-the-scenes photographs and press moments from The Silence We Flee."}, {"property": "og:type", "content": "website"}, {"name": "twitter:card", "content": "summary_large_image"}] }),
   staticData: { importedDocument: { html: { "data-import-profile": "desktop", "lang": "en" }, body: { "className": "responsive", "data-import-profile": "desktop", "style": { "--scrollbar-width": "15px" } as import("react").CSSProperties }, mobile: { html: { "data-import-profile": "mobile", "lang": "en" }, body: { "className": "device-mobile-responsive responsive", "data-import-profile": "mobile", "data-site-import-popup-incomplete": "budget", "data-site-import-scroll-incomplete": "budget" }, viewport: "width=device-width, initial-scale=1" } } },
   component: Index,
 });
 
-function Index() {
-  const initialPhoneProfile = Route.useLoaderData().importedPhoneProfile;
-  const phone = useSyncExternalStore(subscribeImportedViewport, importedPhoneViewport, () => initialPhoneProfile);
-  const [menuOpen, setMenuOpen] = useState(false);
-  const [galleryIndex, setGallery] = useState<number | null>(null);
-  const dialogRef = useRef<HTMLDialogElement>(null);
-  const menuTrigger = useRef<HTMLElement | null>(null);
-  const openMenu = () => { menuTrigger.current = document.activeElement instanceof HTMLElement ? document.activeElement : null; setMenuOpen(true); };
-  const closeMenu = () => { setMenuOpen(false); menuTrigger.current?.focus(); };
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    if (galleryIndex !== null && dialog && !dialog.open) dialog.showModal();
-    if (galleryIndex === null && dialog?.open) dialog.close();
-  }, [galleryIndex, phone]);
-  useEffect(() => {
-    if (!menuOpen) return;
-    const menu = document.querySelector<HTMLElement>('.hamburger-menu');
-    menu?.querySelector<HTMLElement>('button')?.focus();
-    const key = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') closeMenu();
-      if (event.key === 'Tab') {
-        const items = menu?.querySelectorAll<HTMLElement>('button, a');
-        const first = items?.[0]; const last = items?.[items.length - 1];
-        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
-        else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
-      }
-    };
-    document.addEventListener('keydown', key);
-    return () => document.removeEventListener('keydown', key);
-  }, [menuOpen]);
-
-  return (
-    <>
-      <style>{recolorCapturedCSS(capturedCSS)}</style>
-      <style>{importedRepairsCSS}</style>
-      {repairImportedTree(phone ? MobilePage() : DesktopPage(), { openMenu, galleryIndex, setGallery, dialogRef })}
-      {menuOpen && <ImportedMenu closeMenu={closeMenu} />}
-    </>
-  );
-}
+function Index() { return <GalleryPage />; }
 
 const importedRequestPhone = createIsomorphicFn()
  .server(() => {
