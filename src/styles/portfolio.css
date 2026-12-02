@@ -95,3 +95,23 @@
 @media(max-width:700px) { .portfolio-main{width:calc(100% - 40px);}.portfolio-heading{padding:38px 0 28px;display:block;}.portfolio-heading h1{font-size:32px;}.portfolio-heading>.portfolio-button{margin-top:24px;}.portfolio-intro{font-size:14px;}.portfolio-section{padding:32px 0;}.section-top{align-items:start;flex-direction:column;}.resume-profile{grid-template-columns:1fr 100px;gap:18px;}.resume-profile h2{font-size:19px;}.resume-profile p{font-size:13px;}.resume-photo{height:190px;}.resume-columns,.event-layout,.contact-layout{grid-template-columns:1fr;gap:24px;}.film-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px;}.film-poster{padding:16px;}.film-poster strong{font-size:19px;}.upcoming-copy{padding:24px;}.upcoming-copy h2{font-size:28px;}.upcoming-copy>p:not(.portfolio-eyebrow){font-size:14px;}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px;}.gallery-tile span{font-size:12px;}.portfolio-footer{flex-direction:column;gap:14px;}.form-row{grid-template-columns:1fr;}.upcoming-secondary{align-items:start;}.upcoming-secondary .portfolio-button{padding:0 12px;}.contact-link strong{font-size:17px;} }
 @media print { .bio-header,.portfolio-footer,.portfolio-heading>.portfolio-button{display:none;}.portfolio-page{background:transparent;color:var(--foreground);}.portfolio-main{width:100%;}.portfolio-heading{padding:20px 0;}.resume-columns{grid-template-columns:2fr 1fr;}.resume-profile,.credit-row{break-inside:avoid;} }
 @media(prefers-reduced-motion:reduce){.portfolio-page *{transition:none!important;scroll-behavior:auto!important;}}
+
+/* Classic-modern refresh: fewer divider lines, each section in its own soft holder */
+.portfolio-heading,.resume-profile,.credit-row,.upcoming-secondary,.event-story,.booking-band,.contact-link,.portfolio-footer { border:0; }
+.portfolio-heading { padding:56px 0 28px; }
+.portfolio-section,.resume-profile,.booking-band { background:linear-gradient(160deg,color-mix(in oklab,var(--accent) 12%,var(--background)),color-mix(in oklab,var(--accent) 4%,var(--background))); border-radius:18px; padding:36px; margin-top:28px; box-shadow:0 24px 50px -30px color-mix(in oklab,var(--accent) 45%,transparent); }
+.portfolio-footer { background:color-mix(in oklab,var(--accent) 7%,var(--background)); }
+.resume-photo { border:0; }
+.credit-row,.event-story,.contact-link,.upcoming-secondary { background:color-mix(in oklab,var(--background) 55%,transparent); border-radius:12px; padding:20px 22px; margin-bottom:12px; }
+.enquiry-form input,.enquiry-form select,.enquiry-form textarea { border-color:transparent; background:color-mix(in oklab,var(--background) 70%,transparent); }
+.upcoming-feature { border-radius:18px; }
+/* Prime Video–style film rail */
+.film-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
+.film-poster { aspect-ratio:16/9; height:auto; border-radius:8px; padding:16px; justify-content:flex-end; transition:transform .25s ease, box-shadow .25s ease; }
+.film-poster::before { inset:0; border:0; background:linear-gradient(0deg,color-mix(in oklab,var(--background) 85%,transparent),transparent 65%); }
+.film-poster small { position:absolute; top:12px; left:14px; background:var(--accent); color:var(--accent-foreground); padding:3px 7px; border-radius:3px; font-weight:700; max-width:calc(100% - 28px); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.film-poster strong { font-size:18px; }
+.film-poster:hover { transform:scale(1.06); box-shadow:0 18px 40px -12px color-mix(in oklab,var(--accent) 60%,transparent); z-index:2; }
+.film-item h3 { font-size:14px; margin:10px 0 4px; }
+@media(max-width:1100px){ .film-grid{grid-template-columns:repeat(3,minmax(0,1fr));} }
+@media(max-width:700px){ .portfolio-section,.resume-profile,.booking-band{padding:22px;border-radius:14px;} .film-grid{grid-template-columns:repeat(2,minmax(0,1fr));} }
