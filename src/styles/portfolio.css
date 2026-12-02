@@ -99,10 +99,10 @@
 /* Classic-modern refresh: fewer divider lines, each section in its own soft holder */
 .portfolio-heading,.resume-profile,.credit-row,.upcoming-secondary,.event-story,.booking-band,.contact-link,.portfolio-footer { border:0; }
 .portfolio-heading { padding:56px 0 28px; }
-.portfolio-section,.resume-profile,.booking-band { background:linear-gradient(160deg,color-mix(in oklab,var(--accent) 12%,var(--background)),color-mix(in oklab,var(--accent) 4%,var(--background))); border-radius:18px; padding:36px; margin-top:28px; box-shadow:0 24px 50px -30px color-mix(in oklab,var(--accent) 45%,transparent); }
-.portfolio-footer { background:color-mix(in oklab,var(--accent) 7%,var(--background)); }
+.portfolio-section,.resume-profile,.booking-band { background:transparent; border-radius:0; padding:40px 0; margin-top:0; box-shadow:none; }
+.portfolio-footer { background:transparent; }
 .resume-photo { border:0; }
-.credit-row,.event-story,.contact-link,.upcoming-secondary { background:color-mix(in oklab,var(--background) 55%,transparent); border-radius:12px; padding:20px 22px; margin-bottom:12px; }
+.credit-row,.event-story,.contact-link,.upcoming-secondary { background:transparent; padding:18px 0; }
 .enquiry-form input,.enquiry-form select,.enquiry-form textarea { border-color:transparent; background:color-mix(in oklab,var(--background) 70%,transparent); }
 .upcoming-feature { border-radius:18px; }
 /* Prime Video–style film rail */
@@ -114,4 +114,4 @@
 .film-poster:hover { transform:scale(1.06); box-shadow:0 18px 40px -12px color-mix(in oklab,var(--accent) 60%,transparent); z-index:2; }
 .film-item h3 { font-size:14px; margin:10px 0 4px; }
 @media(max-width:1100px){ .film-grid{grid-template-columns:repeat(3,minmax(0,1fr));} }
-@media(max-width:700px){ .portfolio-section,.resume-profile,.booking-band{padding:22px;border-radius:14px;} .film-grid{grid-template-columns:repeat(2,minmax(0,1fr));} }
+@media(max-width:700px){ .portfolio-section,.resume-profile,.booking-band{padding:28px 0;} .film-grid{grid-template-columns:repeat(2,minmax(0,1fr));} }
