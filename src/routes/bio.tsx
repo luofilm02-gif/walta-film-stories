@@ -1,5 +1,4 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 import portrait from "../assets/hero-portrait-cutout.png.asset.json";
 import "../styles/bio.css";
 
@@ -42,97 +41,88 @@ export const Route = createFileRoute("/bio")({
 });
 
 function BioPage() {
-
+  const stills = ["/site-assets/64015737089cc845.avif", "/site-assets/36156672255b1322.avif", "/site-assets/2f966dea3ca7484b.avif"];
   return (
-    <div className="bio-page">
+    <div className="bio-page bx">
       <main>
-        <section className="bio-hero" aria-labelledby="bio-title">
-          <div className="bio-hero-copy">
-            <p className="bio-eyebrow"><span /> Ugandan–Canadian filmmaker</p>
-            <h1 id="bio-title">WALTA<br />GABRIEL<br /><em>BUSULWA</em></h1>
-            <p className="bio-hero-intro">Stories rooted in Africa.<br />Told for the world.</p>
-            <p className="bio-hero-description">Independent filmmaker, director and producer moving between documentary and fiction, with a distinct voice shaped by two continents.</p>
-            <div className="bio-hero-actions">
-              <a className="bio-button bio-button-primary" href="#selected-work">EXPLORE MY WORK <ArrowDownRight aria-hidden="true" /></a>
-              <Link className="bio-text-link" to="/contact">LET’S CONNECT <ArrowUpRight aria-hidden="true" /></Link>
+        <section className="bx-hero" aria-labelledby="bio-title">
+          <div className="bx-hero-copy">
+            <p className="bx-eyebrow">Ugandan–Canadian filmmaker</p>
+            <h1 id="bio-title">WALTA GABRIEL<br /><em>BUSULWA.</em></h1>
+            <p className="bx-lead">Writer, director and producer crafting documentary and fiction films that bridge African and diasporic stories for audiences around the world.</p>
+            <div className="bx-actions">
+              <a className="bx-btn" href="#selected-work">VIEW MY FILMS</a>
+              <Link className="bx-btn bx-btn-ghost" to="/contact">START A PROJECT</Link>
             </div>
           </div>
-          <div className="bio-portrait-wrap">
-            <span className="bio-portrait-word" aria-hidden="true">STORIES</span>
-            <div className="bio-portrait-frame">
-              <span className="bio-portrait-index" aria-hidden="true">01 / PROFILE</span>
-              <img src={portrait.url} alt="Walta Gabriel Busulwa" className="bio-portrait" fetchPriority="high" />
-            </div>
-            <p className="bio-portrait-caption">TORONTO <span>↗</span> KAMPALA</p>
-          </div>
-          <a className="bio-scroll-cue" href="#about-walta" aria-label="Scroll to Walta's story"><span>SCROLL TO DISCOVER</span><ArrowDownRight aria-hidden="true" /></a>
+          <div className="bx-hero-photo"><img src={portrait.url} alt="Walta Gabriel Busulwa" fetchPriority="high" /></div>
         </section>
 
-        <section className="bio-facts" aria-label="Profile highlights">
-          <div><span>01</span><p>ROOTS</p><strong>Uganda</strong></div>
-          <div><span>02</span><p>BASED IN</p><strong>Canada</strong></div>
-          <div><span>03</span><p>DISCIPLINES</p><strong>Documentary & Fiction</strong></div>
-          <div><span>04</span><p>COMPANY</p><strong>Waltadocs Media</strong></div>
-        </section>
-
-        <section id="about-walta" className="bio-story">
-          <div className="bio-section-heading">
-            <p className="bio-eyebrow"><span /> The filmmaker</p>
-            <h2>A VOICE<br />BETWEEN<br /><em>CONTINENTS.</em></h2>
-          </div>
-          <div className="bio-story-copy">
-            <p className="bio-story-lead">Walta Gabriel Busulwa is a multiple award-winning Ugandan-Canadian filmmaker whose work bridges African and diasporic narratives.</p>
-            <p>His films move through themes of Afrofuturism, Pan-Africanism, global development and Black Canadian cinema. Whether working in documentary or fiction, he brings intimate human experiences into conversations that cross borders.</p>
-            <p>His shorts—including Akello, BiBi MTOTO and The Refuge—and his documentary Matooke: Masaka to Toronto have screened internationally. Walta studied Film at Toronto Metropolitan University and has participated in global labs and residencies including Cinephilia Film & TV Workroom, Interaction Doc Lab and Ogo-Tawa Black Arts Lab.</p>
-            <blockquote>
-              <span aria-hidden="true">“</span>
-              <p>Every ordinary story deserves a chance.</p>
-              <cite>— WALTA GABRIEL BUSULWA</cite>
-            </blockquote>
+        <section id="about-walta" className="bx-about">
+          <div className="bx-about-photo"><img src={portrait.url} alt="" /></div>
+          <div>
+            <h2 className="bx-title">ABOUT ME</h2>
+            <p>Walta Gabriel Busulwa is a multiple award-winning Ugandan-Canadian filmmaker. His films move through Afrofuturism, Pan-Africanism, global development and Black Canadian cinema.</p>
+            <p>His shorts, including Akello, BiBi MTOTO and The Refuge, and his documentary Matooke: Masaka to Toronto have screened internationally. He studied Film at Toronto Metropolitan University and joined labs including Cinephilia Film & TV Workroom, Interaction Doc Lab and Ogo-Tawa Black Arts Lab.</p>
+            <p className="bx-sign">“Every ordinary story deserves a chance.”</p>
           </div>
         </section>
 
-        <section id="selected-work" className="bio-work" aria-labelledby="work-title">
-          <div className="bio-work-header">
-            <div>
-              <p className="bio-eyebrow"><span /> Selected work</p>
-              <h2 id="work-title">FILMS WITH<br /><em>SOMETHING TO SAY.</em></h2>
-            </div>
-            <a href="https://filmfreeway.com/WaltaGabrielBusulwa" target="_blank" rel="noreferrer" className="bio-text-link">FULL FILMOGRAPHY <ArrowUpRight aria-hidden="true" /></a>
-          </div>
-          <div className="bio-work-list">
-            {selectedWork.map((work) => (
-              <article className="bio-work-item" key={work.title}>
-                <span className="bio-work-number">{work.number}</span>
-                <div className="bio-work-title"><p>{work.type}</p><h3>{work.title}</h3></div>
-                <p className="bio-work-description">{work.description}</p>
-                <p className="bio-work-honour">{work.honour}</p>
+        <section id="selected-work" className="bx-section" aria-labelledby="work-title">
+          <h2 id="work-title" className="bx-title bx-center">FEATURED PROJECTS</h2>
+          <div className="bx-projects">
+            {selectedWork.map((work, i) => (
+              <article className={i === 1 ? "bx-project is-featured" : "bx-project"} key={work.title}>
+                <img src={stills[i]} alt="" loading="lazy" />
+                <p>{work.type}</p>
+                <h3>{work.title}</h3>
+                <span>{work.honour}</span>
               </article>
             ))}
           </div>
         </section>
 
-        <section className="bio-recognition" aria-labelledby="recognition-title">
-          <div className="bio-recognition-heading">
-            <p className="bio-eyebrow"><span /> Recognition</p>
-            <h2 id="recognition-title">A PRACTICE<br /><em>RECOGNISED.</em></h2>
-          </div>
-          <div className="bio-recognition-list">
-            <div><span>AWARD</span><h3>Best Documentary</h3><p>Uganda Film Festival · 2025</p></div>
-            <div><span>AWARD</span><h3>Award of Distinction</h3><p>Canada Shorts Film Festival · 2024</p></div>
-            <div><span>AWARD</span><h3>Best Director</h3><p>Coast Film Festival · 2019</p></div>
-            <div><span>OFFICIAL SELECTION</span><h3>Masaka to Toronto</h3><p>Silicon Valley African Film Festival · 2025</p></div>
+        <section className="bx-section">
+          <h2 className="bx-title bx-center">CRAFT</h2>
+          <div className="bx-skills">
+            {["Directing", "Screenwriting", "Producing", "Documentary", "Fiction"].map((s) => <span key={s}>{s}</span>)}
           </div>
         </section>
 
-        <section className="bio-closing">
-          <p className="bio-eyebrow"><span /> The next story</p>
-          <h2>LET’S MAKE<br /><em>SOMETHING MATTER.</em></h2>
-          <Link to="/contact" className="bio-button bio-button-primary">START A CONVERSATION <ArrowUpRight aria-hidden="true" /></Link>
+        <section className="bx-section">
+          <h2 className="bx-title bx-center">SERVICES</h2>
+          <div className="bx-services">
+            <div><h3>Film Direction</h3><p>Documentary and narrative direction from first idea to final cut.</p></div>
+            <div><h3>Screenwriting</h3><p>Stories shaped for the screen, rooted in real human experience.</p></div>
+            <div><h3>Production</h3><p>Producing independent films across Uganda, Canada and beyond.</p></div>
+          </div>
+        </section>
+
+        <section className="bx-section">
+          <h2 className="bx-title bx-center">WORK PROCESS</h2>
+          <ol className="bx-process">
+            {["Listen & research", "Write the story", "Shoot with care", "Share with the world"].map((s, i) => <li key={s}><span>0{i + 1}</span>{s}</li>)}
+          </ol>
+        </section>
+
+        <section className="bx-section bx-recognition">
+          <h2 className="bx-title bx-center">RECOGNITION</h2>
+          <div className="bx-awards">
+            <div><h3>Best Documentary</h3><p>Uganda Film Festival · 2025</p></div>
+            <div><h3>Award of Distinction</h3><p>Canada Shorts · 2024</p></div>
+            <div><h3>Best Director</h3><p>Coast Film Festival · 2019</p></div>
+            <div><h3>Official Selection</h3><p>Silicon Valley African Film Festival · 2025</p></div>
+          </div>
+        </section>
+
+        <section className="bx-cta">
+          <div>
+            <h2>LET’S MAKE SOMETHING THAT MATTERS.</h2>
+            <Link to="/contact" className="bx-btn">CONTACT ME</Link>
+          </div>
+          <img src={portrait.url} alt="" />
         </section>
       </main>
-
-
     </div>
   );
 }
