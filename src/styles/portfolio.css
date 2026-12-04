@@ -182,3 +182,9 @@
 /* Résumé: no outer holder or backdrop */
 .rv-board{background:none;border:0;padding:0;border-radius:0;}
 @media(max-width:640px){.rv-board{padding:0;}}
+/* Résumé: holders carry no filled backdrop — each one uses the Home page background colour, with a hairline of the Home blue, and the page is contained instead of edge to edge */
+.rv{max-width:1240px;margin:0 auto;}
+.rv-card{background:var(--background);box-shadow:none;border:1px solid color-mix(in oklab,var(--accent) 22%,transparent);}
+.rv-facts{background:none;border-radius:0;border-top:1px solid color-mix(in oklab,var(--accent) 20%,transparent);padding:20px 0 0;}
+.rv-credit-grid article{background:none;border:1px solid color-mix(in oklab,var(--accent) 18%,transparent);}
+@media(max-width:640px){.rv-card{border-radius:22px;}}
