@@ -188,3 +188,16 @@
 .rv-facts{background:none;border-radius:0;border-top:1px solid color-mix(in oklab,var(--accent) 20%,transparent);padding:20px 0 0;}
 .rv-credit-grid article{background:none;border:1px solid color-mix(in oklab,var(--accent) 18%,transparent);}
 @media(max-width:640px){.rv-card{border-radius:22px;}}
+/* Résumé: exactly two holders — profile and one container for all remaining content */
+.rv-board{grid-template-columns:minmax(250px,.72fr) minmax(0,1.8fr);gap:24px;align-items:start;}
+.rv-profile{grid-column:auto;}
+.rv-main-card{padding:clamp(24px,3vw,38px);border-radius:28px;}
+.rv-content-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,54px);}
+.rv-section{min-width:0;}
+.rv-section h3,.rv-credits h3{font-family:benzin,Arial,sans-serif;font-size:20px;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin:0 0 16px;}
+.rv-section p{color:var(--muted-foreground);font-size:16px;line-height:1.75;margin:0;}
+.rv-main-card .rv-credits{margin:34px 0 0;padding:30px 0 0;border:0;border-top:1px solid color-mix(in oklab,var(--accent) 22%,transparent);border-radius:0;background:none;box-shadow:none;}
+.rv-main-card .rv-credit-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 28px;}
+.rv-main-card .rv-credit-grid article{padding:0 0 18px;border:0;border-bottom:1px solid color-mix(in oklab,var(--accent) 16%,transparent);border-radius:0;background:none;}
+@media(max-width:900px){.rv-board{grid-template-columns:minmax(0,1fr);}.rv-profile{grid-column:auto;}.rv-content-grid{gap:34px;}}
+@media(max-width:640px){.rv-main-card{padding:22px;border-radius:22px;}.rv-content-grid{grid-template-columns:minmax(0,1fr);}.rv-main-card .rv-credit-grid{grid-template-columns:minmax(0,1fr);}.rv-section h3,.rv-credits h3{font-size:17px;}.rv-section p{font-size:15px;}}
