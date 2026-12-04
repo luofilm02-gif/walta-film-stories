@@ -328,8 +328,8 @@
 .bx .bx-btn { display:inline-flex; align-items:center; justify-content:center; min-height:46px; height:auto; max-width:100%; padding:14px 24px; border-radius:4px; background:var(--accent); color:var(--accent-foreground); font-size:12px; font-weight:700; line-height:1.4; white-space:normal; text-align:center; text-decoration:none; transition:filter .2s; }
 .bx-btn:hover { filter:brightness(1.1); }
 .bx-btn-ghost { background:transparent; color:var(--foreground); box-shadow:inset 0 0 0 1.5px var(--accent); }
-.bx-hero-photo { align-self:center; justify-self:center; width:min(100%,340px); height:clamp(300px,42vh,420px); min-height:0; border-radius:170px 170px 150px 150px/46% 46% 34% 34%; overflow:hidden; background:radial-gradient(circle at 50% 35%,color-mix(in oklab,var(--accent) 45%,var(--background)),var(--background) 72%); display:flex; align-items:flex-end; justify-content:center; }
-.bx-hero-photo img { width:84%; height:92%; object-fit:contain; object-position:center bottom; display:block; }
+.bx-hero-photo { border-radius:28px; overflow:hidden; background:radial-gradient(circle at 50% 35%,color-mix(in oklab,var(--accent) 45%,var(--background)),var(--background) 72%); min-height:340px; display:flex; align-items:flex-end; justify-content:center; }
+.bx-hero-photo img { width:92%; height:100%; object-fit:contain; object-position:center bottom; display:block; }
 .bx-about { display:grid; grid-template-columns:300px minmax(0,1fr); gap:56px; align-items:center; padding:24px 0 40px; }
 .bx-about-photo { width:300px; height:300px; border-radius:50%; overflow:hidden; background:radial-gradient(circle,color-mix(in oklab,var(--accent) 40%,var(--background)),var(--background)); display:flex; align-items:flex-end; justify-content:center; }
 .bx-about-photo img { width:100%; }
@@ -357,18 +357,18 @@
 .bx-process { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(4,1fr); gap:18px; counter-reset:none; }
 .bx-process li { text-align:center; font-weight:600; }
 .bx-process span { display:grid; place-items:center; width:56px; height:56px; margin:0 auto 14px; border-radius:50%; background:var(--accent); color:var(--accent-foreground); font-weight:700; }
-.bx main > section.bx-cta { margin-top:40px; border-radius:0; background:linear-gradient(120deg,var(--accent),color-mix(in oklab,var(--accent) 35%,var(--background))); display:grid; grid-template-columns:minmax(0,1fr) minmax(220px,32%); align-items:end; overflow:hidden; padding-inline:0; }
-.bx-cta>div { padding:56px var(--bx-gutter); }
-.bx .bx-cta h2 { font-family:benzin,Arial,sans-serif; font-size:30px; color:var(--accent-foreground); margin:0 0 24px; line-height:1.3; }
+.bx main > section.bx-cta { margin:40px var(--bx-gutter) 0; border-radius:32px; background:linear-gradient(120deg,var(--accent),color-mix(in oklab,var(--accent) 35%,var(--background))); display:grid; grid-template-columns:minmax(0,1fr) minmax(170px,26%); align-items:end; overflow:hidden; padding-inline:0; }
+.bx-cta>div { padding:34px clamp(20px,3vw,40px); }
+.bx .bx-cta h2 { font-family:benzin,Arial,sans-serif; font-size:24px; color:var(--accent-foreground); margin:0 0 18px; line-height:1.3; }
 .bx-cta img { width:100%; display:block; }
 @media(max-width:860px){
   .bx main { --bx-gutter:24px; }
   .bx-hero h1 { font-size:40px; }
   .bx-hero,.bx-about{grid-template-columns:1fr;} .bx-about-photo{width:220px;height:220px;margin:0 auto;}
-  .bx-hero { min-height:0; gap:20px; align-items:center; }
-  .bx-hero-photo { width:min(100%,270px); margin:0 auto; height:clamp(270px,40vh,340px); }
-  .bx main > section.bx-cta { grid-template-columns:1fr; }
-  .bx-cta>div { padding:40px var(--bx-gutter) 18px; }
+  .bx-hero { min-height:0; }
+  .bx-hero-photo { width:min(100%,440px); margin:0 auto; min-height:360px; }
+  .bx main > section.bx-cta { grid-template-columns:1fr; margin:32px var(--bx-gutter) 0; border-radius:26px; }
+  .bx-cta>div { padding:28px var(--bx-gutter) 14px; }
   .bx-projects,.bx-services{grid-template-columns:1fr;} .bx-project.is-featured{transform:none;}
   .bx-awards,.bx-process{grid-template-columns:repeat(2,1fr);} .bx-cta img{max-width:230px;margin:0 auto;}
 }
