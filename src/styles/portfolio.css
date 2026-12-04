@@ -201,3 +201,6 @@
 .rv-main-card .rv-credit-grid article{padding:0 0 18px;border:0;border-bottom:1px solid color-mix(in oklab,var(--accent) 16%,transparent);border-radius:0;background:none;}
 @media(max-width:900px){.rv-board{grid-template-columns:minmax(0,1fr);}.rv-profile{grid-column:auto;}.rv-content-grid{gap:34px;}}
 @media(max-width:640px){.rv-main-card{padding:22px;border-radius:22px;}.rv-content-grid{grid-template-columns:minmax(0,1fr);}.rv-main-card .rv-credit-grid{grid-template-columns:minmax(0,1fr);}.rv-section h3,.rv-credits h3{font-size:17px;}.rv-section p{font-size:15px;}}
+/* Résumé: full-width layout and reference-matched deep navy holders */
+.rv{width:100%;max-width:none;margin:0;}
+.rv-board>.rv-card{background:var(--resume-holder);border-color:color-mix(in oklab,var(--foreground) 10%,transparent);}
