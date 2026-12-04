@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { Button } from "@/components/ui/button";
 import portrait from "../assets/hero-portrait-cutout.png.asset.json";
 import "../styles/bio.css";
 
@@ -51,8 +52,8 @@ function BioPage() {
             <h1 id="bio-title">WALTA GABRIEL<br /><em>BUSULWA.</em></h1>
             <p className="bx-lead">Writer, director and producer crafting documentary and fiction films that bridge African and diasporic stories for audiences around the world.</p>
             <div className="bx-actions">
-              <a className="bx-btn" href="#selected-work">VIEW MY FILMS</a>
-              <Link className="bx-btn bx-btn-ghost" to="/contact">START A PROJECT</Link>
+              <Button asChild className="bx-btn"><a href="#selected-work">VIEW MY FILMS</a></Button>
+              <Button asChild className="bx-btn"><Link to="/contact">START A PROJECT</Link></Button>
             </div>
           </div>
           <div className="bx-hero-photo"><img src={portrait.url} alt="Walta Gabriel Busulwa" fetchPriority="high" /></div>
@@ -118,7 +119,7 @@ function BioPage() {
         <section className="bx-cta">
           <div>
             <h2>LET’S MAKE SOMETHING THAT MATTERS.</h2>
-            <Link to="/contact" className="bx-btn">CONTACT ME</Link>
+            <Button asChild className="bx-btn"><Link to="/contact">CONTACT ME</Link></Button>
           </div>
           <img src={portrait.url} alt="" />
         </section>

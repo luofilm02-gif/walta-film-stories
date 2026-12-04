@@ -1,4 +1,5 @@
 # Current page redesign
+- [x] Make Bio fit phone, tablet and desktop and use Home-matched square buttons.
 - [ ] Match all secondary pages to Home, with résumé, films, gallery, events/booking and contact; verify desktop and phone.
 
 # Website import
