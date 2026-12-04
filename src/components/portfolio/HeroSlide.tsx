@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ArrowUpRight, ChevronLeft, ChevronRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -18,7 +18,7 @@ const DURATION = 6500;
  * Auto-advancing hero slide. Slides cross-fade; hovering or focusing the
  * banner pauses the rotation, and reduced-motion settings stop it entirely.
  */
-export function HeroSlide({ slides, onOpen }: { slides: HeroSlideItem[]; onOpen: (index: number) => void }) {
+export function HeroSlide({ slides, onOpen, heading }: { slides: HeroSlideItem[]; onOpen: (index: number) => void; heading?: ReactNode }) {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const [reduced, setReduced] = useState(false);
@@ -38,7 +38,7 @@ export function HeroSlide({ slides, onOpen }: { slides: HeroSlideItem[]; onOpen:
     return () => window.clearTimeout(timer);
   }, [index, paused, reduced, count]);
 
-  const go = (next: number) => setIndex(((next % count) + count) % count);
+  const go = (next: number) => { if (count > 0) setIndex(((next % count) + count) % count); };
 
   return (
     <section
@@ -47,8 +47,10 @@ export function HeroSlide({ slides, onOpen }: { slides: HeroSlideItem[]; onOpen:
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
-      onBlur={() => setPaused(false)}
+      onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setPaused(false); }}
+      onKeyDown={event => { if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') { event.preventDefault(); go(index + (event.key === 'ArrowRight' ? 1 : -1)); } }}
     >
+      {heading}
       <div className="hero-slide-stage">
         {slides.map((slide, i) => (
           <article
@@ -83,12 +85,13 @@ export function HeroSlide({ slides, onOpen }: { slides: HeroSlideItem[]; onOpen:
         </Button>
         <div className="hero-slide-dots">
           {slides.map((slide, i) => (
-            <button
+            <Button
+              variant="ghost"
               key={slide.title}
               type="button"
               className={`hero-slide-dot${i === index ? ' is-active' : ''}`}
               aria-label={`Show ${slide.title}`}
-              aria-current={i === index}
+              aria-current={i === index ? 'true' : undefined}
               onClick={() => go(i)}
             />
           ))}

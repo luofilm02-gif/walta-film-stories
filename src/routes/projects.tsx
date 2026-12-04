@@ -1,11 +1,12 @@
 import { useState } from 'react';
 import { createFileRoute, Link } from '@tanstack/react-router';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, Info } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { films, upcoming, pageMeta, profileUrl } from '@/components/portfolio/data';
-import { PageHeading } from '@/components/portfolio/PageHeading';
+import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
 import { HeroSlide, type HeroSlideItem } from '@/components/portfolio/HeroSlide';
+import '@/styles/films.css';
 
 export const Route = createFileRoute('/projects')({
   head: () => pageMeta('Films & Projects', 'Discover Walta Gabriel Busulwa’s upcoming films and browse his documentary and fiction filmography.'),
@@ -66,18 +67,12 @@ function Projects() {
   const visible = entries.filter(e => filter === 'All' || e.category === filter);
 
   return (
-    <main className="portfolio-main">
-      <PageHeading
-        eyebrow="Waltadocs Media"
-        title="FILMS & PROJECTS"
-        intro="African stories. Global perspectives. Explore the films—and the stories still to come."
-      />
+    <main className="films-page">
+      <HeroSlide slides={slides} onOpen={i => setActive(entries[i] ?? null)} heading={<div className="films-masthead"><h1><span>WALTADOCS</span> · FILMS & PROJECTS</h1></div>} />
 
-      <HeroSlide slides={slides} onOpen={i => setActive(entries[i] ?? null)} />
-
-      <section className="portfolio-section">
+      <section className="film-collection" aria-labelledby="film-collection-title">
         <div className="section-top">
-          <h2>THE FILM COLLECTION</h2>
+          <h2 id="film-collection-title">The film collection</h2>
           <div className="filter-tabs" aria-label="Film categories">
             {categories.map(c => (
               <Button key={c} variant="ghost" className="filter-tab" aria-pressed={filter === c} onClick={() => setFilter(c)}>
@@ -87,23 +82,32 @@ function Projects() {
           </div>
         </div>
 
-        <div className="film-grid">
+        <TooltipProvider delayDuration={200}><div className="film-grid">
           {visible.map(e => (
             <article key={e.title} className="film-item">
+              <div className="film-preview">
               <Button className={`film-poster poster-${e.tone}`} aria-label={`View ${e.title}`} onClick={() => setActive(e)}>
                 <small>{e.label}</small>
                 <strong>{e.title.toUpperCase()}</strong>
                 <small>{e.category === 'Upcoming' ? 'IN DEVELOPMENT' : e.year}</small>
               </Button>
+              <div className="film-preview-details">
+                <div className="film-preview-meta"><span>{e.category} · {e.year === 'SOON' ? 'Upcoming' : e.year}</span>
+                  <Tooltip><TooltipTrigger asChild><Button variant="ghost" className="film-info" aria-label={`Details for ${e.title}`} onClick={() => setActive(e)}><Info /></Button></TooltipTrigger><TooltipContent>Film details</TooltipContent></Tooltip>
+                </div>
+                <p>{e.description}</p>
+              </div>
+              </div>
               <h3>{e.title}</h3>
               <p>{e.meta}</p>
             </article>
           ))}
-        </div>
+        </div></TooltipProvider>
       </section>
 
       <Dialog open={active !== null} onOpenChange={o => { if (!o) setActive(null); }}>
         <DialogContent className="dialog-panel">
+          <div className={`film-dialog-art poster-${active?.tone ?? 'taxi'}`} aria-hidden="true">{active?.title}</div>
           <DialogTitle>{active?.title}</DialogTitle>
           <DialogDescription>{active?.meta}</DialogDescription>
           <p>{active?.description}</p>
