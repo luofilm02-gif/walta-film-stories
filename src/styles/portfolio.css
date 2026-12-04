@@ -204,3 +204,25 @@
 /* Résumé: full-width layout and reference-matched deep navy holders */
 .rv{width:100%;max-width:none;margin:0;}
 .rv-board>.rv-card{background:var(--resume-holder);border-color:color-mix(in oklab,var(--foreground) 10%,transparent);}
+/* Résumé: the side holder reaches the full height, and both holders are soft like the buttons */
+.rv-board{align-items:stretch;}
+.rv-profile{justify-content:flex-start;}
+.rv-card{border-radius:16px;background:linear-gradient(180deg,color-mix(in oklab,var(--resume-holder) 88%,var(--accent)),var(--resume-holder) 55%);border:1px solid color-mix(in oklab,var(--accent) 34%,transparent);box-shadow:0 16px 40px -24px color-mix(in oklab,var(--accent) 55%,transparent);}
+.rv-profile{border-radius:16px;}
+.rv-main-card{border-radius:16px;}
+.rv-block{margin-top:22px;width:100%;padding:16px 18px;border-radius:12px;background:color-mix(in oklab,var(--accent) 12%,transparent);border:1px solid color-mix(in oklab,var(--accent) 24%,transparent);box-sizing:border-box;text-align:left;}
+.rv-block h4{margin:0 0 10px;font-family:benzin,Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--foreground);}
+.rv-block ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px;}
+.rv-block li{font-size:14px;line-height:1.5;color:var(--muted-foreground);}
+.rv-block li b{display:block;color:var(--foreground);font-size:15px;}
+.rv-block li span{font-size:12px;letter-spacing:.4px;text-transform:uppercase;}
+.rv-stats{display:flex;justify-content:space-between;gap:10px;margin-top:26px;width:100%;}.rv-stat{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px 6px;border-radius:12px;background:color-mix(in oklab,var(--accent) 14%,transparent);border:1px solid color-mix(in oklab,var(--accent) 26%,transparent);box-sizing:border-box;}
+.rv-stat svg{width:18px;height:18px;color:var(--accent);}
+.rv-stat b{font-family:benzin,Arial,sans-serif;font-size:22px;line-height:1;color:var(--foreground);}
+.rv-stat span{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted-foreground);}
+.rv-contact{display:flex;flex-direction:column;gap:10px;margin-top:26px;width:100%;padding-top:22px;border-top:1px solid color-mix(in oklab,var(--accent) 22%,transparent);box-sizing:border-box;}
+.rv-contact a{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:600;color:var(--muted-foreground);text-decoration:none;word-break:break-all;}
+.rv-contact a svg{width:15px;height:15px;color:var(--accent);flex:none;}
+.rv-contact a:hover{color:var(--foreground);}
+.rv-cta{margin-top:auto;width:100%;min-height:54px;padding:10px 24px;font-size:16px;font-weight:700;border-radius:5px;}
+@media(max-width:640px){.rv-card,.rv-profile,.rv-main-card{border-radius:14px;}.rv-cta{font-size:13px;min-height:48px;}}
