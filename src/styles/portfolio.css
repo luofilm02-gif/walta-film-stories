@@ -179,3 +179,6 @@
 .rv-credit-grid article{border-radius:20px;}
 .rv-credits{border-radius:32px;}
 @media(max-width:640px){.rv-board{border-radius:26px;}.rv-card{border-radius:22px;}.rv-profile{border-radius:90px 90px 22px 22px;}}
+/* Résumé: no outer holder or backdrop */
+.rv-board{background:none;border:0;padding:0;border-radius:0;}
+@media(max-width:640px){.rv-board{padding:0;}}
