@@ -169,3 +169,13 @@
 .rv-credit-grid h4{font-size:18px;}
 .rv-credit-grid p{font-size:15px;}
 @media(max-width:480px){.rv-top h1{font-size:32px;}.rv-top .portfolio-eyebrow{font-size:15px;letter-spacing:2px;}.rv-top .portfolio-button{font-size:13px;min-height:48px;}.rv-card h3{font-size:17px;}.rv-card p,.rv-list li,.rv-facts p{font-size:15px;}.rv-profile h2{font-size:20px;}}
+/* Résumé: curved holders, edge-to-edge, Home theme */
+.rv{max-width:none;padding-left:var(--bx-gutter,clamp(16px,4vw,64px));padding-right:var(--bx-gutter,clamp(16px,4vw,64px));}
+.rv-board{border-radius:36px;background:linear-gradient(135deg,color-mix(in oklab,var(--primary) 35%,var(--background)),var(--background) 70%);}
+.rv-card{border-radius:28px;}
+.rv-profile{border-radius:120px 120px 28px 28px;}
+.rv-facts{border-radius:22px;}
+.rv-tags span{border-radius:999px;}
+.rv-credit-grid article{border-radius:20px;}
+.rv-credits{border-radius:32px;}
+@media(max-width:640px){.rv-board{border-radius:26px;}.rv-card{border-radius:22px;}.rv-profile{border-radius:90px 90px 22px 22px;}}
