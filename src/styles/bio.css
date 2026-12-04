@@ -318,7 +318,7 @@
 .bx-eyebrow { color:var(--accent); font-size:13px; font-weight:700; text-transform:uppercase; margin:0 0 14px; }
 .bx main :is(section,section>div,article) { min-width:0; }
 .bx main :is(h1,h2,h3,p,span,li) { letter-spacing:0; overflow-wrap:anywhere; }
-.bx-hero { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:40px; align-items:center; padding:48px 0 40px; }
+.bx-hero { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:40px; align-items:center; padding:32px 0 16px; }
 .bx-hero h1 { font-family:benzin,Arial,sans-serif; font-size:48px; line-height:1.2; margin:0 0 22px; }
 .bx-hero h1 em,.bx-title { font-style:normal; color:var(--accent); }
 .bx-lead { color:var(--muted-foreground); font-size:17px; line-height:1.75; max-width:520px; }
@@ -326,9 +326,9 @@
 .bx .bx-btn { display:inline-flex; align-items:center; justify-content:center; min-height:46px; height:auto; max-width:100%; padding:14px 24px; border-radius:4px; background:var(--accent); color:var(--accent-foreground); font-size:12px; font-weight:700; line-height:1.4; white-space:normal; text-align:center; text-decoration:none; transition:filter .2s; }
 .bx-btn:hover { filter:brightness(1.1); }
 .bx-btn-ghost { background:transparent; color:var(--foreground); box-shadow:inset 0 0 0 1.5px var(--accent); }
-.bx-hero-photo { border-radius:28px; overflow:hidden; background:radial-gradient(circle at 50% 35%,color-mix(in oklab,var(--accent) 45%,var(--background)),var(--background) 72%); aspect-ratio:4/5; display:flex; align-items:flex-end; justify-content:center; }
-.bx-hero-photo img { width:92%; height:auto; display:block; }
-.bx-about { display:grid; grid-template-columns:300px minmax(0,1fr); gap:56px; align-items:center; padding:60px 0; }
+.bx-hero-photo { border-radius:28px; overflow:hidden; background:radial-gradient(circle at 50% 35%,color-mix(in oklab,var(--accent) 45%,var(--background)),var(--background) 72%); aspect-ratio:1; display:flex; align-items:flex-end; justify-content:center; }
+.bx-hero-photo img { width:92%; height:100%; object-fit:contain; object-position:center bottom; display:block; }
+.bx-about { display:grid; grid-template-columns:300px minmax(0,1fr); gap:56px; align-items:center; padding:24px 0 40px; }
 .bx-about-photo { width:300px; height:300px; border-radius:50%; overflow:hidden; background:radial-gradient(circle,color-mix(in oklab,var(--accent) 40%,var(--background)),var(--background)); display:flex; align-items:flex-end; justify-content:center; }
 .bx-about-photo img { width:100%; }
 .bx-about p { color:var(--muted-foreground); line-height:1.8; }
@@ -368,13 +368,13 @@
 }
 @media(max-width:480px){
   .bx main { width:calc(100% - 32px); padding-bottom:40px; }
-  .bx-hero { gap:28px; padding:32px 0; }
+  .bx-hero { gap:28px; padding:24px 0 12px; }
   .bx-hero h1 { font-size:26px; }
   .bx h2.bx-title,.bx .bx-cta h2 { font-size:22px; }
   .bx-lead { font-size:15px; }
   .bx-actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
   .bx .bx-btn { padding:12px 10px; font-size:11px; }
-  .bx-about { gap:28px; padding:32px 0; }
+  .bx-about { gap:28px; padding:20px 0 32px; }
   .bx-section { padding:32px 0; }
   .bx-skills { gap:8px; }
   .bx-skills span { padding:10px 14px; }
