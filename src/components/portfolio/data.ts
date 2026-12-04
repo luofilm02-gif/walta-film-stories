@@ -1,6 +1,11 @@
 export const profileUrl = 'https://filmfreeway.com/WaltaGabrielBusulwa';
 export const contactEmail = 'waltagabrielbusulwa@gmail.com';
 export const studioEmail = 'waltadocs@gmail.com';
+export const filmEmail = 'info@thesilencewefleemovie.com';
+export const socials = [
+  { label: 'Instagram', href: 'https://www.instagram.com/the_silence_we_flee' },
+  { label: 'TikTok', href: 'https://www.tiktok.com/@thesilenceweflee' },
+] as const;
 export const films = [
   {title:'Last Taxi to Kawempe',year:'2026',type:'Fiction',credit:'Writer · Director · Producer',description:'A short film by Walta Gabriel Busulwa, announced for the 33rd New York African Film Festival.',tone:'taxi'},
   {title:'Kisathamba: A Dying Glacier',year:'2025',type:'Documentary',credit:'Writer · Director · Producer',description:'Walta’s feature documentary project, bringing his documentary practice to a changing landscape.',tone:'glacier'},

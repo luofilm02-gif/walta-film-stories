@@ -16,6 +16,7 @@ import appCss from "../styles.css?url";
 import "../styles/bio.css";
 import "../styles/portfolio.css";
 import { SiteHeader } from "@/components/portfolio/SiteHeader";
+import { SiteFooter } from "@/components/portfolio/SiteFooter";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
@@ -157,7 +158,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      {isHome ? <Outlet /> : <div className="bio-page portfolio-page"><SiteHeader /><Outlet /><footer className="portfolio-footer"><span>© 2026 WALTA GABRIEL BUSULWA</span><span>UGANDA · CANADA · THE WORLD</span><Link to="/contact">LET’S CONNECT ↗</Link></footer></div>}
+      {isHome ? <Outlet /> : <div className="bio-page portfolio-page"><SiteHeader /><Outlet /><SiteFooter /></div>}
     </QueryClientProvider>
   );
 }

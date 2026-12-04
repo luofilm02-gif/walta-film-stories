@@ -29,3 +29,4 @@
 - [x] Remove the CONTRIBUTE section and its inquiry form from both desktop and mobile markup; dead styles cleaned up.
 
 - [x] Remove the JOIN THE RESISTANCE / film-updates sign-up section and its form; dead link handlers and styles cleaned up.
+- [x] Match the shared social/contact footer to Home's version of that section (Bio page, all pages).
