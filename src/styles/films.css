@@ -234,7 +234,7 @@
 }
 
 /* ============= Watch action inside the hover details panel ============= */
-.film-preview-details .film-watch { display:inline-flex; align-items:center; gap:8px; margin-top:14px; height:36px; min-height:36px; padding:0 16px; border:0; border-radius:4px; background:var(--accent); color:var(--accent-foreground); font:600 12px/1 public-sans,Arial,sans-serif; letter-spacing:0.04em; transition:filter .2s ease; }
+.film-preview-details .film-watch { display:inline-flex; align-items:center; gap:8px; margin-top:0; height:36px; min-height:36px; padding:0 16px; border:0; border-radius:4px; background:var(--accent); color:var(--accent-foreground); font:600 12px/1 public-sans,Arial,sans-serif; letter-spacing:0.04em; transition:filter .2s ease; }
 .film-preview-details .film-watch:hover { background:var(--accent); color:var(--accent-foreground); filter:brightness(1.12); }
 .film-preview-details .film-watch svg { width:14px; height:14px; }
 

@@ -1,10 +1,9 @@
 import { useEffect, useState } from 'react';
 import { createFileRoute, Link } from '@tanstack/react-router';
-import { ArrowUpRight, Info, Play } from 'lucide-react';
+import { ArrowUpRight, Play } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { films, upcoming, pageMeta, profileUrl } from '@/components/portfolio/data';
-import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
 import { HeroSlide, type HeroSlideItem } from '@/components/portfolio/HeroSlide';
 import { filmArt } from '@/components/portfolio/filmArt';
 import '@/styles/films.css';
@@ -94,7 +93,7 @@ function Projects() {
           </div>
         </div>
 
-        <TooltipProvider delayDuration={200}><div className="film-grid">
+        <div className="film-grid">
           {visible.map((e, i) => (
             <article key={e.title} className={i >= lastRowStart ? 'film-item is-last-row' : 'film-item'}>
               <div className="film-preview">
@@ -103,19 +102,18 @@ function Projects() {
               </Button>
               <div className="film-preview-details">
                 <div className="film-preview-meta"><span>{e.category} · {e.year === 'SOON' ? 'Upcoming' : e.year}</span>
-                  <Tooltip><TooltipTrigger asChild><Button variant="ghost" className="film-info" aria-label={`Details for ${e.title}`} onClick={() => setActive(e)}><Info /></Button></TooltipTrigger><TooltipContent>Film details</TooltipContent></Tooltip>
+                  <Button className="film-watch" onClick={() => setActive(e)} aria-label={`Watch ${e.title}`}>
+                    <Play aria-hidden="true" /> WATCH
+                  </Button>
                 </div>
                 <p>{e.description}</p>
-                <Button className="film-watch" onClick={() => setActive(e)} aria-label={`Watch ${e.title}`}>
-                  <Play aria-hidden="true" /> WATCH
-                </Button>
               </div>
               </div>
               <h3>{e.title}</h3>
               <p>{e.meta}</p>
             </article>
           ))}
-        </div></TooltipProvider>
+        </div>
       </section>
 
       <Dialog open={active !== null} onOpenChange={o => { if (!o) setActive(null); }}>
