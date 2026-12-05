@@ -144,7 +144,10 @@
 .films-page .hero-slide-copy { width:50%; padding-right:28px; }
 .films-page .hero-slide .hero-slide-btn { height:40px; min-height:40px; padding:8px 12px; font-size:12px; }
 .films-page .hero-slide .hero-slide-btn svg { width:15px; height:15px; }
-.films-page .film-collection { max-width:1168px; margin-inline:auto; }
+.films-page .film-collection { width:100%; max-width:none; margin-inline:0; padding-inline:0; }
+.films-page .film-collection .section-top { padding-inline:clamp(24px,4vw,64px); }
+.films-page .film-item:hover .film-preview,
+.films-page .film-item:focus-within .film-preview { transform:none; }
 .films-page .film-grid { gap:26px 16px; }
 .films-page .film-poster { aspect-ratio:16/9; padding:0; }
 .films-page .film-poster .film-poster-img { object-fit:contain; opacity:1; filter:none; transform:none; transition:none; }
@@ -166,6 +169,5 @@
   .films-page .hero-slide .hero-slide-title { font-size:28px; }
   .films-page .hero-slide .hero-slide-text { font-size:15px; }
   .films-page .hero-slide .hero-slide-btn { font-size:11px; padding:8px; }
-  .films-page .film-collection { max-width:540px; }
   .films-page .film-grid { gap:20px 12px; }
 }
