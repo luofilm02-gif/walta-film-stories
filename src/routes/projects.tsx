@@ -1,6 +1,6 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { createFileRoute, Link } from '@tanstack/react-router';
-import { ArrowUpRight, Info } from 'lucide-react';
+import { ArrowUpRight, Info, Play } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { films, upcoming, pageMeta, profileUrl } from '@/components/portfolio/data';
@@ -65,7 +65,18 @@ const categories = ['All', 'Documentary', 'Fiction', 'Upcoming'] as const;
 function Projects() {
   const [filter, setFilter] = useState<(typeof categories)[number]>('All');
   const [active, setActive] = useState<Entry | null>(null);
+  const [columns, setColumns] = useState(4);
   const visible = entries.filter(e => filter === 'All' || e.category === filter);
+
+  useEffect(() => {
+    const measure = () => setColumns(window.innerWidth <= 700 ? 2 : 4);
+    measure();
+    window.addEventListener('resize', measure);
+    return () => window.removeEventListener('resize', measure);
+  }, []);
+
+  const remainder = visible.length % columns;
+  const lastRowStart = Math.max(0, visible.length - (remainder === 0 ? columns : remainder));
 
   return (
     <main className="films-page">
@@ -84,8 +95,8 @@ function Projects() {
         </div>
 
         <TooltipProvider delayDuration={200}><div className="film-grid">
-          {visible.map(e => (
-            <article key={e.title} className="film-item">
+          {visible.map((e, i) => (
+            <article key={e.title} className={i >= lastRowStart ? 'film-item is-last-row' : 'film-item'}>
               <div className="film-preview">
               <Button className={`film-poster poster-${e.tone}`} aria-label={`View ${e.title}`} onClick={() => setActive(e)}>
                 <img className="film-poster-img" src={filmArt[e.tone]} alt="" loading="lazy" />
@@ -95,6 +106,9 @@ function Projects() {
                   <Tooltip><TooltipTrigger asChild><Button variant="ghost" className="film-info" aria-label={`Details for ${e.title}`} onClick={() => setActive(e)}><Info /></Button></TooltipTrigger><TooltipContent>Film details</TooltipContent></Tooltip>
                 </div>
                 <p>{e.description}</p>
+                <Button className="film-watch" onClick={() => setActive(e)} aria-label={`Watch ${e.title}`}>
+                  <Play aria-hidden="true" /> WATCH
+                </Button>
               </div>
               </div>
               <h3>{e.title}</h3>
