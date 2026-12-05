@@ -13,12 +13,12 @@ export function GalleryPage() {
   const filtered = photos.filter(p => category === 'All' || p.category === category);
   const active = index === null ? undefined : filtered[index];
   const step = (d: number) => { if (index !== null) setIndex((index + d + filtered.length) % filtered.length); };
-  const cover = photos[0];
+  const cover = photos.find(p => p.feature) ?? photos[0];
 
   return (
     <main className="gx">
       <section className="gx-hero" aria-labelledby="gallery-title">
-        <img src={cover.src} alt="" fetchPriority="high" />
+        {cover && <img src={cover.src} alt="" fetchPriority="high" />}
         <div className="gx-hero-copy">
           <p className="gx-eyebrow">Through the lens</p>
           <h1 id="gallery-title">GALLERY</h1>
@@ -41,7 +41,7 @@ export function GalleryPage() {
 
         <div className="gx-grid">
           {filtered.map((p, i) => (
-            <Button key={p.src} variant="ghost" className={`gx-tile${i % 5 === 0 ? ' is-wide' : ''}`} onClick={() => setIndex(i)} aria-label={`View ${p.title}`}>
+            <Button key={p.src} variant="ghost" className={`gx-tile${p.wide ? ' is-wide' : ''}`} onClick={() => setIndex(i)} aria-label={`View ${p.title}`}>
               <img src={p.src} alt={p.title} loading="lazy" />
               <span className="gx-caption"><small>{p.category.toUpperCase()}</small><b>{p.title}</b></span>
             </Button>

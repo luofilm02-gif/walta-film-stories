@@ -17,20 +17,21 @@ export const upcoming = [
  {title:'Zona & Neda',type:'Short fiction · In development',description:'A pregnant woman and her police officer husband enter a surreal town of lost souls, where mystical trials will determine whether they can return home before their child is born.'},
  {title:'Disco of the Dead',type:'Upcoming project · Release to be announced',description:'A new film in Walta’s developing slate. Further release and screening details are still to be confirmed.'},
 ] as const;
-export const photos = [
- {src:'/site-assets/64015737089cc845.avif',title:'Soldiers ready for action',category:'Film stills'},
- {src:'/site-assets/272ef6058f65cfbf.avif',title:'Mr. Kintu dragged from his home',category:'Film stills'},
+export type GalleryPhoto = { src: string; title: string; category: 'Film stills' | 'Behind the scenes' | 'Press'; wide?: boolean; feature?: boolean };
+export const photos: GalleryPhoto[] = [
+ {src:'/site-assets/64015737089cc845.avif',title:'Soldiers ready for action',category:'Film stills',wide:true},
+ {src:'/site-assets/f38b6b6198c90827.avif',title:'Mr. Kintu dragged from his home',category:'Film stills'},
  {src:'/site-assets/2f966dea3ca7484b.avif',title:'Last night for the Kintus',category:'Film stills'},
- {src:'/site-assets/36156672255b1322.avif',title:'At the U.S. Immigration Office',category:'Film stills'},
- {src:'/site-assets/6889eb6819bd6be8.avif',title:'Hassan Mageye at work',category:'Behind the scenes'},
+ {src:'/site-assets/36156672255b1322.avif',title:'At the U.S. Immigration Office',category:'Film stills',wide:true},
+ {src:'/site-assets/02048c5e978e4029.avif',title:'Interview with KTVU',category:'Press'},
  {src:'/site-assets/a8e18a0a92b3266d.avif',title:'Filming in Santa Rosa',category:'Behind the scenes'},
  {src:'/site-assets/e316e32c0f62a984.avif',title:'Preparing the ICE scene',category:'Behind the scenes'},
  {src:'/site-assets/f57f9e908fedd6f7.avif',title:'On location in Petaluma',category:'Behind the scenes'},
- {src:'/site-assets/ec428775b19be166.png',title:'A conversation with Bay Area news',category:'Press'},
+ {src:'/site-assets/ec428775b19be166.png',title:'A conversation with Bay Area news',category:'Press',wide:true},
  {src:'/site-assets/3d2bb02030ad4b1e.png',title:'Planning the dance scene',category:'Behind the scenes'},
- {src:'/site-assets/53f2fac9b05addd1.jpg',title:'Naomi and Harriet',category:'Film stills'},
+ {src:'/site-assets/53f2fac9b05addd1.jpg',title:'Naomi and Harriet',category:'Film stills',feature:true},
  {src:'/site-assets/c9292980e9577b5b.png',title:'Sound on set',category:'Behind the scenes'},
-] as const;
+];
 export function pageMeta(title:string, description:string) {
  return {meta:[{title:`${title} — Walta Gabriel Busulwa`},{name:'description',content:description},{property:'og:title',content:`${title} — Walta Gabriel Busulwa`},{property:'og:description',content:description},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]};
 }
