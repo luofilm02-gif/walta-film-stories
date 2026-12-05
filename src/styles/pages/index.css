@@ -8200,3 +8200,14 @@ ul.font_100,ol.font_100{color:#080808;font-variant:normal;letter-spacing:normal;
   text-align: left !important;
   text-transform: none !important;
 }
+
+/* Home hero: name on one line, uppercase, companies beneath */
+.hero-name {
+  container-type: inline-size;
+}
+.hero-name :is(h2) {
+  text-transform: uppercase;
+  white-space: nowrap;
+  font-size: min(5.4cqw, 3rem);
+  letter-spacing: 0.012em !important;
+}

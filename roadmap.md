@@ -33,3 +33,4 @@
 
 - [x] Remove the JOIN THE RESISTANCE / film-updates sign-up section and its form; dead link handlers and styles cleaned up.
 - [x] Match the shared social/contact footer to Home's version of that section (Bio page, all pages).
+- [x] Home hero: name on one line in caps with the Waltadocs companies directly beneath; verified one-line fit at 1920, 1440, 1024, 768, 390 and 320px.
