@@ -59,3 +59,70 @@
 @media(prefers-reduced-motion:reduce) { .films-page *, .film-preview-details { animation:none!important; transition:none!important; } .films-page .hero-slide-media img { transform:none!important; } }/* The artwork image is now the poster's first child, so place the genre badge by type */
 .films-page .film-poster small:first-of-type { position:absolute; top:10px; right:10px; left:auto; margin:0; background:var(--foreground); color:var(--background); padding:3px 7px; border-radius:3px; font-size:10px; font-weight:700; opacity:1; }
 @media(max-width:700px){ .films-page .film-poster small:first-of-type { font-size:8px; top:6px; right:6px; } }
+
+/* Home-matched compact banner and reference-style portrait catalogue. */
+.films-page .hero-slide-stage { height:480px; }
+.films-page .hero-slide-item { align-items:center; }
+.films-page .hero-slide-media { left:32%; }
+.films-page .hero-slide-media img { object-position:center; }
+.films-page .hero-slide-item::after { background:var(--film-hero-overlay); }
+.films-page .hero-slide-copy { width:56%; max-width:740px; padding:68px 0 66px clamp(24px,4vw,64px); }
+.films-page .hero-slide .hero-slide-title { font-size:44px; line-height:1.12; margin-bottom:16px; }
+.films-page .hero-slide .hero-slide-kicker { font-size:14px; margin-bottom:12px; }
+.films-page .hero-slide .hero-slide-text { font-size:17px; line-height:1.6; max-width:550px; margin-bottom:22px; }
+.films-page .hero-slide-actions { flex-wrap:nowrap; gap:12px; }
+.films-page .hero-slide .hero-slide-btn { height:54px; min-height:54px; padding:10px 18px; font-size:14px; border-radius:5px; background:var(--accent); color:var(--accent-foreground); border:0; white-space:normal; text-align:center; }
+.films-page .hero-slide .hero-slide-btn-ghost { background:var(--accent); color:var(--accent-foreground); }
+.films-page .hero-slide-controls { bottom:14px; }
+.films-page .hero-slide-arrow { width:36px; height:36px; }
+.films-page .hero-slide-dot.is-active { background:var(--accent); }
+.films-masthead { top:20px; left:clamp(24px,4vw,64px); }
+.films-page .films-masthead h1 { font-size:13px; }
+.film-collection { padding:36px clamp(24px,4vw,64px) 0; }
+.films-page .section-top { flex-direction:column; align-items:flex-start; gap:22px; margin-bottom:28px; }
+.films-page .section-top h2 { font-size:28px; }
+.films-page .filter-tabs { gap:22px; flex-wrap:wrap; }
+.films-page .filter-tab { position:relative; padding:0 0 12px; height:36px; border-radius:0; font-size:14px; background:transparent; color:var(--foreground); }
+.films-page .filter-tab[aria-pressed=true] { background:transparent; color:var(--accent); box-shadow:inset 0 -3px var(--accent); }
+.films-page .filter-tab:hover { background:transparent; color:var(--accent); }
+.films-page .film-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:32px 20px; }
+.films-page .film-poster { aspect-ratio:2/3; border:0; border-radius:4px; padding:20px; }
+.films-page .film-poster::before { background:var(--film-poster-overlay); }
+.films-page .film-poster strong { font-size:24px; }
+.films-page .film-poster small:last-child { display:block; margin-top:8px; }
+.films-page .film-preview { border-radius:4px; }
+.films-page .film-item>h3 { font-size:16px; font-weight:400; }
+.film-preview-details { border-radius:0 0 4px 4px; }
+@media(max-width:1100px) {
+  .films-page .hero-slide-stage { height:460px; }
+  .films-page .hero-slide-copy { width:62%; }
+  .films-page .hero-slide .hero-slide-title { font-size:36px; }
+  .films-page .hero-slide .hero-slide-text { font-size:16px; }
+  .films-page .hero-slide .hero-slide-btn { font-size:12px; padding-inline:14px; }
+  .films-page .film-poster strong { font-size:20px; }
+}
+@media(max-width:700px) {
+  .films-page .hero-slide-stage { height:520px; }
+  .films-page .hero-slide-item { align-items:flex-end; }
+  .films-page .hero-slide-media { left:0; }
+  .films-page .hero-slide-media img { object-position:center 35%; }
+  .films-page .hero-slide-item::after { background:var(--film-hero-mobile-overlay); }
+  .films-page .hero-slide-copy { width:100%; max-width:none; padding:70px 24px; }
+  .films-page .hero-slide .hero-slide-title { font-size:32px; }
+  .films-page .hero-slide .hero-slide-text { font-size:16px; }
+  .films-page .hero-slide-actions { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .films-page .hero-slide .hero-slide-btn { width:100%; min-width:0; font-size:11px; padding:8px; }
+  .films-page .hero-slide-controls { bottom:16px; }
+  .films-page .film-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px 14px; }
+  .films-page .film-poster { aspect-ratio:2/3; padding:12px; }
+  .films-page .film-poster strong { font-size:16px; }
+  .films-page .film-poster small:last-child { font-size:9px; }
+  .films-page .section-top h2 { font-size:24px; }
+  .films-page .filter-tabs { gap:18px; overflow:visible; }
+  .films-page .filter-tab { font-size:12px; }
+}
+@media(max-width:380px) {
+  .films-page .hero-slide .hero-slide-title { font-size:28px; }
+  .films-page .hero-slide .hero-slide-text { font-size:15px; }
+  .films-page .film-poster strong { font-size:14px; }
+}

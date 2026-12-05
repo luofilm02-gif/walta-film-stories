@@ -10,7 +10,7 @@ import { filmArt } from '@/components/portfolio/filmArt';
 import '@/styles/films.css';
 
 export const Route = createFileRoute('/projects')({
-  head: () => pageMeta('Films & Projects', 'Discover Walta Gabriel Busulwa’s upcoming films and browse his documentary and fiction filmography.'),
+  head: () => ({ meta: [...pageMeta('Films & Projects', 'Discover Walta Gabriel Busulwa’s upcoming films and browse his documentary and fiction filmography.').meta, ...(filmArt['taxi'] ? [{ property: 'og:image', content: filmArt['taxi'] }, { name: 'twitter:image', content: filmArt['taxi'] }] : [])] }),
   component: Projects,
 });
 
@@ -73,7 +73,7 @@ function Projects() {
 
       <section className="film-collection" aria-labelledby="film-collection-title">
         <div className="section-top">
-          <h2 id="film-collection-title">The film collection</h2>
+          <h2 id="film-collection-title">Explore our movies</h2>
           <div className="filter-tabs" aria-label="Film categories">
             {categories.map(c => (
               <Button key={c} variant="ghost" className="filter-tab" aria-pressed={filter === c} onClick={() => setFilter(c)}>

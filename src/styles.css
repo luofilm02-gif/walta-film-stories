@@ -75,6 +75,9 @@
 
 :root {
   --radius: 0.625rem;
+  --film-hero-overlay: linear-gradient(90deg,var(--background) 4%,color-mix(in oklab,var(--background) 94%,transparent) 28%,color-mix(in oklab,var(--background) 35%,transparent) 62%,transparent 85%);
+  --film-hero-mobile-overlay: linear-gradient(0deg,var(--background),color-mix(in oklab,var(--background) 88%,transparent) 50%,transparent);
+  --film-poster-overlay: linear-gradient(0deg,color-mix(in oklab,var(--background) 92%,transparent),transparent 55%);
   --resume-holder: oklch(0.190106 0.050054 267.622);
   --site-header-bg: #0a122a;
   --background: oklch(1 0 0);

@@ -39,5 +39,6 @@ use the editor.
 - Keep secondary-page navigation and footer in the root shell, using the Home-matched header; the imported Home retains its captured shell for fidelity.
 - Keep verified profile and filmography data shared across the about, projects and contact pages (the résumé page was removed; /resume redirects Home) to prevent conflicting credits.
 - Scope streaming-catalogue styles to the Projects page; keep previews in the existing film grid and use shared film records so visual effects do not alter other pages or invent viewing access.
+- Keep Updates image-led news styles scoped to its page and reuse the film artwork map, so news and movie imagery stay consistent without affecting Home.
 - Contact and event enquiries compose email drafts through the official public email address; never show them as delivered or bookings as confirmed.
 - Preserve the legacy captured gallery markup in its route while rendering the curated gallery from shared photo records, keeping the existing URL working.
