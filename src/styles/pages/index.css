@@ -8225,6 +8225,9 @@ ul.font_100,ol.font_100{color:#080808;font-variant:normal;letter-spacing:normal;
 /* Home hero: WaltaDocs bio copy under the name and company lines.
    Body size follows the Works section copy; on wide screens the block
    stretches down to the bottom of the portrait beside it. */
+#main_MF .hero-bio {
+  margin-bottom: 32px !important;
+}
 .hero-bio :is(p) {
   margin: 0 0 0.85em 0 !important;
   font-size: clamp(1rem, 1.35vw, 1.05rem) !important;
