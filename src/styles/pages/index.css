@@ -8221,3 +8221,15 @@ ul.font_100,ol.font_100{color:#080808;font-variant:normal;letter-spacing:normal;
   font-size: min(5.4cqw, 3rem);
   letter-spacing: 0.012em !important;
 }
+
+/* Home hero: WaltaDocs bio copy under the name and company lines */
+.hero-bio :is(p) {
+  margin: 0 0 0.75em 0 !important;
+  font-size: clamp(0.86rem, 1.35vw, 1.05rem) !important;
+  line-height: 1.6 !important;
+  letter-spacing: 0.006em !important;
+  text-align: left !important;
+}
+.hero-bio :is(p:last-child) {
+  margin-bottom: 0 !important;
+}

@@ -373,9 +373,15 @@ function DesktopPage() {
                                   </h2>
                                 </div>
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt1/comp-mrxye5px/comp-mrxygb1r">
-                                  <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxygb1r _wrichtext_aqg9v_1 wrichtext" id="comp-mrxygb1r" data-interact-enter="done">
+                                  <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxygb1r _wrichtext_aqg9v_1 wrichtext hero-bio" id="comp-mrxygb1r" data-interact-enter="done">
                                     <p>
-                                      <span>A high-stakes political thriller that confronts systemic corruption and the struggle for African social justice. This film is a cinematic exploration of the silence that enables injustice, challenging viewers to question the structures that govern our world and the courage required to break them.</span>
+                                      <span>WaltaDocs is a film and documentary production company working between Kampala and Toronto, crafting narrative films and documentaries that bridge East African roots with global perspectives &mdash; built on authentic storytelling, high artistic standards and international collaboration.</span>
+                                    </p>
+                                    <p>
+                                      <span>Founded by Ugandan-Canadian director, writer and producer Walta Gabriel Busulwa, whose work explores identity, memory and resilience across cultures, from Akello (2017) and Bibi Mtoto (2019) to Masaka to Toronto (2024) and Last Taxi to Kawempe (2026).</span>
+                                    </p>
+                                    <p>
+                                      <span>We believe cinema can challenge assumptions, preserve culture and spark meaningful conversation.</span>
                                     </p>
                                   </div>
                                 </div>
@@ -1222,9 +1228,15 @@ function MobilePage() {
                                   </h2>
                                 </div>
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt1/comp-mrxye5px/comp-mrxygb1r">
-                                  <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxygb1r _wrichtext_aqg9v_1 wrichtext" id="comp-mrxygb1r" data-interact-enter="done">
+                                  <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxygb1r _wrichtext_aqg9v_1 wrichtext hero-bio" id="comp-mrxygb1r" data-interact-enter="done">
                                     <p>
-                                      <span>A high-stakes political thriller that confronts systemic corruption and the struggle for African social justice. This film is a cinematic exploration of the silence that enables injustice, challenging viewers to question the structures that govern our world and the courage required to break them.</span>
+                                      <span>WaltaDocs is a film and documentary production company working between Kampala and Toronto, crafting narrative films and documentaries that bridge East African roots with global perspectives &mdash; built on authentic storytelling, high artistic standards and international collaboration.</span>
+                                    </p>
+                                    <p>
+                                      <span>Founded by Ugandan-Canadian director, writer and producer Walta Gabriel Busulwa, whose work explores identity, memory and resilience across cultures, from Akello (2017) and Bibi Mtoto (2019) to Masaka to Toronto (2024) and Last Taxi to Kawempe (2026).</span>
+                                    </p>
+                                    <p>
+                                      <span>We believe cinema can challenge assumptions, preserve culture and spark meaningful conversation.</span>
                                     </p>
                                   </div>
                                 </div>
