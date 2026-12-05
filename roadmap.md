@@ -1,5 +1,5 @@
 # Current page redesign
-- [x] Restyle Projects from the Prime Video reference: full-width cinematic slideshow, two-row film grid, expanding previews and device checks; official film posters await upload.
+- [x] Restyle Projects from the Prime Video reference: full-width cinematic slideshow, two-row film grid, expanding previews and device checks; illustrative artwork in place; official posters welcome.
 - [x] Make Bio fit phone, tablet and desktop and use Home-matched square buttons.
 - [ ] Match all secondary pages to Home, with résumé, films, gallery, events/booking and contact; verify desktop and phone.
 

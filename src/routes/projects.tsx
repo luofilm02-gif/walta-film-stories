@@ -6,6 +6,7 @@ import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/compone
 import { films, upcoming, pageMeta, profileUrl } from '@/components/portfolio/data';
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
 import { HeroSlide, type HeroSlideItem } from '@/components/portfolio/HeroSlide';
+import { filmArt } from '@/components/portfolio/filmArt';
 import '@/styles/films.css';
 
 export const Route = createFileRoute('/projects')({
@@ -87,6 +88,7 @@ function Projects() {
             <article key={e.title} className="film-item">
               <div className="film-preview">
               <Button className={`film-poster poster-${e.tone}`} aria-label={`View ${e.title}`} onClick={() => setActive(e)}>
+                <img className="film-poster-img" src={filmArt[e.tone]} alt="" loading="lazy" />
                 <small>{e.label}</small>
                 <strong>{e.title.toUpperCase()}</strong>
                 <small>{e.category === 'Upcoming' ? 'IN DEVELOPMENT' : e.year}</small>
@@ -107,7 +109,7 @@ function Projects() {
 
       <Dialog open={active !== null} onOpenChange={o => { if (!o) setActive(null); }}>
         <DialogContent className="dialog-panel">
-          <div className={`film-dialog-art poster-${active?.tone ?? 'taxi'}`} aria-hidden="true">{active?.title}</div>
+          <div className="film-dialog-art" aria-hidden="true"><img src={filmArt[active?.tone ?? 'taxi']} alt="" /></div>
           <DialogTitle>{active?.title}</DialogTitle>
           <DialogDescription>{active?.meta}</DialogDescription>
           <p>{active?.description}</p>

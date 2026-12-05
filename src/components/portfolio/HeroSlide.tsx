@@ -3,6 +3,7 @@ import { Link } from '@tanstack/react-router';
 import { ArrowUpRight, ChevronLeft, ChevronRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import background from '@/assets/hero-background.jpg.asset.json';
+import { filmArt } from './filmArt';
 
 export type HeroSlideItem = {
   title: string;
@@ -60,7 +61,7 @@ export function HeroSlide({ slides, onOpen, heading }: { slides: HeroSlideItem[]
             inert={i !== index}
           >
             <div className="hero-slide-media" aria-hidden="true">
-              <img src={background.url} alt="" loading={i === 0 ? 'eager' : 'lazy'} />
+              <img src={filmArt[slide.tone] ?? background.url} alt="" loading={i === 0 ? 'eager' : 'lazy'} />
             </div>
             <div className="hero-slide-copy">
               <p className="portfolio-eyebrow hero-slide-kicker">{slide.kicker}</p>
