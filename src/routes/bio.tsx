@@ -30,7 +30,7 @@ const selectedWork = [
 export const Route = createFileRoute("/bio")({
   head: () => ({
     meta: [
-      { title: "Walta Gabriel Busulwa — Ugandan-Canadian Filmmaker" },
+      { title: "About — Walta Gabriel Busulwa" },
       { name: "description", content: "The biography and selected work of Walta Gabriel Busulwa, an award-winning Ugandan-Canadian filmmaker working across documentary and fiction." },
       { property: "og:title", content: "Walta Gabriel Busulwa — Filmmaker" },
       { property: "og:description", content: "Stories rooted in Africa, reaching across the world. Meet Ugandan-Canadian filmmaker Walta Gabriel Busulwa." },

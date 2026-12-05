@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-const nav = [['HOME','/'],['BIO','/bio'],['RESUME','/resume'],['PROJECTS','/projects'],['EVENTS','/events'],['GALLERY','/blank-2'],['CONTACT','/contact']] as const;
+const nav = [['HOME','/'],['ABOUT','/bio'],['PROJECTS','/projects'],['UPDATES','/events'],['GALLERY','/blank-2'],['CONTACT','/contact']] as const;
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
   return <header className="bio-header" onKeyDown={e => { if(e.key === 'Escape') setOpen(false); }}>
