@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 
 const NAV = [
-  ["HOME", "/"], ["ABOUT", "/bio"], ["PROJECTS", "/projects"],
-  ["UPDATES", "/events"], ["GALLERY", "/blank-2"], ["CONTACT", "/contact"],
+  ["HOME", "/"], ["ABOUT", "/about"], ["PROJECTS", "/projects"],
+  ["UPDATES", "/updates"], ["GALLERY", "/gallery"], ["CONTACT", "/contact"],
 ] as const;
 
 export type PageSection = { heading: string; body: ReactNode };
