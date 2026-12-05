@@ -10,6 +10,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/index.css?raw";
 import heroPortrait from "../assets/hero-portrait-cutout.png.asset.json";
 import heroBackground from "../assets/hero-background.jpg.asset.json";
+import heroSidePortrait from "../assets/hassan-docvillage-portrait.jpg.asset.json";
 import { recolorCapturedCSS } from "../styles/recolor";
 export const Route = createFileRoute("/")({
   loader: () => ({ importedPhoneProfile: importedRequestPhone() }),
@@ -351,7 +352,7 @@ function DesktopPage() {
                                         <div className="_imageLayer_jjeep_20" data-motion-part="BG_MEDIA comp-mry145ca">
                                           <div data-ce="wow-image" className="_wowImage_jjeep_30" id="img-comp-mry145ca">
                                             <picture>
-<img style={{ width: "100%", objectFit: "cover" }} alt="An unwelcome visitor." fetchPriority="high" src="/site-assets/f38b6b6198c90827.avif" />
+<img style={{ width: "100%", objectFit: "cover" }} alt="Hassan Mageye beside a Doc Village banner." fetchPriority="high" src={heroSidePortrait.url} />
 </picture>
                                           </div>
                                         </div>
@@ -1200,7 +1201,7 @@ function MobilePage() {
                                         <div className="_imageLayer_1vtez_20" data-motion-part="BG_MEDIA comp-mry145ca">
                                           <div data-ce="wow-image" className="_wowImage_1vtez_30" id="img-comp-mry145ca">
                                             <picture>
-<img style={{ width: "100%", objectFit: "cover" }} alt="An unwelcome visitor." fetchPriority="high" src="/site-assets/f38b6b6198c90827.avif" />
+<img style={{ width: "100%", objectFit: "cover" }} alt="Hassan Mageye beside a Doc Village banner." fetchPriority="high" src={heroSidePortrait.url} />
 </picture>
                                           </div>
                                         </div>
