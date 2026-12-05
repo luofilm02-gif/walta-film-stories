@@ -8190,3 +8190,13 @@ ul.font_100,ol.font_100{color:#080808;font-variant:normal;letter-spacing:normal;
 
 .blockSiteScrolling #SITE_CONTAINER { margin-top: calc(var(--blocked-site-scroll-margin-top) * -1); }
 }
+
+/* Home hero: company credit lines (Waltadocs) */
+.hero-companies :is(h2) {
+  font-size: clamp(0.95rem, 1.9vw, 1.3rem) !important;
+  font-weight: 500 !important;
+  line-height: 1.55 !important;
+  letter-spacing: 0.02em !important;
+  text-align: left !important;
+  text-transform: none !important;
+}

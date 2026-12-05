@@ -363,7 +363,7 @@ function DesktopPage() {
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt1/comp-mrxye5px/comp-mrxygaz5">
                                   <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxygaz5 _wrichtext_aqg9v_1 wrichtext" id="comp-mrxygaz5" data-interact-enter="done">
                                     <h2>
-                                      <span>The Silence We Flee</span>
+                                      <span>Walta Gabriel Busulwa</span>
                                     </h2>
                                   </div>
                                 </div>
@@ -379,9 +379,11 @@ function DesktopPage() {
                                     <div className="_line_1fluj_31 line" />
                                   </div>
                                 </div>
-                                <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-msr6lk22 _wrichtext_aqg9v_1 wrichtext" id="comp-msr6lk22">
+                                <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-msr6lk22 _wrichtext_aqg9v_1 wrichtext hero-companies" id="comp-msr6lk22">
                                   <h2>
-                                    <span>a Mageye Global Works production</span>
+                                    <span>Waltadocs Productions Limited &middot; Uganda</span>
+                                    <br />
+                                    <span>Waltadocs Film Corp. (WaltaDocs Films / waltadocs media) &middot; Canada</span>
                                   </h2>
                                 </div>
                               </div>
@@ -1212,7 +1214,7 @@ function MobilePage() {
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt1/comp-mrxye5px/comp-mrxygaz5">
                                   <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxygaz5 _wrichtext_aqg9v_1 wrichtext" id="comp-mrxygaz5" data-interact-enter="done">
                                     <h2>
-                                      <span>The Silence We Flee</span>
+                                      <span>Walta Gabriel Busulwa</span>
                                     </h2>
                                   </div>
                                 </div>
@@ -1228,9 +1230,11 @@ function MobilePage() {
                                     <div className="_line_1fluj_31 line" />
                                   </div>
                                 </div>
-                                <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-msr6lk22 _wrichtext_aqg9v_1 wrichtext" id="comp-msr6lk22">
+                                <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-msr6lk22 _wrichtext_aqg9v_1 wrichtext hero-companies" id="comp-msr6lk22">
                                   <h2>
-                                    <span>a Mageye Global Works production</span>
+                                    <span>Waltadocs Productions Limited &middot; Uganda</span>
+                                    <br />
+                                    <span>Waltadocs Film Corp. (WaltaDocs Films / waltadocs media) &middot; Canada</span>
                                   </h2>
                                 </div>
                               </div>
