@@ -1,6 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
-import { ArrowUpRight, ChevronLeft, ChevronRight } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import background from '@/assets/hero-background.jpg.asset.json';
 import { filmArt } from './filmArt';
@@ -81,9 +81,6 @@ export function HeroSlide({ slides, onOpen, heading }: { slides: HeroSlideItem[]
       </div>
 
       <div className="hero-slide-controls">
-        <Button variant="ghost" className="hero-slide-arrow" aria-label="Previous film" onClick={() => go(index - 1)}>
-          <ChevronLeft />
-        </Button>
         <div className="hero-slide-dots">
           {slides.map((slide, i) => (
             <Button
@@ -97,18 +94,7 @@ export function HeroSlide({ slides, onOpen, heading }: { slides: HeroSlideItem[]
             />
           ))}
         </div>
-        <Button variant="ghost" className="hero-slide-arrow" aria-label="Next film" onClick={() => go(index + 1)}>
-          <ChevronRight />
-        </Button>
       </div>
-
-      <span className="hero-slide-progress" aria-hidden="true">
-        <i
-          key={index}
-          className={reduced ? 'is-off' : paused ? 'is-paused' : ''}
-          style={{ animationDuration: `${DURATION}ms` }}
-        />
-      </span>
     </section>
   );
 }
