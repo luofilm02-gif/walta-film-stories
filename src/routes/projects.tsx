@@ -89,9 +89,6 @@ function Projects() {
               <div className="film-preview">
               <Button className={`film-poster poster-${e.tone}`} aria-label={`View ${e.title}`} onClick={() => setActive(e)}>
                 <img className="film-poster-img" src={filmArt[e.tone]} alt="" loading="lazy" />
-                <small>{e.label}</small>
-                <strong>{e.title.toUpperCase()}</strong>
-                <small>{e.category === 'Upcoming' ? 'IN DEVELOPMENT' : e.year}</small>
               </Button>
               <div className="film-preview-details">
                 <div className="film-preview-meta"><span>{e.category} · {e.year === 'SOON' ? 'Upcoming' : e.year}</span>

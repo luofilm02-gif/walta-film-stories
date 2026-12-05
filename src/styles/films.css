@@ -126,3 +126,46 @@
   .films-page .hero-slide .hero-slide-text { font-size:15px; }
   .films-page .film-poster strong { font-size:14px; }
 }
+
+/* Keep the full artwork clear and separate from the banner copy. */
+.films-page .hero-slide-item { transition:none; }
+.films-page .hero-slide-item::after,
+.films-page .film-poster::before { display:none; }
+.films-page .hero-slide-media { left:50%; }
+.films-page .hero-slide-media img,
+.films-page .hero-slide-item.is-active .hero-slide-media img {
+  object-fit:contain;
+  object-position:center;
+  opacity:1;
+  filter:none;
+  transform:none;
+  transition:none;
+}
+.films-page .hero-slide-copy { width:50%; padding-right:28px; }
+.films-page .hero-slide .hero-slide-btn { height:40px; min-height:40px; padding:8px 12px; font-size:12px; }
+.films-page .hero-slide .hero-slide-btn svg { width:15px; height:15px; }
+.films-page .film-collection { max-width:1168px; margin-inline:auto; }
+.films-page .film-grid { gap:26px 16px; }
+.films-page .film-poster { aspect-ratio:16/9; padding:0; }
+.films-page .film-poster .film-poster-img { object-fit:contain; opacity:1; filter:none; transform:none; transition:none; }
+.films-page .film-item:hover .film-poster-img { transform:none; }
+.films-page .film-item>h3 { font-size:14px; }
+.films-page .film-item>p { font-size:12px; }
+@media(max-width:1100px) and (min-width:701px) {
+  .films-page .hero-slide .hero-slide-title { font-size:30px; }
+  .films-page .hero-slide .hero-slide-text { font-size:14px; }
+  .films-page .hero-slide-actions { flex-wrap:wrap; }
+}
+@media(max-width:700px) {
+  .films-page .hero-slide-stage { height:auto; min-height:0; }
+  .films-page .hero-slide-item.is-active { position:relative; }
+  .films-page .hero-slide-item { display:flex; flex-direction:column; align-items:stretch; }
+  .films-page .hero-slide-media { position:relative; inset:auto; width:100%; height:260px; margin-top:48px; }
+  .films-page .hero-slide-media img { object-position:center; }
+  .films-page .hero-slide-copy { width:100%; padding:24px 24px 70px; }
+  .films-page .hero-slide .hero-slide-title { font-size:28px; }
+  .films-page .hero-slide .hero-slide-text { font-size:15px; }
+  .films-page .hero-slide .hero-slide-btn { font-size:11px; padding:8px; }
+  .films-page .film-collection { max-width:540px; }
+  .films-page .film-grid { gap:20px 12px; }
+}
