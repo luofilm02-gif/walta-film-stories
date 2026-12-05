@@ -8222,14 +8222,36 @@ ul.font_100,ol.font_100{color:#080808;font-variant:normal;letter-spacing:normal;
   letter-spacing: 0.012em !important;
 }
 
-/* Home hero: WaltaDocs bio copy under the name and company lines */
+/* Home hero: WaltaDocs bio copy under the name and company lines.
+   Body size follows the Works section copy; on wide screens the block
+   stretches down to the bottom of the portrait beside it. */
 .hero-bio :is(p) {
-  margin: 0 0 0.75em 0 !important;
-  font-size: clamp(0.86rem, 1.35vw, 1.05rem) !important;
+  margin: 0 0 0.85em 0 !important;
+  font-size: clamp(1rem, 1.35vw, 1.05rem) !important;
   line-height: 1.6 !important;
   letter-spacing: 0.006em !important;
   text-align: left !important;
 }
 .hero-bio :is(p:last-child) {
   margin-bottom: 0 !important;
+}
+
+@media (min-width: 1024px) {
+  .hero-bio {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 30.6vw !important;
+  }
+  .hero-bio :is(p) {
+    margin: 0 !important;
+    font-size: 1.41vw !important;
+    line-height: 1.5 !important;
+  }
+}
+
+@media (min-width: 1440px) {
+  .hero-bio {
+    min-height: 33.2vw !important;
+  }
 }
