@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "156b6b2b-9d74-44c4-bb05-317dbb12efb8",
-  "project_id": "fc107335-47bb-47b5-bcf9-bdc0e1aba53a",
-  "url": "/__l5e/assets-v1/156b6b2b-9d74-44c4-bb05-317dbb12efb8/toronto-film-art.jpg",
-  "r2_key": "a/v1/fc107335-47bb-47b5-bcf9-bdc0e1aba53a/156b6b2b-9d74-44c4-bb05-317dbb12efb8/toronto-film-art.jpg",
-  "original_filename": "toronto-film-art.jpg",
-  "size": 280168,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-05T10:13:06Z"
+  "created_at": "2026-12-05T10:13:06Z",
+  "original_filename": "toronto-film-art.jpg",
+  "project_id": "3b8de3fa-407f-4401-8b33-b088f7527473",
+  "r2_key": "a/v1/3b8de3fa-407f-4401-8b33-b088f7527473/156b6b2b-9d74-44c4-bb05-317dbb12efb8/toronto-film-art.jpg",
+  "size": 280168,
+  "url": "/__l5e/assets-v1/156b6b2b-9d74-44c4-bb05-317dbb12efb8/toronto-film-art.jpg",
+  "version": 1
 }

@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "d608c4cd-9920-4106-a4a7-3a053859e96c",
-  "project_id": "fc107335-47bb-47b5-bcf9-bdc0e1aba53a",
-  "url": "/__l5e/assets-v1/d608c4cd-9920-4106-a4a7-3a053859e96c/zona-film-art.jpg",
-  "r2_key": "a/v1/fc107335-47bb-47b5-bcf9-bdc0e1aba53a/d608c4cd-9920-4106-a4a7-3a053859e96c/zona-film-art.jpg",
-  "original_filename": "zona-film-art.jpg",
-  "size": 207126,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-05T10:13:06Z"
+  "created_at": "2026-12-05T10:13:06Z",
+  "original_filename": "zona-film-art.jpg",
+  "project_id": "3b8de3fa-407f-4401-8b33-b088f7527473",
+  "r2_key": "a/v1/3b8de3fa-407f-4401-8b33-b088f7527473/d608c4cd-9920-4106-a4a7-3a053859e96c/zona-film-art.jpg",
+  "size": 207126,
+  "url": "/__l5e/assets-v1/d608c4cd-9920-4106-a4a7-3a053859e96c/zona-film-art.jpg",
+  "version": 1
 }
