@@ -369,9 +369,7 @@ function DesktopPage() {
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-msr6lk22 _wrichtext_aqg9v_1 wrichtext hero-companies" id="comp-msr6lk22">
                                   <h2>
-                                    <span>Waltadocs Productions Limited &middot; Uganda</span>
-                                    <br />
-                                    <span>Waltadocs Film Corp. (WaltaDocs Films / waltadocs media) &middot; Canada</span>
+                                    <span>Waltadocs Productions Limited &middot; Uganda / Waltadocs Film Corp. &middot; Canada</span>
                                   </h2>
                                 </div>
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt1/comp-mrxye5px/comp-mrxygb1r">
@@ -1220,9 +1218,7 @@ function MobilePage() {
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-msr6lk22 _wrichtext_aqg9v_1 wrichtext hero-companies" id="comp-msr6lk22">
                                   <h2>
-                                    <span>Waltadocs Productions Limited &middot; Uganda</span>
-                                    <br />
-                                    <span>Waltadocs Film Corp. (WaltaDocs Films / waltadocs media) &middot; Canada</span>
+                                    <span>Waltadocs Productions Limited &middot; Uganda / Waltadocs Film Corp. &middot; Canada</span>
                                   </h2>
                                 </div>
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt1/comp-mrxye5px/comp-mrxygb1r">
