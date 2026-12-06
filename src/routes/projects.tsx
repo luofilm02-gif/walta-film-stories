@@ -9,7 +9,7 @@ import { filmArt } from '@/components/portfolio/filmArt';
 import '@/styles/films.css';
 
 export const Route = createFileRoute('/projects')({
-  head: () => ({ meta: [...pageMeta('Films & Projects', 'Discover Walta Gabriel Busulwa’s upcoming films and browse his documentary and fiction filmography.').meta, ...(filmArt['taxi'] ? [{ property: 'og:image', content: filmArt['taxi'] }, { name: 'twitter:image', content: filmArt['taxi'] }] : [])] }),
+  head: () => pageMeta('Films & Projects', 'Discover Walta Gabriel Busulwa’s upcoming films and browse his documentary and fiction filmography.'),
   component: Projects,
 });
 

@@ -1590,9 +1590,7 @@ function MobilePage() {
                                   <div className="_image3_1vtez_5">
                                     <div className="_imageLayer_1vtez_20" data-motion-part="BG_MEDIA comp-msr330ka">
                                       <div data-ce="wow-image" className="_wowImage_1vtez_30" id="img-comp-msr330ka">
-                                        <picture>
-                                          <img style={{ width: "100%", objectFit: "cover" }} alt="Hassan-KTVU-Interview.jpeg" fetchPriority="high" src="/site-assets/57e474d1a0fa5383.avif" />
-                                        </picture>
+                                        <SideSlideshow />
                                       </div>
                                     </div>
                                   </div>

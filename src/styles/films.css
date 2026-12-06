@@ -191,7 +191,7 @@
 .films-page .hero-slide-item.is-active .hero-slide-media img {
   width:100%;
   height:100%;
-  object-fit:cover;
+  object-fit:contain;
   object-position:center;
   opacity:1;
   filter:none;

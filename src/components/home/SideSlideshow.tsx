@@ -1,15 +1,17 @@
 import { useEffect, useState } from "react";
-import { Play, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import lastTaxi from "@/assets/films/last-taxi-festival.jpg.asset.json";
+import bibiMtoto from "@/assets/films/bibi-mtoto-poster.webp.asset.json";
+import girlNotBride from "@/assets/films/girl-not-bride-poster.jpg.asset.json";
+import masakaToToronto from "@/assets/films/masaka-to-toronto-poster.jpg.asset.json";
 
 const SLIDES = [
-  { src: "/site-assets/02048c5e978e4029.avif", action: "watch" },
-  { src: "/site-assets/c89b1b2bbf1e3e1f.avif", action: "details" },
-  { src: "/site-assets/63da0350eba4bbbb.avif", action: "watch" },
-  { src: "/site-assets/8c227b60645ee437.avif", action: "details" },
-  { src: "/site-assets/0f9cb64c0e36cd6f.avif", action: "watch" },
-  { src: "/site-assets/c2d229faa7843350.avif", action: "details" },
-];
+  { src: lastTaxi.url, title: "Last Taxi to Kawempe", alt: "Last Taxi to Kawempe festival selection image", action: "details" },
+  { src: bibiMtoto.url, title: "BIBI MTOTO", alt: "BIBI MTOTO film poster", action: "details" },
+  { src: girlNotBride.url, title: "Girl Not Bride", alt: "Girl Not Bride film poster", action: "details" },
+  { src: masakaToToronto.url, title: "Masaka to Toronto", alt: "Masaka to Toronto film poster", action: "details" },
+] as const;
 
 export function SideSlideshow() {
   const [i, setI] = useState(0);
@@ -21,28 +23,26 @@ export function SideSlideshow() {
   }, [paused]);
   const activeSlide = SLIDES[i];
   if (!activeSlide) return null;
-  const isWatch = activeSlide.action === "watch";
   return (
-    <div className="side-slideshow" aria-label="Film stills slideshow"
+    <div className="side-slideshow" aria-label="Film poster slideshow"
       onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}
       onFocusCapture={() => setPaused(true)} onBlurCapture={(event) => {
         if (!event.currentTarget.contains(event.relatedTarget)) setPaused(false);
       }}>
       {SLIDES.map((slide, n) => (
-        <img key={slide.src} src={slide.src} alt="" className={n === i ? "is-active" : ""} />
+        <img key={slide.src} src={slide.src} alt={slide.alt} className={n === i ? "is-active" : ""} />
       ))}
       <div className="side-slideshow-action">
         <Button asChild className="side-slide-button">
-          <a href={isWatch ? "https://www.youtube.com/watch?v=Vtz6gk91SzQ" : "/projects"}
-            {...(isWatch ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
-            {isWatch ? <Play aria-hidden="true" /> : <ArrowUpRight aria-hidden="true" />}
-            {isWatch ? "WATCH" : "DETAILS"}
+          <a href="/projects">
+            <ArrowUpRight aria-hidden="true" />
+            {activeSlide.action === "details" ? "DETAILS" : "WATCH"}
           </a>
         </Button>
       </div>
       <div className="side-slideshow-dots">
-        {SLIDES.map((s, n) => (
-          <Button key={s.src} variant="ghost" type="button" aria-label={`Show slide ${n + 1}`} aria-pressed={n === i} className={n === i ? "is-active" : ""} onClick={() => setI(n)} />
+        {SLIDES.map((slide, n) => (
+          <Button key={slide.src} variant="ghost" type="button" aria-label={`Show ${slide.title}`} aria-pressed={n === i} className={n === i ? "is-active" : ""} onClick={() => setI(n)} />
         ))}
       </div>
     </div>
