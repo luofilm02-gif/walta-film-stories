@@ -1,5 +1,9 @@
 # Roadmap
 
+- Convert the uploaded official Akello poster to landscape and use it in Home Works and Projects (done)
+- Use landscape artwork for every Home Works slide, including Girl Not Bride, BIBI MTOTO and Masaka to Toronto (done)
+- Replace Zona & Neda and Disco of the Dead with the user's real landscape uploads in Home Works and Projects (done)
+
 - Add the four supplied press stories to Updates with source links and thumbnails (done)
 - Generate and apply fitting 16:9 landscape artwork to all seven Projects films (done)
 - Add all four uploaded images to Home Works; match Last Taxi, Masaka to Toronto and BIBI MTOTO artwork on Projects and Updates (done)

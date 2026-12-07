@@ -1,24 +1,24 @@
 import { useEffect, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import lastTaxi from "@/assets/films/last-taxi-festival.jpg.asset.json";
+import lastTaxi from "@/assets/films/last-taxi-landscape.jpg.asset.json";
 import kisathamba from "@/assets/films/kisathamba-landscape.jpg.asset.json";
-import bibiMtoto from "@/assets/films/bibi-mtoto-poster.webp.asset.json";
-import girlNotBride from "@/assets/films/girl-not-bride-poster.jpg.asset.json";
-import masakaToToronto from "@/assets/films/masaka-to-toronto-poster.jpg.asset.json";
-import akello from "@/assets/films/akello-landscape.jpg.asset.json";
-import zonaNeda from "@/assets/films/zona-neda-landscape.jpg.asset.json";
-import discoOfTheDead from "@/assets/films/disco-of-the-dead-landscape.jpg.asset.json";
+import bibiMtoto from "@/assets/films/bibi-mtoto-landscape.jpg.asset.json";
+import girlNotBride from "@/assets/films/girl-not-bride-landscape.jpg.asset.json";
+import masakaToToronto from "@/assets/films/masaka-to-toronto-landscape.jpg.asset.json";
+import akello from "@/assets/films/akello-official-landscape.jpg.asset.json";
+import zonaNeda from "@/assets/films/zona-neda-official-landscape.jpg.asset.json";
+import discoOfTheDead from "@/assets/films/disco-of-the-dead-official-landscape.jpg.asset.json";
 
 const SLIDES = [
-  { src: lastTaxi.url, title: "Last Taxi to Kawempe", alt: "Last Taxi to Kawempe festival selection image", action: "details" },
+  { src: lastTaxi.url, title: "Last Taxi to Kawempe", alt: "Last Taxi to Kawempe landscape artwork", action: "details" },
   { src: kisathamba.url, title: "Kisathamba: A Dying Glacier", alt: "Kisathamba: A Dying Glacier landscape artwork", action: "details" },
-  { src: bibiMtoto.url, title: "BIBI MTOTO", alt: "BIBI MTOTO film poster", action: "details" },
-  { src: girlNotBride.url, title: "Girl Not Bride", alt: "Girl Not Bride film poster", action: "details" },
-  { src: masakaToToronto.url, title: "Masaka to Toronto", alt: "Masaka to Toronto film poster", action: "details" },
-  { src: akello.url, title: "Akello", alt: "Akello landscape artwork", action: "details" },
-  { src: zonaNeda.url, title: "Zona & Neda", alt: "Zona & Neda landscape artwork", action: "details" },
-  { src: discoOfTheDead.url, title: "Disco of the Dead", alt: "Disco of the Dead landscape artwork", action: "details" },
+  { src: bibiMtoto.url, title: "BIBI MTOTO", alt: "BIBI MTOTO landscape artwork", action: "details" },
+  { src: girlNotBride.url, title: "Girl Not Bride", alt: "Girl Not Bride landscape artwork", action: "details" },
+  { src: masakaToToronto.url, title: "Masaka to Toronto", alt: "Masaka to Toronto landscape artwork", action: "details" },
+  { src: akello.url, title: "Akello", alt: "Akello official landscape poster", action: "details" },
+  { src: zonaNeda.url, title: "Zona & Neda", alt: "Zona & Neda official landscape artwork", action: "details" },
+  { src: discoOfTheDead.url, title: "Disco of the Dead", alt: "Disco of the Dead official landscape artwork", action: "details" },
 ] as const;
 
 export function SideSlideshow() {
