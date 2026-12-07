@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "531e918a-0ae7-4f26-80aa-5d0be2c053b8",
-  "project_id": "3b8de3fa-407f-4401-8b33-b088f7527473",
-  "url": "/__l5e/assets-v1/531e918a-0ae7-4f26-80aa-5d0be2c053b8/last-taxi-landscape.jpg",
-  "r2_key": "a/v1/3b8de3fa-407f-4401-8b33-b088f7527473/531e918a-0ae7-4f26-80aa-5d0be2c053b8/last-taxi-landscape.jpg",
-  "original_filename": "last-taxi-landscape.jpg",
-  "size": 413020,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-07T15:38:56Z"
+  "created_at": "2026-12-07T15:38:56Z",
+  "original_filename": "last-taxi-landscape.jpg",
+  "project_id": "44e598d4-51ae-4245-a1c6-e02d62c8f634",
+  "r2_key": "a/v1/44e598d4-51ae-4245-a1c6-e02d62c8f634/531e918a-0ae7-4f26-80aa-5d0be2c053b8/last-taxi-landscape.jpg",
+  "size": 413020,
+  "url": "/__l5e/assets-v1/531e918a-0ae7-4f26-80aa-5d0be2c053b8/last-taxi-landscape.jpg",
+  "version": 1
 }
