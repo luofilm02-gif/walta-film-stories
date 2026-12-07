@@ -125,7 +125,10 @@ function Projects() {
           <DialogDescription>{active?.meta}</DialogDescription>
           <p>{active?.description}</p>
           {active?.credit && <p>{active.credit}</p>}
-          <Button asChild className="portfolio-button">
+          {active && <Button asChild className="portfolio-button">
+            <Link to="/films/$slug" params={{ slug: active.tone }}>OPEN FILM PAGE <Play /></Link>
+          </Button>}
+          <Button asChild variant="outline">
             <a href={active?.link} target="_blank" rel="noreferrer">OFFICIAL PROJECT PROFILE <ArrowUpRight /></a>
           </Button>
           <Button asChild variant="outline">

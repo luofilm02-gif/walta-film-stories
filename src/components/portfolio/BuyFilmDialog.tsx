@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from 'react';
+import { useRef, useState, type FormEvent } from 'react';
 import { CreditCard, Smartphone, Wallet, Lock } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
@@ -15,6 +15,9 @@ const METHODS = [
 export function BuyFilmDialog({ film, onClose }: { film: BuyFilm | null; onClose: () => void }) {
   const [method, setMethod] = useState<(typeof METHODS)[number]['id']>('card');
   const [notice, setNotice] = useState('');
+  const last = useRef<BuyFilm | null>(null);
+  if (film) last.current = film;
+  const shown = film ?? last.current;
   const submit = (e: FormEvent) => {
     e.preventDefault();
     setNotice('Online payment is not connected yet — no money has been taken. Please check back soon.');
@@ -23,10 +26,10 @@ export function BuyFilmDialog({ film, onClose }: { film: BuyFilm | null; onClose
     <Dialog open={film !== null} onOpenChange={o => { if (!o) { setNotice(''); onClose(); } }}>
       <DialogContent className="buy-modal">
         <div className="buy-film">
-          <img src={filmArt[film?.tone ?? 'taxi']} alt={`${film?.title ?? ''} poster`} />
-          <DialogTitle>{film?.title}</DialogTitle>
-          <DialogDescription>{film?.meta}</DialogDescription>
-          <p>{film?.description}</p>
+          <img src={filmArt[shown?.tone ?? 'taxi']} alt={`${shown?.title ?? ''} poster`} />
+          <DialogTitle>{shown?.title}</DialogTitle>
+          <DialogDescription>{shown?.meta}</DialogDescription>
+          <p>{shown?.description}</p>
         </div>
         <form className="buy-pay" onSubmit={submit}>
           <h3>PAYMENT METHOD</h3>
