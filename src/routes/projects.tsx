@@ -6,6 +6,7 @@ import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/compone
 import { films, upcoming, pageMeta, profileUrl } from '@/components/portfolio/data';
 import { HeroSlide, type HeroSlideItem } from '@/components/portfolio/HeroSlide';
 import { filmArt } from '@/components/portfolio/filmArt';
+import { BuyFilmDialog } from '@/components/portfolio/BuyFilmDialog';
 import '@/styles/films.css';
 
 export const Route = createFileRoute('/projects')({
@@ -64,6 +65,7 @@ const categories = ['All', 'Documentary', 'Fiction', 'Upcoming'] as const;
 function Projects() {
   const [filter, setFilter] = useState<(typeof categories)[number]>('All');
   const [active, setActive] = useState<Entry | null>(null);
+  const [buying, setBuying] = useState<Entry | null>(null);
   const [columns, setColumns] = useState(4);
   const visible = entries.filter(e => filter === 'All' || e.category === filter);
 
@@ -102,7 +104,7 @@ function Projects() {
               </Button>
               <div className="film-preview-details">
                 <div className="film-preview-meta"><span>{e.category} · {e.year === 'SOON' ? 'Upcoming' : e.year}</span>
-                  <Button className="film-watch" onClick={() => setActive(e)} aria-label={`Watch ${e.title}`}>
+                  <Button className="film-watch" onClick={() => setBuying(e)} aria-label={`Watch ${e.title}`}>
                     <Play aria-hidden="true" /> WATCH
                   </Button>
                 </div>
@@ -131,6 +133,7 @@ function Projects() {
           </Button>
         </DialogContent>
       </Dialog>
+      <BuyFilmDialog film={buying} onClose={() => setBuying(null)} />
     </main>
   );
 }
