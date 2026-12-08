@@ -42,3 +42,4 @@ use the editor.
 - Keep Updates image-led news styles scoped to its page and reuse the film artwork map, so news and movie imagery stay consistent without affecting Home.
 - Contact and event enquiries compose email drafts through the official public email address; never show them as delivered or bookings as confirmed.
 - Preserve the legacy captured gallery markup in its route while rendering the curated gallery from shared photo records, keeping the existing URL working.
+- Keep Home Vision copy in one shared component for both captured device layouts, so profile facts cannot diverge.

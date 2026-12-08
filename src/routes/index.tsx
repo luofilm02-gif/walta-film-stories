@@ -3,6 +3,8 @@ import { SideSlideshow } from "@/components/home/SideSlideshow";
 import { WorksCopy } from "@/components/home/WorksCopy";
 import { AwardsSection } from "@/components/home/AwardsSection";
 import { HomeUpdates } from "@/components/home/HomeUpdates";
+import { VisionCopy } from "@/components/home/VisionCopy";
+import visionPortrait from "@/assets/walta-vision-portrait.jpg.asset.json";
 import importedRepairsCSS from "../styles/import-repairs.css?raw";
 import { createIsomorphicFn } from "@tanstack/react-start";
 import { getRequestHeader, getResponseHeader, setResponseHeader } from "@tanstack/react-start/server";
@@ -760,38 +762,13 @@ function DesktopPage() {
                                 </div>
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt2/comp-mrxye5qe/comp-mrxygklf">
                                   <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxygklf _wrichtext_aqg9v_1 wrichtext" id="comp-mrxygklf" data-interact-enter="done">
-                                    <p>
-                                      <span>Written and Directed by Hassan Mageye, an award-winning Ugandan filmmaker, <span style={{ textDecoration: "underline" }}><a href="https://www.imdb.com/title/tt40531513/" rel="noreferrer noopener" target="_blank"><span style={{ fontStyle: "italic" }}>The Silence We Flee</span></a></span> is a high-stakes political thriller taking the viewer from Africa to California, following the story of Naomi, a young woman thrust into challenging systemic corruption as her father's last request. Naomi's story reminds each of us that while we may not be strong enough to thwart oppression alone, with courage and motivation, we can find the allies we need to defend justice, and our efforts make a difference.</span>
-                                    </p>
-                                    <p>
-                                      <span>
-                                        <span>​</span>
-                                      </span>
-                                    </p>
-                                    <p>
-                                      <span>Mageye Global Works seeks strategic partners who share our commitment to social justice and the power of cinematic narrative. Your investment will support the production of a feature film that reveals truths, underscores the current threats to justice and human rights, and asks for accountability. </span>
-                                    </p>
+                                    <VisionCopy />
                                   </div>
                                 </div>
-                                <div className={"_root_1w52m_1 _minHeightFix_1w52m_5 \x63ontainer builder-root builder-root comp-mry196sf"} id="comp-mry196sf">
-                                  <div className={"\x63ontainer _internalContainerRoot_1xyyz_1 builder-root builder-root comp-mry196sm comp-mry196sm-container"} id="comp-mry196sm">
-                                    <div className="_backgroundLayer_1xyyz_25" data-testid="internal-container-background-layer">
-                                      <div className="builder-root builder-root comp-mry196so _background_x7ip3_1 _mask_x7ip3_35 background" id="comp-mry196so" />
-                                    </div>
-                                    <div className="_root_jjeep_1 builder-root builder-root comp-mry18hpw image" style={{ "--original-aspect-ratio": "1.7777777777777777" } as CSSProperties} id="comp-mry18hpw">
-                                      <a className="_linkLayer_jjeep_46" href="https://www.imdb.com/name/nm8849868/" rel="noreferrer noopener" target="_blank">
-                                        <div className="_image3_jjeep_5">
-                                          <div className="_imageLayer_jjeep_20" data-motion-part="BG_MEDIA comp-mry18hpw">
-                                            <div data-ce="wow-image" className="_wowImage_jjeep_30" id="img-comp-mry18hpw">
-                                              <picture>
-                                                <img style={{ width: "100%", objectFit: "cover" }} alt="Hassan Mageye, Filmmaker" fetchPriority="high" src="/site-assets/11691588a204b622.avif" />
-                                              </picture>
-                                            </div>
-                                          </div>
-                                        </div>
-                                      </a>
-                                    </div>
-                                  </div>
+                                <div className="vision-photo" id="comp-mry196sf">
+                                  <a href="/about" id="comp-mry18hpw">
+                                    <img alt="Walta Gabriel Busulwa — From Image to Meaning, Tirana" loading="lazy" src={visionPortrait.url} />
+                                  </a>
                                 </div>
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt2/comp-mrxye5qe/comp-mrxygkr8">
                                   <div className={"wix-presets-wrapper \x77-d2ff230a-71c3-4e58-8742-d68f69a2de0b comp-mrxygkr8-presets-wrapper"}>
@@ -801,8 +778,8 @@ function DesktopPage() {
                                   </div>
                                 </div>
                                 <div className={"wix-presets-wrapper \x77-4190f51c-3836-49f6-8114-96219c165b29 comp-msdt0ioz-presets-wrapper"}>
-                                  <a className="_link_jzgsr_58 _root_jzgsr_1 builder-root builder-root comp-msdt0ioz _button_jzgsr_20 button _fallbackDirection_uix1w_1 _hasTransitions_jzgsr_52" href="https://www.imdb.com/name/nm8849868/" id="comp-msdt0ioz" rel="noreferrer noopener" target="_blank">
-                                    <span className="label _label_jzgsr_48">Learn More About Hassan Mageye</span>
+                                  <a className="_link_jzgsr_58 _root_jzgsr_1 builder-root builder-root comp-msdt0ioz _button_jzgsr_20 button _fallbackDirection_uix1w_1 _hasTransitions_jzgsr_52" href="/about" id="comp-msdt0ioz" rel="noreferrer noopener" target="_blank">
+                                    <span className="label _label_jzgsr_48">Learn More About Walta</span>
                                     <div className="_animatedIcon_jg4gf_2 animated-icon _icon_jzgsr_75">
                                       <div>
                                         <svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
@@ -828,11 +805,6 @@ function DesktopPage() {
                                       </div>
                                     </div>
                                   </a>
-                                </div>
-                                <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-msdtkatw _wrichtext_aqg9v_1 wrichtext" id="comp-msdtkatw">
-                                  <h2>
-                                    <span>Writer &amp; Director, Hassan Mageye</span>
-                                  </h2>
                                 </div>
                               </div>
                             </div>
@@ -1616,38 +1588,13 @@ function MobilePage() {
                                 </div>
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt2/comp-mrxye5qe/comp-mrxygklf">
                                   <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxygklf _wrichtext_aqg9v_1 wrichtext" id="comp-mrxygklf" data-interact-enter="done">
-                                    <p>
-                                      <span>Written and Directed by Hassan Mageye, an award-winning Ugandan filmmaker, <span style={{ textDecoration: "underline" }}><a href="https://www.imdb.com/title/tt40531513/" rel="noreferrer noopener" target="_blank"><span style={{ fontStyle: "italic" }}>The Silence We Flee</span></a></span> is a high-stakes political thriller taking the viewer from Africa to California, following the story of Naomi, a young woman thrust into challenging systemic corruption as her father's last request. Naomi's story reminds each of us that while we may not be strong enough to thwart oppression alone, with courage and motivation, we can find the allies we need to defend justice, and our efforts make a difference.</span>
-                                    </p>
-                                    <p>
-                                      <span>
-                                        <span>​</span>
-                                      </span>
-                                    </p>
-                                    <p>
-                                      <span>Mageye Global Works seeks strategic partners who share our commitment to social justice and the power of cinematic narrative. Your investment will support the production of a feature film that reveals truths, underscores the current threats to justice and human rights, and asks for accountability. </span>
-                                    </p>
+                                    <VisionCopy />
                                   </div>
                                 </div>
-                                <div className={"_root_1w52m_1 _minHeightFix_1w52m_5 \x63ontainer builder-root builder-root comp-mry196sf"} id="comp-mry196sf">
-                                  <div className={"\x63ontainer _internalContainerRoot_1xyyz_1 builder-root builder-root comp-mry196sm comp-mry196sm-container"} id="comp-mry196sm">
-                                    <div className="_backgroundLayer_1xyyz_25" data-testid="internal-container-background-layer">
-                                      <div className="builder-root builder-root comp-mry196so _background_x7ip3_1 _mask_x7ip3_35 background" id="comp-mry196so" />
-                                    </div>
-                                    <div className="_root_1vtez_1 builder-root builder-root comp-mry18hpw image" style={{ "--original-aspect-ratio": "1.7777777777777777" } as CSSProperties} id="comp-mry18hpw">
-                                      <a className="_linkLayer_1vtez_44" href="https://www.imdb.com/name/nm8849868/" rel="noreferrer noopener" target="_blank">
-                                        <div className="_image3_1vtez_5">
-                                          <div className="_imageLayer_1vtez_20" data-motion-part="BG_MEDIA comp-mry18hpw">
-                                            <div data-ce="wow-image" className="_wowImage_1vtez_30" id="img-comp-mry18hpw">
-                                              <picture>
-                                                <img style={{ width: "100%", objectFit: "cover" }} alt="Hassan Mageye, Filmmaker" fetchPriority="high" src="/site-assets/88c57561bd6b5148.avif" />
-                                              </picture>
-                                            </div>
-                                          </div>
-                                        </div>
-                                      </a>
-                                    </div>
-                                  </div>
+                                <div className="vision-photo" id="comp-mry196sf">
+                                  <a href="/about" id="comp-mry18hpw">
+                                    <img alt="Walta Gabriel Busulwa — From Image to Meaning, Tirana" loading="lazy" src={visionPortrait.url} />
+                                  </a>
                                 </div>
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mrxye4bt2/comp-mrxye5qe/comp-mrxygkr8">
                                   <div className={"wix-presets-wrapper \x77-d2ff230a-71c3-4e58-8742-d68f69a2de0b comp-mrxygkr8-presets-wrapper"} data-preset="zfcfde1ff">
@@ -1657,8 +1604,8 @@ function MobilePage() {
                                   </div>
                                 </div>
                                 <div className={"wix-presets-wrapper \x77-4190f51c-3836-49f6-8114-96219c165b29 comp-msdt0ioz-presets-wrapper"} data-preset="z78117e4f">
-                                  <a className="_link_jzgsr_58 _root_jzgsr_1 builder-root builder-root comp-msdt0ioz _button_jzgsr_20 button _fallbackDirection_uix1w_1 _hasTransitions_jzgsr_52" href="https://www.imdb.com/name/nm8849868/" id="comp-msdt0ioz" rel="noreferrer noopener" target="_blank">
-                                    <span className="label _label_jzgsr_48">Learn More About Hassan Mageye</span>
+                                  <a className="_link_jzgsr_58 _root_jzgsr_1 builder-root builder-root comp-msdt0ioz _button_jzgsr_20 button _fallbackDirection_uix1w_1 _hasTransitions_jzgsr_52" href="/about" id="comp-msdt0ioz" rel="noreferrer noopener" target="_blank">
+                                    <span className="label _label_jzgsr_48">Learn More About Walta</span>
                                     <div className="_animatedIcon_jg4gf_2 animated-icon _icon_jzgsr_75">
                                       <div>
                                         <svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
@@ -1684,11 +1631,6 @@ function MobilePage() {
                                       </div>
                                     </div>
                                   </a>
-                                </div>
-                                <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-msdtkatw _wrichtext_aqg9v_1 wrichtext" id="comp-msdtkatw">
-                                  <h2>
-                                    <span>Writer &amp; Director, Hassan Mageye</span>
-                                  </h2>
                                 </div>
                               </div>
                             </div>

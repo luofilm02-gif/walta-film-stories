@@ -1,3 +1,5 @@
+import interviewPhoto from '@/assets/walta-front-row-interview.jpg.asset.json';
+
 export const profileUrl = 'https://filmfreeway.com/WaltaGabrielBusulwa';
 export const contactEmail = 'waltagabrielbusulwa@gmail.com';
 export const studioEmail = 'waltadocs@gmail.com';
@@ -19,6 +21,7 @@ export const upcoming = [
 ] as const;
 export type GalleryPhoto = { src: string; title: string; category: 'Film stills' | 'Behind the scenes' | 'Press'; wide?: boolean; feature?: boolean };
 export const photos: GalleryPhoto[] = [
+ {src:interviewPhoto.url,title:'Walta Gabriel Busulwa on Front Row Podcast',category:'Press',wide:true},
  {src:'/site-assets/64015737089cc845.avif',title:'Soldiers ready for action',category:'Film stills',wide:true},
  {src:'/site-assets/f38b6b6198c90827.avif',title:'Mr. Kintu dragged from his home',category:'Film stills'},
  {src:'/site-assets/2f966dea3ca7484b.avif',title:'Last night for the Kintus',category:'Film stills'},
