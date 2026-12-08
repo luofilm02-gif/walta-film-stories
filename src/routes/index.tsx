@@ -2,6 +2,7 @@ import { Children, cloneElement, isValidElement, useEffect, useRef, useState, us
 import { SideSlideshow } from "@/components/home/SideSlideshow";
 import { WorksCopy } from "@/components/home/WorksCopy";
 import { AwardsSection } from "@/components/home/AwardsSection";
+import { HomeUpdates } from "@/components/home/HomeUpdates";
 import importedRepairsCSS from "../styles/import-repairs.css?raw";
 import { createIsomorphicFn } from "@tanstack/react-start";
 import { getRequestHeader, getResponseHeader, setResponseHeader } from "@tanstack/react-start/server";
@@ -406,11 +407,11 @@ function DesktopPage() {
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-msr6idtl _wrichtext_aqg9v_1 wrichtext" id="comp-msr6idtl">
                                   <p>
-                                    <span>Reporter Tom Vacar interviews filmmaker Hassan Mageye</span>
+                                    <span>Films by Walta Gabriel Busulwa</span>
                                   </p>
                                   <p>
                                     <span>
-                                      <span style={{ fontStyle: "italic" }}>Santa Rosa, CA</span>
+                                      <span style={{ fontStyle: "italic" }}>Kampala · Toronto</span>
                                     </span>
                                   </p>
                                 </div>
@@ -743,6 +744,7 @@ function DesktopPage() {
                               </div>
                             </div>
                           </section>
+                          <HomeUpdates />
                           <section className="ke5pl1 section comp-mrxye4bt2 fwXYgt" id="comp-mrxye4bt2" tabIndex={-1}>
                             <div className={"\x63ontainer _internalContainerRoot_1xyyz_1 builder-root theme-vars builder-root theme-vars comp-mrxye5qe"} id="comp-mrxye5qe">
                               <div className="_backgroundLayer_1xyyz_25" data-testid="internal-container-background-layer">
@@ -1261,11 +1263,11 @@ function MobilePage() {
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-msr6idtl _wrichtext_aqg9v_1 wrichtext" id="comp-msr6idtl">
                                   <p>
-                                    <span>Reporter Tom Vacar interviews filmmaker Hassan Mageye</span>
+                                    <span>Films by Walta Gabriel Busulwa</span>
                                   </p>
                                   <p>
                                     <span>
-                                      <span style={{ fontStyle: "italic" }}>Santa Rosa, CA</span>
+                                      <span style={{ fontStyle: "italic" }}>Kampala · Toronto</span>
                                     </span>
                                   </p>
                                 </div>
@@ -1598,6 +1600,7 @@ function MobilePage() {
                               </div>
                             </div>
                           </section>
+                          <HomeUpdates />
                           <section className="ke5pl1 section comp-mrxye4bt2 fwXYgt" id="comp-mrxye4bt2" tabIndex={-1}>
                             <div className={"\x63ontainer _internalContainerRoot_1xyyz_1 builder-root theme-vars builder-root theme-vars comp-mrxye5qe"} id="comp-mrxye5qe">
                               <div className="_backgroundLayer_1xyyz_25" data-testid="internal-container-background-layer">

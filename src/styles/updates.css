@@ -21,3 +21,7 @@
 @media(max-width:900px) { .updates-news-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media(max-width:600px) { .updates-page .portfolio-heading { padding-top:32px; } .updates-news-grid { grid-template-columns:1fr; gap:32px; } .updates-page .section-top h2 { font-size:20px; } .news-item h3 { font-size:18px; } }
 @media(prefers-reduced-motion:reduce) { .news-image img { transition:none; } }
+.home-updates { box-sizing:border-box; width:100%; max-width:100vw; min-width:0; grid-column:1/-1; padding:56px clamp(24px,4vw,64px) 64px; color:var(--foreground); }
+.home-updates-top { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:28px; }
+.home-updates-top h2 { margin:0; font:700 36px/1.2 public-sans,Arial,sans-serif; color:var(--foreground); }
+@media(max-width:600px) { .home-updates { padding:40px 16px 48px; } .home-updates-top h2 { font-size:28px; } }
