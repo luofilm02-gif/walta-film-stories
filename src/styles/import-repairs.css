@@ -318,7 +318,7 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
 /* Vision retains its original band while both captured layouts share the copy. */
 #main_MF #comp-mrxye5qe .comp-mrxye5qe-container {
   display: grid !important;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr) !important;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) !important;
   grid-template-rows: auto auto auto !important;
   gap: 24px 48px !important;
   width: 100% !important;
@@ -341,22 +341,20 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
 #main_MF #comp-mrxye5qe [data-interact-key$="/comp-mrxygkr8"] { display: none !important; }
 #main_MF #comp-msdtkatw { display: none !important; }
 #main_MF #comp-mrxye5qe .comp-msdt0ioz-presets-wrapper { grid-area: 3 / 1 / 4 / 2 !important; }
-#main_MF #comp-mry196sf { grid-area: 1 / 2 / 4 / 3 !important; align-self: center; justify-self: center; max-width: 440px !important; }
+#main_MF #comp-mry196sf { grid-area: 1 / 2 / 4 / 3 !important; align-self: center; justify-self: center; max-width: 320px !important; }
 #main_MF #comp-mry196sm,
 #main_MF #comp-mry18hpw,
 #main_MF #comp-mry18hpw :is(a, div, picture) { position: relative !important; inset: auto !important; width: 100% !important; height: auto !important; min-height: 0 !important; margin: 0 !important; display: block !important; }
 #main_MF #comp-mry18hpw img { display: block; width: 100% !important; height: auto !important; aspect-ratio: 800 / 989; object-fit: contain !important; filter: none !important; opacity: 1 !important; border-radius: 6px; }
 #main_MF :is(#comp-mrxygkit, #comp-mrxygklf) { width: 100% !important; height: auto !important; margin: 0 !important; }
 #main_MF #comp-mrxygkit h3 { font-size: 36px !important; line-height: 1.2 !important; }
-#main_MF .vision-pillars { display: grid; gap: 22px; }
-#main_MF .vision-pillars p { margin: 0 !important; font-size: 18px !important; line-height: 1.6 !important; }
-#main_MF .vision-pillars strong { display: block; margin-bottom: 5px; color: rgb(var(--wix-color-8)); font-weight: 700; }
+#main_MF .vision-copy p { margin: 0 !important; font-size: 18px !important; line-height: 1.6 !important; }
 #main_MF #comp-msdt0ioz { margin: 0 !important; max-width: 100%; }
 @media (max-width: 767px) {
   #main_MF #comp-mrxye5qe .comp-mrxye5qe-container { grid-template-columns: minmax(0, 1fr) !important; grid-template-rows: repeat(4, auto) !important; padding: 32px 24px !important; gap: 24px !important; }
-  #main_MF #comp-mry196sf { grid-area: 3 / 1 / 4 / 2 !important; max-width: 360px !important; }
+  #main_MF #comp-mry196sf { grid-area: 3 / 1 / 4 / 2 !important; max-width: 280px !important; }
   #main_MF #comp-mrxye5qe .comp-msdt0ioz-presets-wrapper { grid-area: 4 / 1 / 5 / 2 !important; }
   #main_MF #comp-mrxygkit h3 { font-size: 28px !important; }
-  #main_MF .vision-pillars p { font-size: 16px !important; }
+  #main_MF .vision-copy p { font-size: 16px !important; }
   #main_MF #comp-msdt0ioz .label { white-space: normal; font-size: 13px !important; }
 }

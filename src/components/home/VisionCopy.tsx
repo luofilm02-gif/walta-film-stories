@@ -1,10 +1,7 @@
 export function VisionCopy() {
   return (
-    <div className="vision-pillars">
-      <p><strong>Uganda-Centered Storytelling</strong>Based in Toronto as a diaspora filmmaker, Walta Gabriel Busulwa is committed to making his stories about Uganda — connecting everyday life and culture in Kampala and Masaka to broader global and diasporic contexts.</p>
-      <p><strong>Cultural Preservation &amp; Identity</strong>His work explores how tradition, language and community identity evolve across borders. In <em>Masaka to Toronto</em> (2024), he traces matooke from Masaka to Toronto, carrying Ugandan culture into a diasporic setting.</p>
-      <p><strong>Full-Process Craft &amp; Self-Investment</strong>He values thorough pre-production, paperwork and self-investment over rushing straight into shooting. His journey began as an actor in 2011, before he became a professional filmmaker in 2015.</p>
-      <p><strong>Documentary vs. Fiction</strong>He values documentary filmmaking for letting stories land as intended on smaller budgets while preserving culture and language. For Walta, documentaries capture lived experience that cannot be replaced by AI.</p>
+    <div className="vision-copy">
+      <p>Toronto-based filmmaker Walta Gabriel Busulwa keeps Uganda at the heart of his storytelling, connecting life in Kampala and Masaka with the wider diaspora. His films preserve language, culture and identity across borders, as <em>Masaka to Toronto</em> (2024) follows matooke from Uganda to Canada. From acting in 2011 to professional filmmaking in 2015, his journey reflects a belief in careful preparation, paperwork and investing in his craft rather than rushing to shoot. Working across fiction and documentary, he values documentary’s ability to tell stories faithfully on smaller budgets while preserving lived experience — something he believes AI cannot replace.</p>
     </div>
   );
 }
