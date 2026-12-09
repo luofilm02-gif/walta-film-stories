@@ -15,3 +15,5 @@
 
 - Replace Home Vision with the four supplied pillars and selected portrait; add the second upload to Gallery (done)
 - Condense Vision into one flowing paragraph without subheadings and return its portrait to a compact size (done)
+
+- Set the Home closing band to "STORIES ROOTED IN AFRICA" and rebrand footer/titles to Walta Gabriel (done)

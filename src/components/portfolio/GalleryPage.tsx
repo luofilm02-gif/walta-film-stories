@@ -22,7 +22,7 @@ export function GalleryPage() {
         <div className="gx-hero-copy">
           <p className="gx-eyebrow">Through the lens</p>
           <h1 id="gallery-title">GALLERY</h1>
-          <p className="gx-lead">On set, on screen and behind the scenes — moments from The Silence We Flee.</p>
+          <p className="gx-lead">On set, on screen and behind the scenes — moments from the films of Walta Gabriel Busulwa.</p>
           <Button className="gx-btn" onClick={() => { setCategory('All'); setIndex(0); }}>VIEW PHOTOS <Expand /></Button>
         </div>
       </section>
@@ -47,13 +47,13 @@ export function GalleryPage() {
             </Button>
           ))}
         </div>
-        <p className="gx-note">Production photographs from The Silence We Flee, directed by Hassan Mageye.</p>
+        <p className="gx-note">Production photographs and press moments from the films of Walta Gabriel Busulwa.</p>
       </section>
 
       <Dialog open={active !== undefined} onOpenChange={o => { if (!o) setIndex(null); }}>
         <DialogContent className="gx-viewer" onKeyDown={e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); }}>
           <DialogTitle>{active?.title}</DialogTitle>
-          <DialogDescription>{active?.category} · The Silence We Flee</DialogDescription>
+          <DialogDescription>{active?.category} · Walta Gabriel Busulwa</DialogDescription>
           {active && <img src={active.src} alt={active.title} />}
           <div className="gx-controls">
             <Button variant="ghost" className="gx-arrow" aria-label="Previous photograph" onClick={() => step(-1)}><ChevronLeft /></Button>

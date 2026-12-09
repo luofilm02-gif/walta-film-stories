@@ -17,7 +17,7 @@ import heroSidePortrait from "../assets/hassan-docvillage-portrait.jpg.asset.jso
 import { recolorCapturedCSS } from "../styles/recolor";
 export const Route = createFileRoute("/")({
   loader: () => ({ importedPhoneProfile: importedRequestPhone() }),
-  head: () => ({ meta: [{"title": "The Silence We Flee | Political Thriller"}, {"name": "description", "content": "Explore The Silence We Flee, a political thriller by Hassan Mageye, with film news, investor information and production updates."}, {"property": "og:title", "content": "The Silence We Flee | Political Thriller"}, {"property": "og:description", "content": "Explore The Silence We Flee, a political thriller by Hassan Mageye, with film news, investor information and production updates."}, {"property": "og:type", "content": "website"}, {"name": "twitter:card", "content": "summary_large_image"}] }),
+  head: () => ({ meta: [{"title": "Walta Gabriel — Filmmaker"}, {"name": "description", "content": "Explore the films, updates and behind-the-scenes work of Ugandan-Canadian filmmaker Walta Gabriel Busulwa."}, {"property": "og:title", "content": "Walta Gabriel — Filmmaker"}, {"property": "og:description", "content": "Explore the films, updates and behind-the-scenes work of Ugandan-Canadian filmmaker Walta Gabriel Busulwa."}, {"property": "og:type", "content": "website"}, {"name": "twitter:card", "content": "summary_large_image"}] }),
   staticData: { importedDocument: { html: { "data-import-profile": "desktop", "lang": "en" }, body: { "className": "responsive no-outline", "data-import-profile": "desktop", "style": { "--scrollbar-width": "15px" } as import("react").CSSProperties }, mobile: { html: { "data-import-profile": "mobile", "lang": "en" }, body: { "className": "device-mobile-responsive responsive", "data-import-profile": "mobile", "data-site-import-popup-incomplete": "budget", "data-site-import-scroll-incomplete": "budget" }, viewport: "width=device-width, initial-scale=1" } } },
   component: Index,
 });
@@ -826,8 +826,8 @@ function DesktopPage() {
                               <div className={"comp-mhs1bc7k-container \x6dax-width-container"} role="group">
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mhs1bc6l/comp-mhs1bc7k/comp-mrxyhu96">
                                   <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxyhu96 _wrichtext_aqg9v_1 wrichtext" id="comp-mrxyhu96" data-interact-enter="done">
-                                    <h2>SHATTER<br />
-      SILENCE</h2>
+                                    <h2>STORIES ROOTED<br />
+      IN AFRICA</h2>
                                   </div>
                                 </div>
                               </div>
@@ -842,7 +842,7 @@ function DesktopPage() {
                               </div>
                               <div className={"comp-kbgakxmn_r_comp-mdr13kdg-container \x6dax-width-container"} role="group">
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mseu941z _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mseu941z">
-                                  <h2>Like &amp; Follow OUR journey on Social Media!</h2>
+                                  <h2>Like &amp; Follow WALTA on Social Media!</h2>
                                 </div>
                                 <div className={"wix-presets-wrapper \x77-241afef1-74bd-4a10-843f-ac4928c25882 comp-kbgakxmn_r_comp-mseu7v8v-presets-wrapper"}>
                                   <div className="builder-root builder-root comp-kbgakxmn_r_comp-mseu7v8v _root_nclkt_2 _fallbackDirection_uix1w_1 link-bar" id="comp-kbgakxmn_r_comp-mseu7v8v">
@@ -876,7 +876,7 @@ function DesktopPage() {
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyjzyj _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyjzyj">
                                   <h3>
-                                    <span>THE SILENCE WE FLEE</span>
+                                    <span>WALTA GABRIEL BUSULWA</span>
                                   </h3>
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyk08f _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyk08f">
@@ -885,12 +885,12 @@ function DesktopPage() {
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyk0bg _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyk0bg">
                                   <p>
                                     <span style={{ textDecoration: "underline" }}>
-                                      <a href="mailto:info@thesilencewefleemovie.com?subject=Inquiry about The Silence We Flee" target="_self">info@thesilencewefleemovie.com</a>
+                                      <a href="mailto:info@thesilencewefleemovie.com?subject=Inquiry%20about%20Walta%20Gabriel%20Busulwa" target="_self">info@thesilencewefleemovie.com</a>
                                     </span>
                                   </p>
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyk0ru _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyk0ru">
-                                  <p>© 2026 The Silence We Flee. All rights reserved.</p>
+                                  <p>© 2026 Walta Gabriel Busulwa. All rights reserved.</p>
                                 </div>
                               </div>
                             </div>
@@ -1652,8 +1652,8 @@ function MobilePage() {
                               <div className={"comp-mhs1bc7k-container \x6dax-width-container"} role="group">
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mhs1bc6l/comp-mhs1bc7k/comp-mrxyhu96">
                                   <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxyhu96 _wrichtext_aqg9v_1 wrichtext" id="comp-mrxyhu96">
-                                    <h2>SHATTER<br />
-      SILENCE</h2>
+                                    <h2>STORIES ROOTED<br />
+      IN AFRICA</h2>
                                   </div>
                                 </div>
                               </div>
@@ -1668,7 +1668,7 @@ function MobilePage() {
                               </div>
                               <div className={"comp-kbgakxmn_r_comp-mdr13kdg-container \x6dax-width-container"} role="group">
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mseu941z _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mseu941z">
-                                  <h2>Like &amp; Follow OUR journey on Social Media!</h2>
+                                  <h2>Like &amp; Follow WALTA on Social Media!</h2>
                                 </div>
                                 <div className={"wix-presets-wrapper \x77-241afef1-74bd-4a10-843f-ac4928c25882 comp-kbgakxmn_r_comp-mseu7v8v-presets-wrapper"} data-preset="zfcfde1ff">
                                   <div className="builder-root builder-root comp-kbgakxmn_r_comp-mseu7v8v _root_nclkt_2 _fallbackDirection_uix1w_1 link-bar" id="comp-kbgakxmn_r_comp-mseu7v8v">
@@ -1702,7 +1702,7 @@ function MobilePage() {
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyjzyj _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyjzyj">
                                   <h3>
-                                    <span>THE SILENCE WE FLEE</span>
+                                    <span>WALTA GABRIEL BUSULWA</span>
                                   </h3>
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyk08f _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyk08f">
@@ -1711,12 +1711,12 @@ function MobilePage() {
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyk0bg _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyk0bg">
                                   <p>
                                     <span style={{ textDecoration: "underline" }}>
-                                      <a href="mailto:info@thesilencewefleemovie.com?subject=Inquiry about The Silence We Flee" target="_self">info@thesilencewefleemovie.com</a>
+                                      <a href="mailto:info@thesilencewefleemovie.com?subject=Inquiry%20about%20Walta%20Gabriel%20Busulwa" target="_self">info@thesilencewefleemovie.com</a>
                                     </span>
                                   </p>
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyk0ru _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyk0ru">
-                                  <p>© 2026 The Silence We Flee. All rights reserved.</p>
+                                  <p>© 2026 Walta Gabriel Busulwa. All rights reserved.</p>
                                 </div>
                               </div>
                             </div>

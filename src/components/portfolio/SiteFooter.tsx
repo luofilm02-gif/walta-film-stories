@@ -11,7 +11,7 @@ export function SiteFooter() {
   return (
     <footer className="site-footer">
       <div className="site-footer-inner">
-        <h2 className="site-footer-title">Like &amp; Follow OUR journey on Social Media!</h2>
+        <h2 className="site-footer-title">Like &amp; Follow WALTA on Social Media!</h2>
         <div className="site-footer-social">
           {socials.map((s) => (
             <a key={s.label} href={s.href} target="_blank" rel="noreferrer noopener" aria-label={s.label} title={s.label}>
@@ -21,15 +21,15 @@ export function SiteFooter() {
             </a>
           ))}
         </div>
-        <p className="site-footer-brand">THE SILENCE WE FLEE</p>
+        <p className="site-footer-brand">WALTA GABRIEL BUSULWA</p>
         <div className="site-footer-row">
           <div>
             <p className="site-footer-contact-label">Contact</p>
-            <a className="site-footer-email" href={`mailto:${filmEmail}?subject=Inquiry about The Silence We Flee`}>
+            <a className="site-footer-email" href={`mailto:${filmEmail}?subject=Inquiry%20about%20Walta%20Gabriel%20Busulwa`}>
               {filmEmail}
             </a>
           </div>
-          <p className="site-footer-copy">© 2026 The Silence We Flee. All rights reserved.</p>
+          <p className="site-footer-copy">© 2026 Walta Gabriel Busulwa. All rights reserved.</p>
         </div>
       </div>
     </footer>

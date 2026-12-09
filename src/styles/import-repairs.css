@@ -358,3 +358,11 @@ nav.navbar ._divider_1xgw8_205 { display: none !important; }
   #main_MF .vision-copy p { font-size: 16px !important; }
   #main_MF #comp-msdt0ioz .label { white-space: normal; font-size: 13px !important; }
 }
+
+/* The captured reveal animation never fires for the closing band on phones,
+   which left the heading invisible; keep the line shown on every device. */
+#main_MF #comp-mhs1bc6l #comp-mrxyhu96,
+#main_MF #comp-mhs1bc6l #comp-mrxyhu96 h2 {
+  visibility: visible !important;
+  opacity: 1 !important;
+}
