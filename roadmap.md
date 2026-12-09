@@ -17,3 +17,6 @@
 - Condense Vision into one flowing paragraph without subheadings and return its portrait to a compact size (done)
 
 - Set the Home closing band to "STORIES ROOTED IN AFRICA" and rebrand footer/titles to Walta Gabriel (done)
+
+- Replace closing image with playing video; shorten closing and footer text (in progress)
+- Verify real social accounts and contact details across Home and Contact (in progress)

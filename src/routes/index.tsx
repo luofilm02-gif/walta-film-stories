@@ -3,6 +3,9 @@ import { SideSlideshow } from "@/components/home/SideSlideshow";
 import { WorksCopy } from "@/components/home/WorksCopy";
 import { AwardsSection } from "@/components/home/AwardsSection";
 import { HomeUpdates } from "@/components/home/HomeUpdates";
+import { ClosingVideo } from "@/components/home/ClosingVideo";
+import { SocialLinks } from "@/components/portfolio/SocialLinks";
+import { contactEmail } from "@/components/portfolio/data";
 import { VisionCopy } from "@/components/home/VisionCopy";
 import visionPortrait from "@/assets/walta-vision-portrait.jpg.asset.json";
 import importedRepairsCSS from "../styles/import-repairs.css?raw";
@@ -817,7 +820,7 @@ function DesktopPage() {
                                   <div className="builder-root builder-root comp-mhs1bc7o _background_x7ip3_1 _mask_x7ip3_35 background" style={{ "--motion-comp-height": "529px" } as CSSProperties} id="comp-mhs1bc7o" data-motion-part="BG_LAYER comp-mhs1bc7o">
                                     <div className="_media_x7ip3_25" data-motion-part="BG_MEDIA comp-mhs1bc7o">
                                       <div data-ce="wow-image" className="_image_8j9vj_1" style={{ "--wix-img-max-width": "max(2048px, 100%)" } as CSSProperties} id="bgImg_comp-mhs1bc7o" data-motion-part="BG_IMG comp-mhs1bc7o">
-                                        <img style={{ width: "1521px", height: "864px", objectFit: "cover" }} alt="" fetchPriority="high" src="/site-assets/e3dad021a73ae3e2.avif" data-site-import-responsive="401" />
+                                        <ClosingVideo />
                                       </div>
                                     </div>
                                   </div>
@@ -826,8 +829,7 @@ function DesktopPage() {
                               <div className={"comp-mhs1bc7k-container \x6dax-width-container"} role="group">
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mhs1bc6l/comp-mhs1bc7k/comp-mrxyhu96">
                                   <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxyhu96 _wrichtext_aqg9v_1 wrichtext" id="comp-mrxyhu96" data-interact-enter="done">
-                                    <h2>STORIES ROOTED<br />
-      IN AFRICA</h2>
+                                    <h2>ROOTED IN AFRICA</h2>
                                   </div>
                                 </div>
                               </div>
@@ -842,7 +844,7 @@ function DesktopPage() {
                               </div>
                               <div className={"comp-kbgakxmn_r_comp-mdr13kdg-container \x6dax-width-container"} role="group">
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mseu941z _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mseu941z">
-                                  <h2>Like &amp; Follow WALTA on Social Media!</h2>
+                                  <h2>FOLLOW WALTA</h2>
                                 </div>
                                 <div className={"wix-presets-wrapper \x77-241afef1-74bd-4a10-843f-ac4928c25882 comp-kbgakxmn_r_comp-mseu7v8v-presets-wrapper"}>
                                   <div className="builder-root builder-root comp-kbgakxmn_r_comp-mseu7v8v _root_nclkt_2 _fallbackDirection_uix1w_1 link-bar" id="comp-kbgakxmn_r_comp-mseu7v8v">
@@ -876,7 +878,7 @@ function DesktopPage() {
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyjzyj _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyjzyj">
                                   <h3>
-                                    <span>WALTA GABRIEL BUSULWA</span>
+                                    <span>WALTA GABRIEL</span>
                                   </h3>
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyk08f _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyk08f">
@@ -885,7 +887,7 @@ function DesktopPage() {
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyk0bg _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyk0bg">
                                   <p>
                                     <span style={{ textDecoration: "underline" }}>
-                                      <a href="mailto:info@thesilencewefleemovie.com?subject=Inquiry%20about%20Walta%20Gabriel%20Busulwa" target="_self">info@thesilencewefleemovie.com</a>
+                                      <a href={`mailto:${contactEmail}?subject=Inquiry%20about%20Walta%20Gabriel%20Busulwa`} target="_self">{contactEmail}</a>
                                     </span>
                                   </p>
                                 </div>
@@ -1643,7 +1645,7 @@ function MobilePage() {
                                   <div className="builder-root builder-root comp-mhs1bc7o _background_x7ip3_1 _mask_x7ip3_35 background" style={{ "--motion-comp-height": "506px" } as CSSProperties} id="comp-mhs1bc7o" data-motion-part="BG_LAYER comp-mhs1bc7o">
                                     <div className="_media_x7ip3_25" data-motion-part="BG_MEDIA comp-mhs1bc7o">
                                       <div data-ce="wow-image" className="_image_8j9vj_1" style={{ "--wix-img-max-width": "max(2048px, 100%)" } as CSSProperties} id="bgImg_comp-mhs1bc7o" data-motion-part="BG_IMG comp-mhs1bc7o">
-                                        <img style={{ width: "390px", height: "844px", objectFit: "cover" }} alt="" fetchPriority="high" src="/site-assets/04afb7b66c2740a6.avif" />
+                                        <ClosingVideo />
                                       </div>
                                     </div>
                                   </div>
@@ -1652,8 +1654,7 @@ function MobilePage() {
                               <div className={"comp-mhs1bc7k-container \x6dax-width-container"} role="group">
                                 <div data-ce="interact-element" data-interact-key="c1dmp/Containerc1dmp/PAGE_SECTIONSc1dmp/comp-mhs1bc6l/comp-mhs1bc7k/comp-mrxyhu96">
                                   <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-mrxyhu96 _wrichtext_aqg9v_1 wrichtext" id="comp-mrxyhu96">
-                                    <h2>STORIES ROOTED<br />
-      IN AFRICA</h2>
+                                    <h2>ROOTED IN AFRICA</h2>
                                   </div>
                                 </div>
                               </div>
@@ -1668,7 +1669,7 @@ function MobilePage() {
                               </div>
                               <div className={"comp-kbgakxmn_r_comp-mdr13kdg-container \x6dax-width-container"} role="group">
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mseu941z _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mseu941z">
-                                  <h2>Like &amp; Follow WALTA on Social Media!</h2>
+                                  <h2>FOLLOW WALTA</h2>
                                 </div>
                                 <div className={"wix-presets-wrapper \x77-241afef1-74bd-4a10-843f-ac4928c25882 comp-kbgakxmn_r_comp-mseu7v8v-presets-wrapper"} data-preset="zfcfde1ff">
                                   <div className="builder-root builder-root comp-kbgakxmn_r_comp-mseu7v8v _root_nclkt_2 _fallbackDirection_uix1w_1 link-bar" id="comp-kbgakxmn_r_comp-mseu7v8v">
@@ -1702,7 +1703,7 @@ function MobilePage() {
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyjzyj _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyjzyj">
                                   <h3>
-                                    <span>WALTA GABRIEL BUSULWA</span>
+                                    <span>WALTA GABRIEL</span>
                                   </h3>
                                 </div>
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyk08f _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyk08f">
@@ -1711,7 +1712,7 @@ function MobilePage() {
                                 <div className="_WRichTextNewSkin_vcky1_163 _supportTableDesign_vcky1_54 builder-root builder-root comp-kbgakxmn_r_comp-mrxyk0bg _wrichtext_aqg9v_1 wrichtext" id="comp-kbgakxmn_r_comp-mrxyk0bg">
                                   <p>
                                     <span style={{ textDecoration: "underline" }}>
-                                      <a href="mailto:info@thesilencewefleemovie.com?subject=Inquiry%20about%20Walta%20Gabriel%20Busulwa" target="_self">info@thesilencewefleemovie.com</a>
+                                      <a href={`mailto:${contactEmail}?subject=Inquiry%20about%20Walta%20Gabriel%20Busulwa`} target="_self">{contactEmail}</a>
                                     </span>
                                   </p>
                                 </div>
@@ -1765,6 +1766,7 @@ function repairImportedTree(tree: ReactNode, controls: ImportedControls): ReactN
   const walk = (node: ReactNode, expanded = false): ReactNode => {
     if (!isValidElement<Record<string, unknown>>(node)) return node;
     const props = node.props;
+    if (props['id'] === 'comp-kbgakxmn_r_comp-mseu7v8v') return cloneElement(node, {}, <SocialLinks />);
     const cls = typeof props['className'] === 'string' ? props['className'] : '';
     const inExpanded = expanded || cls.includes('expand-gallery');
     const changes: Record<string, unknown> = {};

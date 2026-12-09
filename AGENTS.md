@@ -43,3 +43,6 @@ use the editor.
 - Contact and event enquiries compose email drafts through the official public email address; never show them as delivered or bookings as confirmed.
 - Preserve the legacy captured gallery markup in its route while rendering the curated gallery from shared photo records, keeping the existing URL working.
 - Keep Home Vision copy in one shared component for both captured device layouts, so profile facts cannot diverge.
+
+- Render verified social accounts from one shared list in Home tree repair, Contact and the shared footer so captured links cannot diverge.
+- Keep the Home closing video in one browser-safe component with muted inline looping and a pause control; honor reduced-motion preferences.

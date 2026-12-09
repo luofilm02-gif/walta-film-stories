@@ -5,8 +5,10 @@ export const contactEmail = 'waltagabrielbusulwa@gmail.com';
 export const studioEmail = 'waltadocs@gmail.com';
 export const filmEmail = 'info@thesilencewefleemovie.com';
 export const socials = [
-  { label: 'Instagram', href: 'https://www.instagram.com/the_silence_we_flee' },
-  { label: 'TikTok', href: 'https://www.tiktok.com/@thesilenceweflee' },
+  // Facebook is linked from FilmFreeway; LinkedIn identifies Walta and Waltadocs.
+  // The FilmFreeway Instagram link is unavailable: do not invent a replacement.
+  { label: 'Facebook', href: 'https://www.facebook.com/waltadocs' },
+  { label: 'LinkedIn', href: 'https://linkedin.com/in/walta-gabriel-busulwa-9a0a42234' },
 ] as const;
 export const films = [
   {title:'Last Taxi to Kawempe',year:'2026',type:'Fiction',credit:'Writer · Director · Producer',description:'A short film by Walta Gabriel Busulwa, announced for the 33rd New York African Film Festival.',tone:'taxi'},
